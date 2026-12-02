@@ -708,27 +708,22 @@
         </div>
     </section>
 
-    <!-- SECCIÓN 6: FORMULARIO DE PRE-CHEQUEO CON FOTO DEL CUADRO ELÉCTRICO (FORMSPREE) -->
+    <!-- SECCIÓN 6: FORMULARIO DE PRE-CHEQUEO DIRECTO POR WHATSAPP -->
     <section id="formulario-cita" class="py-16 sm:py-24 bg-white border-t border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10">
-                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Evaluación Técnica Previa</span>
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Evaluación Técnica Previa · WhatsApp Directo</span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-1 tracking-tight">
-                    Envía la Foto de tu Cuadro Eléctrico y Solicita Cita Previa
+                    Rellena tus Datos y Envía la Foto del Cuadro por WhatsApp
                 </h2>
                 <p class="text-slate-600 mt-2 text-base leading-relaxed">
-                    Completa tus datos y adjunta una imagen del cuadro eléctrico general de la vivienda, local u oficina. Con ello realizaremos un primer chequeo técnico y te daremos cita previa.
+                    Completa tus datos para generar automáticamente tu ficha de solicitud. Al pulsar el botón se abrirá tu <strong>WhatsApp</strong> con el mensaje preparado para que solo tengas que darle a enviar y adjuntar la foto del cuadro eléctrico abierto.
                 </p>
             </div>
 
             <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
-                <form id="prechequeo-form" name="prechequeo-reyco" action="https://formspree.io/f/maqklgaa" method="POST" enctype="multipart/form-data" novalidate class="space-y-6">
-                    <!-- Campos ocultos para Formspree -->
-                    <input type="hidden" name="_subject" id="hidden-subject" value="Nueva solicitud Boletín CIE - REYCO">
+                <form id="prechequeo-form" name="prechequeo-reyco" novalidate class="space-y-6">
                     <input type="hidden" name="Referencia" id="hidden-ref" value="">
-                    <input type="hidden" name="Tarifa_Boletin" value="200 € + IVA (Tasas OCA y Comunidad de Madrid incluidas + 1ª Visita Gratuita + Inspección incluida si aplica)">
-                    <!-- Honeypot anti-spam de Formspree -->
-                    <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
                     
                     <!-- Fila 1: Nombre y Ambos Apellidos -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
@@ -821,45 +816,15 @@
                         </div>
                     </div>
 
-                    <!-- Subida de Fotografía del Cuadro Eléctrico -->
-                    <div>
-                        <label class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
-                            Fotografía del Cuadro Eléctrico <span class="text-red-600">*</span>
-                            <span class="font-normal normal-case text-xs text-slate-500 ml-1">(Con la tapa abierta para visualizar los interruptores)</span>
-                        </label>
-
-                        <div id="dropzone" class="relative border border-dashed border-slate-400 hover:border-brand-900 bg-white rounded-sm p-6 text-center cursor-pointer transition">
-                            <input type="file" id="foto-cuadro" name="Foto_Cuadro_Electrico" accept="image/*" required class="sr-only">
-                            
-                            <!-- Estado sin archivo -->
-                            <div id="upload-placeholder" class="space-y-1.5">
-                                <div class="w-10 h-10 rounded-sm bg-slate-100 border border-slate-300 text-brand-900 mx-auto flex items-center justify-center text-base mb-2">
-                                    <i class="fa-solid fa-camera"></i>
-                                </div>
-                                <p class="text-sm font-bold text-brand-900">
-                                    Seleccionar o capturar fotografía del cuadro eléctrico
-                                </p>
-                                <p class="text-xs text-slate-500">
-                                    Arrastra la imagen aquí o haz clic para examinar (JPG, PNG, WEBP, HEIC · Máx. 8 MB)
-                                </p>
-                            </div>
-
-                            <!-- Vista previa de la foto subida -->
-                            <div id="upload-preview" class="hidden flex flex-col sm:flex-row items-center gap-4 text-left">
-                                <img id="preview-img" src="" alt="Vista previa del cuadro eléctrico" class="w-24 h-24 object-cover rounded-sm border border-slate-300 shrink-0">
-                                <div class="flex-1 min-w-0">
-                                    <span class="font-mono text-[11px] font-bold text-brand-900 uppercase tracking-wider block mb-0.5">
-                                        ✓ Imagen adjuntada
-                                    </span>
-                                    <p id="preview-filename" class="text-sm font-bold text-brand-900 truncate"></p>
-                                    <p id="preview-filesize" class="font-mono text-xs text-slate-500"></p>
-                                    <button type="button" id="btn-remove-photo" class="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-red-600 hover:text-red-700">
-                                        Eliminar fotografía
-                                    </button>
-                                </div>
-                            </div>
+                    <!-- Aviso sobre envío de foto en WhatsApp -->
+                    <div class="bg-white border border-slate-300 rounded-sm p-4 sm:p-5 flex items-start gap-3.5">
+                        <div class="w-9 h-9 rounded-sm bg-[#25D366]/15 text-[#128C7E] flex items-center justify-center text-lg shrink-0 mt-0.5">
+                            <i class="fa-brands fa-whatsapp"></i>
                         </div>
-                        <p id="photo-error" class="hidden text-xs text-red-600 mt-1.5">Por favor, adjunta una fotografía del cuadro eléctrico para el primer chequeo.</p>
+                        <div class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                            <strong class="text-brand-900 block mb-0.5">¿Cómo enviar la fotografía del cuadro eléctrico?</strong>
+                            Al pulsar el botón inferior se abrirá nuestro chat de WhatsApp (<span class="font-mono font-semibold text-brand-900">673 653 349</span>) con todos tus datos ya escritos. Solo tendrás que <strong>pulsar enviar y adjuntar una foto del cuadro con la tapa abierta</strong> en ese mismo chat.
+                        </div>
                     </div>
 
                     <!-- Observaciones opcionales -->
@@ -890,9 +855,10 @@
                         </a>
                     </div>
 
-                    <!-- Botón Enviar -->
-                    <button type="submit" id="btn-submit" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5">
-                        <span id="btn-submit-text">Enviar Foto y Solicitar Cita Previa</span>
+                    <!-- Botón Enviar por WhatsApp -->
+                    <button type="submit" id="btn-submit" class="w-full bg-[#16A34A] hover:bg-[#15803D] text-white font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5 shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span id="btn-submit-text">Abrir WhatsApp con mis Datos y Pedir Cita</span>
                         <span>→</span>
                     </button>
                 </form>
@@ -940,24 +906,32 @@
                     <span class="font-mono font-bold text-brand-900 text-right">200 € + IVA (Todo incl.)</span>
                 </div>
                 <div class="pt-2.5 border-t border-slate-200 flex items-center gap-3">
-                    <img id="modal-img" src="" alt="Cuadro adjunto" class="w-14 h-14 object-cover rounded-sm border border-slate-300">
+                    <div class="w-10 h-10 rounded-sm bg-[#25D366]/15 text-[#128C7E] flex items-center justify-center text-lg shrink-0">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
                     <div class="text-xs text-slate-600">
-                        <strong class="text-brand-900 block">Fotografía del cuadro adjuntada</strong>
-                        <span>Registrada para evaluación técnica de REYCO.</span>
+                        <strong class="text-brand-900 block">Recuerda adjuntar la foto en el chat</strong>
+                        <span>Envía una imagen del cuadro eléctrico abierto en WhatsApp para el pre-chequeo.</span>
                     </div>
                 </div>
             </div>
 
-            <!-- Contacto Directo Inmediato en el Modal -->
-            <div class="mt-4 p-3.5 bg-slate-100 border border-slate-200 rounded-sm flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
-                <span class="font-semibold text-brand-900">Atención directa del instalador:</span>
-                <div class="flex items-center gap-2">
-                    <a href="tel:+34673653349" class="bg-brand-900 text-white font-mono font-bold px-3 py-1.5 rounded-sm hover:bg-brand-800 transition">
-                        673 653 349
-                    </a>
-                    <a id="modal-mailto-link" href="mailto:javier.delosreyes.ing@gmail.com" class="bg-white border border-slate-300 text-brand-900 font-semibold px-3 py-1.5 rounded-sm hover:bg-slate-50 transition">
-                        Enviar Email
-                    </a>
+            <!-- Botón Directo a WhatsApp + Contacto Alternativo -->
+            <div class="mt-4 space-y-2.5">
+                <a id="modal-wa-link" href="https://wa.me/34673653349" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-bold py-3 px-4 rounded-sm text-sm transition">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Abrir Chat de WhatsApp Ahora</span>
+                </a>
+                <div class="p-3 bg-slate-100 border border-slate-200 rounded-sm flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+                    <span class="font-semibold text-brand-900">Otras vías de contacto:</span>
+                    <div class="flex items-center gap-2">
+                        <a href="tel:+34673653349" class="bg-brand-900 text-white font-mono font-bold px-3 py-1.5 rounded-sm hover:bg-brand-800 transition">
+                            673 653 349
+                        </a>
+                        <a id="modal-mailto-link" href="mailto:javier.delosreyes.ing@gmail.com" class="bg-white border border-slate-300 text-brand-900 font-semibold px-3 py-1.5 rounded-sm hover:bg-slate-50 transition">
+                            Enviar Email
+                        </a>
+                    </div>
                 </div>
             </div>
 
@@ -1142,92 +1116,7 @@
             if (checkExtension) checkExtension.addEventListener('change', actualizarCalculadora);
             actualizarCalculadora();
 
-            // 4. Gestión de Subida y Previsualización de Foto del Cuadro Eléctrico
-            const dropzone = document.getElementById('dropzone');
-            const fileInput = document.getElementById('foto-cuadro');
-            const uploadPlaceholder = document.getElementById('upload-placeholder');
-            const uploadPreview = document.getElementById('upload-preview');
-            const previewImg = document.getElementById('preview-img');
-            const previewFilename = document.getElementById('preview-filename');
-            const previewFilesize = document.getElementById('preview-filesize');
-            const btnRemovePhoto = document.getElementById('btn-remove-photo');
-            const photoError = document.getElementById('photo-error');
-
-            let selectedFileDataUrl = '';
-
-            function procesarArchivo(file) {
-                if (!file) return;
-
-                if (!file.type.startsWith('image/')) {
-                    photoError.textContent = 'El archivo seleccionado debe ser una imagen (JPG, PNG, WEBP o HEIC).';
-                    photoError.classList.remove('hidden');
-                    return;
-                }
-
-                if (file.size > 8 * 1024 * 1024) {
-                    photoError.textContent = 'La imagen supera el tamaño máximo recomendado de 8 MB para envío web.';
-                    photoError.classList.remove('hidden');
-                    return;
-                }
-
-                photoError.classList.add('hidden');
-                const reader = new FileReader();
-                reader.onload = (e) => {
-                    selectedFileDataUrl = e.target.result;
-                    previewImg.src = selectedFileDataUrl;
-                    previewFilename.textContent = file.name;
-                    previewFilesize.textContent = (file.size / 1024 / 1024).toFixed(2) + ' MB';
-                    uploadPlaceholder.classList.add('hidden');
-                    uploadPreview.classList.remove('hidden');
-                };
-                reader.readAsDataURL(file);
-            }
-
-            if (dropzone && fileInput) {
-                dropzone.addEventListener('click', (e) => {
-                    if (e.target.closest('#btn-remove-photo')) return;
-                    fileInput.click();
-                });
-
-                dropzone.addEventListener('dragover', (e) => {
-                    e.preventDefault();
-                    dropzone.classList.add('border-brand-900', 'bg-slate-50');
-                });
-
-                dropzone.addEventListener('dragleave', () => {
-                    dropzone.classList.remove('border-brand-900', 'bg-slate-50');
-                });
-
-                dropzone.addEventListener('drop', (e) => {
-                    e.preventDefault();
-                    dropzone.classList.remove('border-brand-900', 'bg-slate-50');
-                    if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
-                        const dt = new DataTransfer();
-                        dt.items.add(e.dataTransfer.files[0]);
-                        fileInput.files = dt.files;
-                        procesarArchivo(e.dataTransfer.files[0]);
-                    }
-                });
-
-                fileInput.addEventListener('change', () => {
-                    if (fileInput.files && fileInput.files[0]) {
-                        procesarArchivo(fileInput.files[0]);
-                    }
-                });
-            }
-
-            if (btnRemovePhoto) {
-                btnRemovePhoto.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    fileInput.value = '';
-                    selectedFileDataUrl = '';
-                    previewImg.src = '';
-                    uploadPreview.classList.add('hidden');
-                    uploadPlaceholder.classList.remove('hidden');
-                });
-            }
-
-            // 5. Validación y Envío Real AJAX con Adjunto a Formspree
+            // 4. Validación y Apertura Directa de WhatsApp con Datos Rellenos
             const form = document.getElementById('prechequeo-form');
             const modal = document.getElementById('confirmation-modal');
             const btnCloseModal = document.getElementById('btn-close-modal');
@@ -1248,7 +1137,7 @@
             }
 
             if (form) {
-                form.addEventListener('submit', async (e) => {
+                form.addEventListener('submit', (e) => {
                     e.preventDefault();
 
                     const nombreInput = document.getElementById('nombre');
@@ -1276,15 +1165,6 @@
                     const vEmail = validarCampo(emailInput, emailRegex.test(emailInput.value.trim()));
                     const vTel = validarCampo(telefonoInput, telRegex.test(telefonoInput.value.trim()));
 
-                    let vFoto = true;
-                    if (!fileInput.files || fileInput.files.length === 0) {
-                        photoError.textContent = 'Por favor, adjunta una fotografía del cuadro eléctrico para el primer chequeo.';
-                        photoError.classList.remove('hidden');
-                        vFoto = false;
-                    } else {
-                        photoError.classList.add('hidden');
-                    }
-
                     let vRgpd = true;
                     if (!rgpdInput.checked) {
                         rgpdError.classList.remove('hidden');
@@ -1293,49 +1173,28 @@
                         rgpdError.classList.add('hidden');
                     }
 
-                    if (!vNombre || !vAp1 || !vAp2 || !vDni || !vEmail || !vTel || !vFoto || !vRgpd) {
+                    if (!vNombre || !vAp1 || !vAp2 || !vDni || !vEmail || !vTel || !vRgpd) {
                         return;
                     }
-
-                    const btnSubmit = document.getElementById('btn-submit');
-                    const btnSubmitText = document.getElementById('btn-submit-text');
-                    btnSubmit.disabled = true;
-                    btnSubmitText.textContent = 'Enviando solicitud y fotografía...';
 
                     const refCode = 'REYCO-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
                     const nombreCompleto = `${nombreInput.value.trim()} ${apellido1Input.value.trim()} ${apellido2Input.value.trim()}`;
                     document.getElementById('hidden-ref').value = refCode;
-                    const hiddenSubject = document.getElementById('hidden-subject');
-                    if (hiddenSubject) {
-                        hiddenSubject.value = `Solicitud Boletín CIE ${refCode} - ${nombreCompleto}`;
-                    }
 
-                    const formData = new FormData(form);
-                    let enviadoFormspree = false;
-                    let errorDetalle = '';
+                    const mensajeTexto =
+                        `Hola REYCO, solicito pre-chequeo y cita previa para Boletín Eléctrico (CIE):\n\n` +
+                        `*Ref:* ${refCode}\n` +
+                        `*Nombre:* ${nombreCompleto}\n` +
+                        `*DNI/NIE:* ${dniVal}\n` +
+                        `*Teléfono:* ${telefonoInput.value.trim()}\n` +
+                        `*Email:* ${emailInput.value.trim()}\n` +
+                        `*Trámite:* ${tramiteInput.value}\n` +
+                        `*Potencia deseada:* ${potenciaInput.value.trim() || 'A consultar'}\n` +
+                        `*Zona/Municipio:* ${municipioInput.value.trim() || 'Madrid'}\n` +
+                        `*Observaciones:* ${observacionesInput.value.trim() || 'Ninguna'}\n\n` +
+                        `Adjunto a continuación la fotografía de mi cuadro eléctrico abierto.`;
 
-                    try {
-                        const response = await fetch(form.action, {
-                            method: 'POST',
-                            body: formData,
-                            headers: {
-                                'Accept': 'application/json'
-                            }
-                        });
-                        if (response.ok) {
-                            enviadoFormspree = true;
-                        } else {
-                            const data = await response.json().catch(() => ({}));
-                            if (data.errors && data.errors.length > 0) {
-                                errorDetalle = data.errors.map(err => err.message).join(', ');
-                            }
-                        }
-                    } catch (err) {
-                        console.warn('Error de conexión con Formspree:', err);
-                    }
-
-                    btnSubmit.disabled = false;
-                    btnSubmitText.textContent = 'Enviar Foto y Solicitar Cita Previa';
+                    const whatsappUrl = `https://wa.me/34673653349?text=${encodeURIComponent(mensajeTexto)}`;
 
                     // Rellenar modal de confirmación
                     document.getElementById('modal-ref').textContent = `REF: ${refCode}`;
@@ -1344,36 +1203,19 @@
                     document.getElementById('modal-telefono').textContent = telefonoInput.value.trim();
                     document.getElementById('modal-email').textContent = emailInput.value.trim();
                     document.getElementById('modal-tramite').textContent = tramiteInput.value;
-                    document.getElementById('modal-img').src = selectedFileDataUrl;
+                    document.getElementById('modal-wa-link').href = whatsappUrl;
 
                     const statusMsg = document.getElementById('modal-status-msg');
-                    if (enviadoFormspree) {
-                        statusMsg.innerHTML = `Hemos registrado tu solicitud y la fotografía de tu cuadro eléctrico correctamente. Nuestro técnico de <strong>REYCO</strong> la revisará y te llamará para confirmar tu cita previa.`;
-                        form.reset();
-                        selectedFileDataUrl = '';
-                        previewImg.src = '';
-                        uploadPreview.classList.add('hidden');
-                        uploadPlaceholder.classList.remove('hidden');
-                    } else {
-                        statusMsg.innerHTML = `No se pudo completar el envío automático${errorDetalle ? ` (${errorDetalle})` : ''}. Puedes enviarnos los datos directamente pulsando <strong>"Enviar Email"</strong> abajo o llamándonos al <strong>673 653 349</strong>.`;
-                    }
+                    statusMsg.innerHTML = `Se ha abierto <strong>WhatsApp</strong> con tu ficha rellena (Ref. <strong>${refCode}</strong>). Pulsa enviar en el chat y adjunta la foto de tu cuadro eléctrico abierto.`;
 
                     const mailSubject = encodeURIComponent(`Solicitud Boletín CIE ${refCode} - ${nombreCompleto}`);
-                    const mailBody = encodeURIComponent(
-                        `Hola REYCO,\n\nAdjunto mis datos para el pre-chequeo del Boletín Eléctrico CIE (200 € + IVA):\n` +
-                        `- Referencia: ${refCode}\n` +
-                        `- Nombre completo: ${nombreCompleto}\n` +
-                        `- DNI/NIE: ${dniVal}\n` +
-                        `- Teléfono: ${telefonoInput.value.trim()}\n` +
-                        `- Correo: ${emailInput.value.trim()}\n` +
-                        `- Trámite: ${tramiteInput.value}\n` +
-                        `- Potencia deseada: ${potenciaInput.value || 'No especificada'}\n` +
-                        `- Municipio/Distrito: ${municipioInput.value || 'Madrid'}\n` +
-                        `- Observaciones: ${observacionesInput.value || 'Ninguna'}\n`
-                    );
+                    const mailBody = encodeURIComponent(mensajeTexto.replace(/\*/g, ''));
                     document.getElementById('modal-mailto-link').href = `mailto:javier.delosreyes.ing@gmail.com?subject=${mailSubject}&body=${mailBody}`;
 
                     modal.classList.remove('hidden');
+
+                    // Abrir WhatsApp directamente en una nueva pestaña/app
+                    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
                 });
             }
 
