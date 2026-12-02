@@ -708,7 +708,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN 6: FORMULARIO DE PRE-CHEQUEO CON FOTO DEL CUADRO ELÉCTRICO (NETLIFY FORMS) -->
+    <!-- SECCIÓN 6: FORMULARIO DE PRE-CHEQUEO CON FOTO DEL CUADRO ELÉCTRICO (FORMSPREE) -->
     <section id="formulario-cita" class="py-16 sm:py-24 bg-white border-t border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10">
@@ -722,14 +722,13 @@
             </div>
 
             <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
-                <form id="prechequeo-form" name="prechequeo-reyco" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" novalidate class="space-y-6">
-                    <!-- Campos requeridos por Netlify Forms -->
-                    <input type="hidden" name="form-name" value="prechequeo-reyco">
+                <form id="prechequeo-form" name="prechequeo-reyco" action="https://formspree.io/f/maqklgaa" method="POST" enctype="multipart/form-data" novalidate class="space-y-6">
+                    <!-- Campos ocultos para Formspree -->
+                    <input type="hidden" name="_subject" id="hidden-subject" value="Nueva solicitud Boletín CIE - REYCO">
                     <input type="hidden" name="Referencia" id="hidden-ref" value="">
                     <input type="hidden" name="Tarifa_Boletin" value="200 € + IVA (Tasas OCA y Comunidad de Madrid incluidas + 1ª Visita Gratuita + Inspección incluida si aplica)">
-                    <p class="hidden">
-                        <label>No rellenar este campo: <input name="bot-field"></label>
-                    </p>
+                    <!-- Honeypot anti-spam de Formspree -->
+                    <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
                     
                     <!-- Fila 1: Nombre y Ambos Apellidos -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
@@ -1228,7 +1227,7 @@
                 });
             }
 
-            // 5. Validación y Envío Real AJAX con Adjunto a Netlify Forms
+            // 5. Validación y Envío Real AJAX con Adjunto a Formspree
             const form = document.getElementById('prechequeo-form');
             const modal = document.getElementById('confirmation-modal');
             const btnCloseModal = document.getElementById('btn-close-modal');
@@ -1306,20 +1305,33 @@
                     const refCode = 'REYCO-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
                     const nombreCompleto = `${nombreInput.value.trim()} ${apellido1Input.value.trim()} ${apellido2Input.value.trim()}`;
                     document.getElementById('hidden-ref').value = refCode;
+                    const hiddenSubject = document.getElementById('hidden-subject');
+                    if (hiddenSubject) {
+                        hiddenSubject.value = `Solicitud Boletín CIE ${refCode} - ${nombreCompleto}`;
+                    }
 
                     const formData = new FormData(form);
-                    let enviadoNetlify = false;
+                    let enviadoFormspree = false;
+                    let errorDetalle = '';
 
                     try {
-                        const response = await fetch('/', {
+                        const response = await fetch(form.action, {
                             method: 'POST',
-                            body: formData
+                            body: formData,
+                            headers: {
+                                'Accept': 'application/json'
+                            }
                         });
                         if (response.ok) {
-                            enviadoNetlify = true;
+                            enviadoFormspree = true;
+                        } else {
+                            const data = await response.json().catch(() => ({}));
+                            if (data.errors && data.errors.length > 0) {
+                                errorDetalle = data.errors.map(err => err.message).join(', ');
+                            }
                         }
                     } catch (err) {
-                        console.warn('Envío local o sin conexión al servidor Netlify:', err);
+                        console.warn('Error de conexión con Formspree:', err);
                     }
 
                     btnSubmit.disabled = false;
@@ -1335,10 +1347,15 @@
                     document.getElementById('modal-img').src = selectedFileDataUrl;
 
                     const statusMsg = document.getElementById('modal-status-msg');
-                    if (enviadoNetlify) {
+                    if (enviadoFormspree) {
                         statusMsg.innerHTML = `Hemos registrado tu solicitud y la fotografía de tu cuadro eléctrico correctamente. Nuestro técnico de <strong>REYCO</strong> la revisará y te llamará para confirmar tu cita previa.`;
+                        form.reset();
+                        selectedFileDataUrl = '';
+                        previewImg.src = '';
+                        uploadPreview.classList.add('hidden');
+                        uploadPlaceholder.classList.remove('hidden');
                     } else {
-                        statusMsg.innerHTML = `Solicitud preparada con referencia <strong>${refCode}</strong>. Si estás viendo la web en local, pulsa <strong>"Enviar Email"</strong> o llámanos al <strong>673 653 349</strong>.`;
+                        statusMsg.innerHTML = `No se pudo completar el envío automático${errorDetalle ? ` (${errorDetalle})` : ''}. Puedes enviarnos los datos directamente pulsando <strong>"Enviar Email"</strong> abajo o llamándonos al <strong>673 653 349</strong>.`;
                     }
 
                     const mailSubject = encodeURIComponent(`Solicitud Boletín CIE ${refCode} - ${nombreCompleto}`);
