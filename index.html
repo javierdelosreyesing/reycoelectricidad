@@ -3,19 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Electricista e Ingeniería Eléctrica en Madrid | REYCO</title>
-<meta name="description" content="Empresa instaladora y de ingeniería eléctrica en Madrid desde 2006. Boletines eléctricos (200 €), certificados energéticos (50 €) y proyectos. Tel: 673 653 349.">
-    
-    <!-- Tailwind CSS vía CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
+    <title>Electricista e Ingeniería Eléctrica en Madrid | REYCO Sistemas Eléctricos S.L.</title>
+    <meta name="description" content="Empresa instaladora autorizada y de ingeniería eléctrica en Madrid desde 2006. Boletines eléctricos CIE (200 € + IVA), certificados energéticos CEE (desde 50 €) y proyectos de baja tensión. Tel: 673 653 349.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://reycosistemaselectricos.es/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Ingeniería Eléctrica, Boletines CIE y Certificados en Madrid | REYCO">
+    <meta property="og:description" content="Más de 20 años de experiencia en Madrid. Boletines CIE (200 € + IVA), Certificados Energéticos (desde 50 €) y Proyectos de Baja Tensión.">
+    <meta property="og:url" content="https://reycosistemaselectricos.es/">
+    <meta property="og:image" content="https://reycosistemaselectricos.es/logo.png">
+
+<!-- CSS Estático Optimizado -->
+    <link rel="stylesheet" href="styles.css">
+
     <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
 
     <script>
         tailwind.config = {
@@ -43,82 +53,65 @@
             }
         }
     </script>
-	
-	<link rel="icon" type="image/png" href="logo.png">
+
+    <style>
+        img { -webkit-user-drag: none; }
+    </style>
+
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Datos Estructurados Schema.org LocalBusiness / Electrician -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Electrician",
+      "name": "REYCO Sistemas Eléctricos S.L.",
+      "image": "https://reycosistemaselectricos.es/logo.png",
+      "url": "https://reycosistemaselectricos.es/",
+      "telephone": "+34673653349",
+      "email": "javier.delosreyes.ing@gmail.com",
+      "foundingDate": "2006",
+      "priceRange": "€€",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle de Algorta, 21",
+        "addressLocality": "Madrid",
+        "addressRegion": "Comunidad de Madrid",
+        "postalCode": "28019",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.3887,
+        "longitude": -3.7252
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad de Madrid"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:30",
+        "closes": "20:00"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Javier de los Reyes Cortés",
+        "jobTitle": "Ingeniero Técnico Industrial"
+      }
+    }
+    </script>
 </head>
-<style>
-  /* Evita seleccionar texto y arrastrar imágenes */
-  body {
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-  }
-  input, textarea, select {
-    -webkit-user-select: text;
-    -moz-user-select: text;
-    -ms-user-select: text;
-    user-select: text;
-  }
-  img {
-    -webkit-user-drag: none;
-    pointer-events: none;
-  }
-</style>
-
-<script>
-(function() {
-  // 1. Bloquear clic derecho
-  document.addEventListener("contextmenu", function(e) {
-    e.preventDefault();
-  }, false);
-
-  // 2. Bloquear todos los atajos de teclado (Windows / Linux / Mac)
-  document.addEventListener("keydown", function(e) {
-    const key = e.key.toLowerCase();
-    // F12
-    if (e.key === "F12" || e.keyCode === 123) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + Shift + I / J / C / K (DevTools)
-    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i", "j", "c", "k"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + Option + I / J / C / U (Safari / Chrome Mac)
-    if (e.metaKey && e.altKey && ["i", "j", "c", "u"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + U (Ver código fuente), S (Guardar), P (Imprimir)
-    if ((e.ctrlKey || e.metaKey) && ["u", "s", "p"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-  }, false);
-
-  // 3. Trampa anti-DevTools si las abren desde el menú del navegador
-  setInterval(function() {
-    const t0 = performance.now();
-    debugger;
-    const t1 = performance.now();
-    if (t1 - t0 > 100) {
-      document.body.innerHTML = "<div style='display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;background:#0F172A;color:#fff;text-align:center;padding:2rem;'><div><h2 style='font-size:1.5rem;font-weight:bold;'>Acceso restringido</h2><p style='margin-top:0.5rem;color:#94a3b8;'>Cierra las herramientas de inspección y recarga la página.</p></div></div>";
-    }
-  }, 1000);
-})();
-</script>
-<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white">
+<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white pb-16 lg:pb-0">
 
     <!-- Barra Superior Corporativa -->
     <div class="bg-brand-900 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
-            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
-                <span class="font-semibold text-white">
-                    REYCO SISTEMAS ELÉCTRICOS S.L.
-                </span>
-
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+                <span class="font-semibold text-white">REYCO SISTEMAS ELÉCTRICOS S.L.</span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="text-slate-300">Instalador Autorizado BT e Ingeniería Eléctrica · Madrid (Desde 2006)</span>
             </div>
             <div class="flex items-center gap-5">
                 <a href="tel:+34673653349" class="hover:text-white transition font-mono font-semibold text-white">
@@ -131,48 +124,41 @@
         </div>
     </div>
 
- <!-- Cabecera / Navbar con Conexiones entre Páginas y Porfolio -->
+    <!-- Cabecera / Navbar Unificada -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20 gap-4">
-                <!-- Logo Corporativo REYCO Sistemas Eléctricos S.L. -->
-<a href="index.html" title="Volver a la página principal de REYCO Sistemas Eléctricos S.L." class="flex items-center gap-3 shrink-0 group">
-    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-12 h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
-    <div class="border-l border-slate-200 pl-3">
-        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
-            REYCO
-        </span>
-        <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block whitespace-nowrap">
-            Sistemas Eléctricos S.L.
-        </span>
-    </div>
-</a>
+                <a href="index.html" title="REYCO Sistemas Eléctricos S.L. - Inicio" class="flex items-center gap-3 shrink-0 group">
+                    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
+                    <div class="border-l border-slate-200 pl-3">
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
+                            REYCO
+                        </span>
+                        <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block whitespace-nowrap">
+                            Sistemas Eléctricos S.L.
+                        </span>
+                    </div>
+                </a>
 
-                <!-- Navegación Desktop en una sola línea -->
-                <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[13px] xl:text-sm font-medium text-slate-600">
+                <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-6 xl:gap-8 text-[13px] xl:text-sm font-medium text-slate-600">
                     <a href="index.html" class="text-brand-900 font-bold border-b-2 border-volt-500 py-1 whitespace-nowrap">Inicio</a>
-                    <a href="boletines.html" class="hover:text-brand-900 transition whitespace-nowrap">Boletines CIE</a>
-                    <a href="certificado-energetico.html" class="hover:text-brand-900 transition whitespace-nowrap">Certificados Energéticos</a>
-                    <a href="#proyectos-bt" class="hover:text-brand-900 transition whitespace-nowrap">Proyectos Baja Tensión</a>
-                    <a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/" target="_blank" rel="noopener" class="hover:text-brand-900 transition inline-flex items-center gap-1 whitespace-nowrap">
-                        <span>Porfolio Ingeniero</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-volt-500"></i>
-                    </a>
+                    <a href="boletines.html" class="hover:text-brand-900 transition whitespace-nowrap">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
+                    <a href="certificado-energetico.html" class="hover:text-brand-900 transition whitespace-nowrap">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
+                    <a href="ingenieria-proyectos.html" class="hover:text-brand-900 transition whitespace-nowrap">Proyectos e Ingeniería</a>
                 </nav>
 
-                <!-- CTA Desktop sin salto de línea -->
                 <div class="hidden sm:flex items-center gap-2.5 shrink-0">
                     <a href="tel:+34673653349" class="inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 xl:px-4 py-2.5 rounded-sm transition whitespace-nowrap">
                         <i class="fa-solid fa-phone text-xs text-volt-500"></i>
                         <span>673 653 349</span>
                     </a>
-                    <a href="#contacto-ingenieria" class="inline-flex items-center justify-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-semibold text-xs xl:text-sm px-4 xl:px-5 py-2.5 rounded-sm transition whitespace-nowrap">
-                        <span>Consultar Proyecto</span>
+                    <a href="#contacto-ingenieria" class="inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-xs xl:text-sm px-4 xl:px-5 py-2.5 rounded-sm transition whitespace-nowrap">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Presupuesto</span>
                     </a>
                 </div>
 
-                <!-- Botón Menú Móvil -->
-                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
@@ -183,17 +169,15 @@
             <a href="index.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-bold text-brand-900 bg-slate-50">Inicio · REYCO Sistemas Eléctricos S.L.</a>
             <a href="boletines.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Boletines Eléctricos CIE (200 € + IVA) →</a>
             <a href="certificado-energetico.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-volt-500 hover:bg-slate-50">Certificados Energéticos CEE (Desde 50 €) →</a>
-            <a href="#proyectos-bt" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Proyectos Eléctricos de Baja Tensión</a>
-            <a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/" target="_blank" rel="noopener" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-brand-900 hover:bg-slate-50">
-                Porfolio Ingeniero · Javier de los Reyes Cortés ↗
-            </a>
+            <a href="ingenieria-proyectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Proyectos Eléctricos e Ingeniería BT →</a>
             <div class="pt-3 grid grid-cols-2 gap-2">
                 <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center gap-1.5 border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm whitespace-nowrap">
                     <i class="fa-solid fa-phone text-xs text-volt-500"></i>
                     <span>673 653 349</span>
                 </a>
-                <a href="#contacto-ingenieria" class="mobile-nav-link flex items-center justify-center bg-brand-900 text-white font-semibold py-3 rounded-sm text-sm whitespace-nowrap">
-                    Contactar
+                <a href="#contacto-ingenieria" class="mobile-nav-link flex items-center justify-center gap-1.5 bg-[#16A34A] text-white font-semibold py-3 rounded-sm text-sm whitespace-nowrap">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp</span>
                 </a>
             </div>
         </div>
@@ -201,9 +185,9 @@
 
     <!-- HERO SECTION CORPORATIVO -->
     <section class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
-                
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
                 <!-- Columna Izquierda: Propuesta de Valor Corporativa -->
                 <div class="lg:col-span-7 space-y-6">
                     <div class="inline-flex items-center gap-2.5 text-xs font-mono uppercase tracking-widest text-volt-500 font-bold">
@@ -216,41 +200,43 @@
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-                        En <strong>REYCO Sistemas Eléctricos S.L.</strong> unimos la solvencia de una <strong>empresa de ingeniería eléctrica</strong> —bajo la dirección técnica del Ingeniero Técnico Industrial <a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/" target="_blank" rel="noopener" class="text-brand-900 font-bold underline decoration-volt-500 underline-offset-4 hover:text-volt-500 transition">Javier de los Reyes Cortés</a>— y la capacidad ejecutiva de  <strong>Jose de los Reyes instalador autorizado en Baja Tensión</strong> en toda la Comunidad de Madrid.
+                        En <strong>REYCO Sistemas Eléctricos S.L.</strong> integramos bajo una misma firma la dirección técnica del Ingeniero Técnico Industrial <a href="ingenieria-proyectos.html#perfil-ingeniero" class="text-brand-900 font-bold underline decoration-volt-500 underline-offset-4 hover:text-volt-500 transition">Javier de los Reyes Cortés</a> y la ejecución de <strong>José de los Reyes, instalador autorizado en Baja Tensión</strong> en toda la Comunidad de Madrid.
                     </p>
 
-                    <!-- Botones CTA Principales -->
                     <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 pt-2">
                         <a href="#areas-servicio" class="inline-flex items-center justify-center gap-2.5 bg-brand-900 hover:bg-brand-800 text-white font-semibold px-7 py-4 rounded-sm text-sm sm:text-base transition">
                             <span>Explorar Servicios y Tarifas</span>
                             <span class="text-slate-400">→</span>
                         </a>
-
+                        <a href="#contacto-ingenieria" class="inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-bold px-7 py-4 rounded-sm text-sm sm:text-base transition">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Consulta Directa WhatsApp</span>
+                        </a>
                     </div>
 
                     <!-- Tres Pilares de Valor -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 mt-4 border-t border-slate-200">
                         <div>
                             <span class="font-mono text-xs font-bold text-volt-500 block mb-1">01 / TRAYECTORIA</span>
-                            <h2 class="font-bold text-brand-900 text-sm">+20 Años en el Sector</h2>
+                            <h2 class="font-bold text-brand-900 text-sm">+20 Años en Madrid</h2>
                             <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                                Actividad continuada desde 2006 en proyectos, legalizaciones y certificación energética en Madrid.
+                                Actividad continuada desde 2006 en proyectos, legalizaciones y certificación energética.
                             </p>
                         </div>
 
                         <div>
-                            <span class="font-mono text-xs font-bold text-volt-500 block mb-1">02 / DIRECCIÓN TÉCNICA</span>
-                            <h2 class="font-bold text-brand-900 text-sm">Ingeniería eléctrica</h2>
+                            <span class="font-mono text-xs font-bold text-volt-500 block mb-1">02 / FIRMA AUTORIZADA</span>
+                            <h2 class="font-bold text-brand-900 text-sm">Ingeniería + Instalador</h2>
                             <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                                Firma técnica de Ingeniero Técnico Industrial y ejecución autorizada bajo REBT (RD 842/2002).
+                                Proyecto visado e instalación autorizada bajo REBT (RD 842/2002) sin intermediarios.
                             </p>
                         </div>
 
                         <div>
-                            <span class="font-mono text-xs font-bold text-volt-500 block mb-1">03 / TRAMITACIÓN INTEGRAL</span>
+                            <span class="font-mono text-xs font-bold text-volt-500 block mb-1">03 / TRAMITACIÓN</span>
                             <h2 class="font-bold text-brand-900 text-sm">Industria, EICI y CAM</h2>
                             <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                                Gestión telemática completa ante Industria, Entidades de Inspección (OCA) y distribuidoras.
+                                Gestión telemática completa ante Industria, Organismos de Control (OCA) y distribuidoras.
                             </p>
                         </div>
                     </div>
@@ -297,12 +283,12 @@
                         </a>
 
                         <!-- Acceso 3: Proyectos Baja Tensión -->
-                        <a href="#proyectos-bt" class="block bg-white hover:border-brand-900 border border-slate-300 rounded-sm p-4 transition group">
+                        <a href="ingenieria-proyectos.html" class="block bg-white hover:border-brand-900 border border-slate-300 rounded-sm p-4 transition group">
                             <div class="flex items-start justify-between gap-3">
                                 <div>
                                     <span class="font-mono text-[11px] font-bold text-volt-500 uppercase block">Ingeniería · ITC-BT-04</span>
                                     <h4 class="font-extrabold text-brand-900 text-base group-hover:underline">Proyectos Eléctricos Baja Tensión</h4>
-                                    <p class="text-xs text-slate-600 mt-1">Locales de pública concurrencia, naves industriales, garajes y dirección de obra.</p>
+                                    <p class="text-xs text-slate-600 mt-1">Locales de pública concurrencia, garajes ATEX, naves y dirección de obra.</p>
                                 </div>
                                 <div class="text-right shrink-0 self-center">
                                     <span class="font-mono text-xs font-bold text-brand-900">Ver área →</span>
@@ -321,6 +307,49 @@
         </div>
     </section>
 
+    <!-- SECCIÓN: SOLUCIONES SEGMENTADAS B2C vs B2B -->
+    <section class="py-12 bg-brand-900 text-white border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-brand-800/80 border border-slate-700 rounded-sm p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-400">Particulares, Propietarios e Inmobiliarias</span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold mt-1.5">Trámites Rápidos con Precio Cerrado</h2>
+                        <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                            ¿Necesitas dar de alta la luz, subir la potencia contratada o vender/alquilar una vivienda en Madrid? Gestionamos tu <strong>Boletín CIE (200 € + IVA)</strong> o tu <strong>Certificado Energético (desde 50 € + IVA)</strong> en 24-48 horas sin sorpresas.
+                        </p>
+                    </div>
+                    <div class="mt-5 flex flex-wrap gap-3">
+                        <a href="boletines.html" class="bg-white text-brand-900 hover:bg-slate-100 font-bold text-xs px-4 py-2.5 rounded-sm transition">
+                            Boletín CIE (200 €) →
+                        </a>
+                        <a href="certificado-energetico.html" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
+                            Certificado CEE (Desde 50 €) →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-brand-800/80 border border-slate-700 rounded-sm p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-400">Empresas, Administradores de Fincas y Arquitectos</span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold mt-1.5">Ingeniería Visada y Ejecución Llave en Mano</h2>
+                        <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                            Redacción de proyectos eléctricos para licencias de apertura (ITC-BT-28), desclasificación de garajes ATEX en comunidades de propietarios, naves industriales (&gt; 20 kW) y recarga de vehículo eléctrico con dirección facultativa propia.
+                        </p>
+                    </div>
+                    <div class="mt-5 flex flex-wrap gap-3">
+                        <a href="ingenieria-proyectos.html" class="bg-volt-500 hover:bg-volt-400 text-white font-bold text-xs px-4 py-2.5 rounded-sm transition">
+                            Ver Ingeniería y Proyectos →
+                        </a>
+                        <a href="ingenieria-proyectos.html#proyectos-realizados" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
+                            Casos Reales Visados →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- SECCIÓN: LAS 3 GRANDES ÁREAS DE REYCO SISTEMAS ELÉCTRICOS S.L. -->
     <section id="areas-servicio" class="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -330,13 +359,13 @@
                     Soluciones Integrales en Ingeniería y Legalización Eléctrica
                 </h2>
                 <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed">
-                    Accede a cada departamento especializado de <strong>REYCO Sistemas Eléctricos S.L.</strong> para consultar tarifas cerradas, normativa aplicable, calculadoras y ejemplos reales.
+                    Accede a cada departamento especializado de <strong>REYCO Sistemas Eléctricos S.L.</strong> para consultar tarifas cerradas, normativa aplicable, calculadoras y expedientes reales.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                
-                <!-- Tarjeta 1: Boletines Eléctricos CIE -> enlace a boletines.html -->
+
+                <!-- Tarjeta 1: Boletines Eléctricos CIE -->
                 <div class="bg-white border border-slate-300 rounded-sm p-7 sm:p-8 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
@@ -366,9 +395,9 @@
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <span class="font-mono text-volt-500 font-bold">✓</span>
-                                <span>Calculadora de derechos de distribuidora y pre-chequeo online.</span>
+                                <span>Calculadora de derechos de distribuidora y pre-chequeo por foto.</span>
                             </li>
-							<li class="flex items-start gap-2.5">
+                            <li class="flex items-start gap-2.5">
                                 <span class="font-mono text-volt-500 font-bold">✓</span>
                                 <span><strong>Entrega en 48h</strong> desde la emisión del documento.</span>
                             </li>
@@ -383,7 +412,7 @@
                     </div>
                 </div>
 
-                <!-- Tarjeta 2: Certificados de Eficiencia Energética -> enlace a certificado-energetico.html -->
+                <!-- Tarjeta 2: Certificados de Eficiencia Energética -->
                 <div class="bg-white border border-slate-300 rounded-sm p-7 sm:p-8 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
@@ -413,7 +442,7 @@
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <span class="font-mono text-volt-500 font-bold">✓</span>
-                                <span>Entrega en 24–48 h.</span>
+                                <span>Entrega en 24–48 h con ejemplos reales verificables en PDF.</span>
                             </li>
                         </ul>
                     </div>
@@ -426,7 +455,7 @@
                     </div>
                 </div>
 
-                <!-- Tarjeta 3: Proyectos Eléctricos de Baja Tensión -> enlace a #proyectos-bt -->
+                <!-- Tarjeta 3: Proyectos Eléctricos de Baja Tensión -->
                 <div class="bg-white border border-slate-300 rounded-sm p-7 sm:p-8 flex flex-col justify-between shadow-sm">
                     <div>
                         <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
@@ -452,7 +481,7 @@
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <span class="font-mono text-volt-500 font-bold">✓</span>
-                                <span><strong>Garajes con ventilación forzada</strong> e infraestructuras de recarga VE.</span>
+                                <span><strong>Desclasificación de garajes (ATEX)</strong> e infraestructuras de recarga VE.</span>
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <span class="font-mono text-volt-500 font-bold">✓</span>
@@ -462,8 +491,8 @@
                     </div>
 
                     <div class="pt-4 border-t border-slate-200">
-                        <a href="#proyectos-bt" class="w-full inline-flex items-center justify-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-semibold py-3.5 px-5 rounded-sm text-sm transition">
-                            <span>Ver Proyectos Baja Tensión</span>
+                        <a href="ingenieria-proyectos.html" class="w-full inline-flex items-center justify-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-semibold py-3.5 px-5 rounded-sm text-sm transition">
+                            <span>Ir a Proyectos e Ingeniería</span>
                             <span>→</span>
                         </a>
                     </div>
@@ -473,7 +502,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN: PROYECTOS ELÉCTRICOS DE BAJA TENSIÓN (INGENIERÍA) -->
+    <!-- SECCIÓN: PROYECTOS ELÉCTRICOS DE BAJA TENSIÓN (RESUMEN) -->
     <section id="proyectos-bt" class="py-16 sm:py-24 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-12">
@@ -483,7 +512,7 @@
                         Proyectos Eléctricos de Baja Tensión y Legalización Industrial
                     </h2>
                     <p class="text-slate-600 mt-4 text-base leading-relaxed">
-                        De acuerdo con la Instrucción Técnica Complementaria <strong>ITC-BT-04</strong> del Reglamento Electrotécnico para Baja Tensión, determinadas instalaciones requieren la redacción de un <strong>Proyecto Técnico firmado por Ingeniero Competente</strong> (<a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/" target="_blank" rel="noopener" class="text-brand-900 font-bold underline underline-offset-4 hover:text-volt-500">Javier de los Reyes Cortés</a>), Dirección de Obra e Inspección Inicial por Organismo de Control (OCA) antes de su puesta en servicio.
+                        De acuerdo con la Instrucción Técnica Complementaria <strong>ITC-BT-04</strong> del Reglamento Electrotécnico para Baja Tensión, determinadas instalaciones requieren la redacción de un <strong>Proyecto Técnico firmado por Ingeniero Competente</strong> (<a href="ingenieria-proyectos.html#perfil-ingeniero" class="text-brand-900 font-bold underline underline-offset-4 hover:text-volt-500">Javier de los Reyes Cortés, Colegiado Nº 27.041</a>), Dirección de Obra e Inspección Inicial por Organismo de Control (OCA) antes de su puesta en servicio.
                     </p>
                 </div>
                 <div class="lg:col-span-5 bg-[#F8FAFC] border border-slate-300 rounded-sm p-6">
@@ -496,9 +525,8 @@
                         <li>• Certificado de Dirección y Terminación de Obra (CDO).</li>
                         <li>• Coordinación integral con EICI / OCA y registro en Industria CAM.</li>
                     </ul>
-                    <a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/proyectos.html" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-mono font-bold text-volt-500 hover:text-brand-900 transition">
-                        <span>Ver proyectos en el Porfolio del Ingeniero</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    <a href="ingenieria-proyectos.html#proyectos-realizados" class="inline-flex items-center gap-2 text-xs font-mono font-bold text-volt-500 hover:text-brand-900 transition">
+                        <span>Ver proyectos visados y memoria técnica (PDF) →</span>
                     </a>
                 </div>
             </div>
@@ -522,9 +550,9 @@
 
                 <div class="bg-[#F8FAFC] p-6 rounded-sm border border-slate-200">
                     <span class="font-mono text-xs font-bold text-volt-500 block mb-2">03 / ITC-BT-29 Y GARAJES</span>
-                    <h3 class="text-lg font-bold text-brand-900 mb-2">Garajes y Locales con Riesgo</h3>
+                    <h3 class="text-lg font-bold text-brand-900 mb-2">Desclasificación Garajes ATEX</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">
-                        Garajes con ventilación forzada o más de 5 plazas (ventilación natural), locales húmedos/mojados (&gt; 10 kW) y clasificación de zonas ATEX.
+                        Garajes con ventilación forzada o más de 5 plazas (ventilación natural), certificados UNE-EN 60079-10 y locales húmedos/mojados (&gt; 10 kW).
                     </p>
                 </div>
 
@@ -539,10 +567,10 @@
         </div>
     </section>
 
-    <!-- SECCIÓN: TRAYECTORIA CORPORATIVA (+20 AÑOS) Y PORFOLIO DEL INGENIERO -->
+    <!-- SECCIÓN: TRAYECTORIA CORPORATIVA (+20 AÑOS) -->
     <section id="trayectoria" class="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-7 space-y-5">
                     <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Sobre Nosotros · Desde 2006</span>
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 tracking-tight">
@@ -552,10 +580,8 @@
                         Fundada en <strong>2006</strong> y con sede técnica en Madrid (C/ Algorta, 21), <strong>REYCO Sistemas Eléctricos S.L.</strong> cuenta con más de dos décadas de experiencia asesorando a particulares, comunidades de propietarios, administradores de fincas, arquitectos, inmobiliarias y empresas.
                     </p>
                     <p class="text-slate-600 text-base leading-relaxed">
-                        Nuestro valor diferencial reside en integrar bajo una misma firma la <strong>Dirección Técnica de Ingeniería</strong> —a cargo del Ingeniero Técnico Industrial y la condición de <strong>Empresa Instaladora Autorizada en Baja Tensión</strong>. Esto nos permite resolver desde un certificado energético o un boletín doméstico hasta un proyecto complejo de actividad comercial o industrial sin intermediarios.
+                        Nuestro valor diferencial reside en integrar bajo una misma firma la <strong>Dirección Técnica de Ingeniería</strong> —a cargo del Ingeniero Técnico Industrial Javier de los Reyes Cortés— y la condición de <strong>Empresa Instaladora Autorizada en Baja Tensión</strong>. Esto nos permite resolver desde un certificado energético o un boletín doméstico hasta un proyecto complejo de actividad comercial o industrial sin intermediarios.
                     </p>
-
-
                 </div>
 
                 <div class="lg:col-span-5">
@@ -572,7 +598,17 @@
                             <p class="text-xs text-slate-600 mt-2">Registro telemático en Industria, EICI/OCA y CAM.</p>
                         </div>
 
-                        
+                        <div class="bg-white border border-slate-300 rounded-sm p-6">
+                            <span class="font-mono text-3xl sm:text-4xl font-extrabold text-brand-900 block">24-48h</span>
+                            <span class="font-mono text-xs font-bold uppercase text-volt-500 mt-1 block">Plazo Ágil</span>
+                            <p class="text-xs text-slate-600 mt-2">Emisión rápida de boletines CIE y certificados CEE.</p>
+                        </div>
+
+                        <div class="bg-white border border-slate-300 rounded-sm p-6">
+                            <span class="font-mono text-3xl sm:text-4xl font-extrabold text-brand-900 block">REBT</span>
+                            <span class="font-mono text-xs font-bold uppercase text-volt-500 mt-1 block">Garantía Técnica</span>
+                            <p class="text-xs text-slate-600 mt-2">Firma colegiada y empresa instaladora habilitada.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -588,7 +624,7 @@
                     Solicita Presupuesto o Consulta Técnica con REYCO
                 </h2>
                 <p class="text-slate-600 mt-2 text-base leading-relaxed">
-                    Indícanos qué servicio necesitas (Proyecto Eléctrico de Baja Tensión, Boletín CIE o Certificado Energético CEE) y te responderemos directamente. También puedes acceder a los formularios específicos de <a href="boletines.html#formulario-cita" class="text-brand-900 font-bold underline underline-offset-4">Boletines CIE</a> o <a href="certificado-energetico.html#solicitar-cee" class="text-brand-900 font-bold underline underline-offset-4">Certificados Energéticos</a>.
+                    Indícanos qué servicio necesitas (Proyecto Eléctrico de Baja Tensión, Boletín CIE o Certificado Energético CEE) y te responderemos directamente. También puedes acceder a los formularios específicos de <a href="boletines.html#formulario-cita" class="text-brand-900 font-bold underline underline-offset-4">Boletines CIE</a>, <a href="certificado-energetico.html#solicitar-cee" class="text-brand-900 font-bold underline underline-offset-4">Certificados Energéticos</a> o <a href="ingenieria-proyectos.html#contacto-ingenieria" class="text-brand-900 font-bold underline underline-offset-4">Proyectos e Ingeniería</a>.
                 </p>
             </div>
 
@@ -620,9 +656,10 @@
                                 Área de Servicio <span class="text-red-600">*</span>
                             </label>
                             <select id="home-servicio" class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
-                                <option value="Proyecto Eléctrico de Baja Tensión (ITC-BT-04)">Proyecto Eléctrico de Baja Tensión (ITC-BT-04)</option>
                                 <option value="Boletín Eléctrico CIE (200 € + IVA todo incluido)">Boletín Eléctrico CIE (200 € + IVA todo incluido)</option>
                                 <option value="Certificado de Eficiencia Energética CEE (Desde 50 €)">Certificado de Eficiencia Energética CEE (Desde 50 €)</option>
+                                <option value="Proyecto Eléctrico de Baja Tensión (ITC-BT-04)">Proyecto Eléctrico de Baja Tensión (ITC-BT-04)</option>
+                                <option value="Desclasificación de Garaje ATEX">Desclasificación de Garaje ATEX</option>
                                 <option value="Adecuación de Instalación / Cuadro Eléctrico REBT">Adecuación de Instalación / Cuadro Eléctrico REBT</option>
                             </select>
                         </div>
@@ -651,6 +688,7 @@
                             <span>Enviar Consulta por WhatsApp</span>
                         </button>
                         <a href="tel:+34673653349" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-mono font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-phone text-sm text-volt-400"></i>
                             <span>Llamar: 673 653 349</span>
                         </a>
                     </div>
@@ -658,34 +696,62 @@
             </div>
         </div>
     </section>
-
-    <!-- FOOTER CORPORATIVO CON CONEXIÓN ENTRE TODAS LAS PÁGINAS Y PORFOLIO -->
+<!-- SECCIÓN SEO LOCAL: ZONAS DE ACTUACIÓN EN MADRID -->
+    <section class="py-12 bg-[#F8FAFC] border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-b border-slate-200 pb-4 mb-5">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-500">Cobertura Técnica · Comunidad de Madrid</span>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-brand-900 mt-1">
+                    Servicio de Ingeniería Eléctrica, Boletines CIE y Certificados CEE en todo Madrid
+                </h2>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                Desplazamiento técnico directo desde nuestra sede en <strong>Madrid Capital (Carabanchel · 28019)</strong> a todos los distritos y municipios de la Comunidad de Madrid para emisión de boletines eléctricos, certificados de eficiencia energética y dirección de proyectos de baja tensión:
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs text-slate-700 font-medium">
+                <div class="bg-white border border-slate-200 p-3 rounded-sm">
+                    <strong class="text-brand-900 block font-mono mb-1">Madrid Capital</strong>
+                    Centro, Salamanca, Chamberí, Chamartín, Retiro, Arganzuela, Carabanchel, Latina, Usera, Vallecas, Moncloa, Tetuán y Hortaleza.
+                </div>
+                <div class="bg-white border border-slate-200 p-3 rounded-sm">
+                    <strong class="text-brand-900 block font-mono mb-1">Zona Sur</strong>
+                    Getafe, Leganés, Móstoles, Alcorcón, Fuenlabrada, Parla, Pinto, Valdemoro y Aranjuez.
+                </div>
+                <div class="bg-white border border-slate-200 p-3 rounded-sm">
+                    <strong class="text-brand-900 block font-mono mb-1">Zona Norte y Noroeste</strong>
+                    Alcobendas, San Sebastián de los Reyes, Tres Cantos, Colmenar Viejo, Pozuelo de Alarcón, Majadahonda y Las Rozas.
+                </div>
+                <div class="bg-white border border-slate-200 p-3 rounded-sm">
+                    <strong class="text-brand-900 block font-mono mb-1">Corredor del Henares y Este</strong>
+                    Alcalá de Henares, Torrejón de Ardoz, Coslada, San Fernando de Henares, Rivas-Vaciamadrid y Arganda del Rey.
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER CORPORATIVO UNIFICADO -->
     <footer class="bg-brand-950 text-slate-400 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
                 <div>
-                    <div class="flex items-center gap-3 text-white mb-4">
-                        <div class="w-8 h-8 rounded-sm bg-white text-brand-900 font-mono font-bold text-sm flex items-center justify-center">
-                            R/C
-                        </div>
+                    <a href="index.html" class="inline-flex items-center gap-3 text-white mb-4 group">
+                        <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-10 h-10 rounded-full object-cover bg-white p-0.5 border border-slate-700 shrink-0">
                         <div>
-                            <span class="text-lg font-extrabold tracking-tight block leading-none">REYCO</span>
-                            <span class="text-[10px] text-slate-400 uppercase tracking-widest">Sistemas Eléctricos S.L.</span>
+                            <span class="text-lg font-extrabold tracking-tight block leading-none group-hover:text-slate-200 transition">REYCO</span>
+                            <span class="text-[10px] text-slate-400 uppercase tracking-widest block mt-0.5">Sistemas Eléctricos S.L.</span>
                         </div>
-                    </div>
+                    </a>
                     <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Empresa de Ingeniería Eléctrica e Instaladora Autorizada en Baja Tensión con <strong class="text-white">más de 20 años de experiencia (desde 2006)</strong> en la Comunidad de Madrid. Dirección técnica: <a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/" target="_blank" rel="noopener" class="text-white underline underline-offset-4 hover:text-slate-200">Javier de los Reyes Cortés</a>.
+                        Empresa de Ingeniería Eléctrica e Instaladora Autorizada en Baja Tensión con <strong class="text-white">más de 20 años de experiencia (desde 2006)</strong> en la Comunidad de Madrid. Dirección técnica: <a href="ingenieria-proyectos.html#perfil-ingeniero" class="text-white underline underline-offset-4 hover:text-slate-200">Javier de los Reyes Cortés</a>.
                     </p>
                 </div>
 
                 <div>
                     <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Páginas y Servicios</h4>
                     <ul class="text-xs sm:text-sm text-slate-400 space-y-2">
-                        <li><a href="index.html" class="hover:text-white transition">Inicio · Ingeniería Eléctrica</a></li>
+                        <li><a href="index.html" class="text-white hover:underline transition">Inicio · Ingeniería Eléctrica</a></li>
                         <li><a href="boletines.html" class="hover:text-white transition">Boletines Eléctricos CIE (200 € + IVA)</a></li>
                         <li><a href="certificado-energetico.html" class="hover:text-white transition">Certificados Energéticos CEE (Desde 50 €)</a></li>
-                        <li><a href="#proyectos-bt" class="hover:text-white transition">Proyectos Eléctricos Baja Tensión</a></li>
-                        <li><a href="https://javierdelosreyesing.github.io/Portfolio_JAVIER_DE_LOS_REYES_CORTES/" target="_blank" rel="noopener" class="text-white hover:underline transition">Porfolio Ingeniero · Javier de los Reyes Cortés ↗</a></li>
+                        <li><a href="ingenieria-proyectos.html" class="hover:text-white transition">Proyectos Eléctricos e Ingeniería BT</a></li>
                     </ul>
                 </div>
 
@@ -703,6 +769,7 @@
                             </a>
                         </li>
                         <li>C/ Algorta, 21 · 28019 Madrid</li>
+                        <li>Lunes a Viernes · 08:30 – 20:00 h</li>
                     </ul>
                 </div>
             </div>
@@ -714,28 +781,40 @@
         </div>
     </footer>
 
+    <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
+    <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
+        <a href="tel:+34673653349" class="flex items-center justify-center gap-2 bg-brand-900 text-white font-mono font-bold text-xs py-3 rounded-sm">
+            <i class="fa-solid fa-phone text-volt-400"></i>
+            <span>Llamar 673 653 349</span>
+        </a>
+        <a href="https://wa.me/34673653349?text=Hola%20REYCO%20Sistemas%20El%C3%A9ctricos%2C%20solicito%20informaci%C3%B3n%20y%20presupuesto." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 bg-[#16A34A] text-white font-bold text-xs py-3 rounded-sm">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>WhatsApp Directo</span>
+        </a>
+    </div>
+
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const yearEl = document.getElementById('current-year');
             if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-            // Menú móvil
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
             if (mobileMenuBtn && mobileMenu) {
                 mobileMenuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
                 });
                 mobileNavLinks.forEach(link => {
                     link.addEventListener('click', () => {
                         mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
                     });
                 });
             }
 
-            // Formulario de consulta directa por WhatsApp
             const homeForm = document.getElementById('home-contact-form');
 
             function validarCampo(input, condicion) {
@@ -783,7 +862,5 @@
             }
         });
     </script>
-
-	
-	</body>
+</body>
 </html>
