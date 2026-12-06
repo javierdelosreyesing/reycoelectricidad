@@ -532,6 +532,12 @@
 
             <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
                 <form id="ingenieria-form" novalidate class="space-y-6">
+                    <!-- Campo Honeypot invisible anti-spam -->
+                    <div class="hidden" aria-hidden="true">
+                        <label for="ing-website">No rellenar este campo</label>
+                        <input type="text" id="ing-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
                             <label for="ing-nombre" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -583,6 +589,32 @@
                         </label>
                         <textarea id="ing-detalles" rows="3" placeholder="Ej. Local de hostelería de 130 m² en Madrid, potencia prevista 25 kW, necesitamos proyecto visado y legalización..."
                             class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition"></textarea>
+                    </div>
+
+                    <!-- BLOQUE DE CONSENTIMIENTO LEGAL RGPD / LOPDGDD / LSSI-CE -->
+                    <div class="bg-white border border-slate-200 rounded-sm p-4 space-y-3">
+                        <div>
+                            <label for="ing-rgpd" class="flex items-start gap-2.5 text-xs text-slate-700 cursor-pointer">
+                                <input type="checkbox" id="ing-rgpd" required class="mt-0.5 accent-brand-900 shrink-0">
+                                <span>
+                                    He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener" class="underline font-bold text-brand-900 hover:text-volt-500">Política de Privacidad</a> y autorizo a <strong>REYCO Sistemas Eléctricos S.L.</strong> a incorporar mis datos en su base de datos de clientes para estudiar el proyecto y elaborar oferta técnica. <span class="text-red-600 font-bold">*</span>
+                                </span>
+                            </label>
+                            <p id="ing-rgpd-error" class="hidden text-xs text-red-600 mt-1 pl-6">Debes aceptar el registro de tus datos para enviar la solicitud.</p>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-100">
+                            <label for="ing-comercial" class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+                                <input type="checkbox" id="ing-comercial" class="mt-0.5 accent-brand-900 shrink-0">
+                                <span>
+                                    Autorizo expresamente a <strong>REYCO Sistemas Eléctricos S.L.</strong> a conservar mis datos en su base de datos con <strong>fines comerciales</strong> para enviarme recordatorios reglamentarios (revisiones periódicas OCA cada 5 años), novedades REBT y servicios de ingeniería (puedes darte de baja en cualquier momento).
+                                </span>
+                            </label>
+                        </div>
+
+                        <p class="text-[11px] text-slate-500 leading-relaxed pt-1">
+                            <strong>Información básica sobre Protección de Datos:</strong> Responsable: REYCO SISTEMAS ELÉCTRICOS S.L. (C/ Algorta, 21, 28019 Madrid). Finalidad: Gestión de presupuestos de proyectos eléctricos e ingeniería y, si lo autorizas, envío de información comercial propia. Legitimación: Consentimiento del interesado (art. 6.1.a RGPD). Destinatarios: No se ceden datos a terceros salvo obligación legal. Derechos: Acceso, rectificación, supresión y oposición en <a href="mailto:javier.delosreyes.ing@gmail.com" class="underline">javier.delosreyes.ing@gmail.com</a>.
+                        </p>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -712,11 +744,15 @@
 
             <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
                 <p>© <span id="current-year"></span> REYCO SISTEMAS ELÉCTRICOS S.L. Todos los derechos reservados.</p>
-                <p class="font-mono">Ingeniería Eléctrica · Javier de los Reyes Cortés · Comunidad de Madrid</p>
+                <div class="flex flex-wrap items-center gap-4 font-mono">
+                    <a href="privacidad.html" class="hover:text-slate-300 underline underline-offset-4 transition">Política de Privacidad y Aviso Legal</a>
+                    <span>· Ingeniería Eléctrica · Madrid</span>
+                </div>
             </div>
         </div>
     </footer>
     <script src="search.js" defer></script>
+    <script src="leads.js" defer></script>
 
     <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
     <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
@@ -776,6 +812,10 @@
                     const tipoInput = document.getElementById('ing-tipo');
                     const ubicacionInput = document.getElementById('ing-ubicacion');
                     const detallesInput = document.getElementById('ing-detalles');
+                    const rgpdInput = document.getElementById('ing-rgpd');
+                    const rgpdError = document.getElementById('ing-rgpd-error');
+                    const comercialInput = document.getElementById('ing-comercial');
+                    const honeypotInput = document.getElementById('ing-website');
 
                     const telRegex = /^[0-9+\s()-]{9,18}$/;
 
@@ -783,10 +823,40 @@
                     const vTel = validarCampo(telInput, telRegex.test(telInput.value.trim()));
                     const vUbicacion = validarCampo(ubicacionInput, ubicacionInput.value.trim().length >= 2);
 
-                    if (!vNombre || !vTel || !vUbicacion) return;
+                    let vRgpd = true;
+                    if (!rgpdInput.checked) {
+                        rgpdError.classList.remove('hidden');
+                        vRgpd = false;
+                    } else {
+                        rgpdError.classList.add('hidden');
+                    }
 
+                    if (!vNombre || !vTel || !vUbicacion || !vRgpd) return;
+
+                    const refCode = window.REYCOLeads
+                        ? window.REYCOLeads.generarReferencia('ING')
+                        : 'ING-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+
+                    const aceptaComercial = Boolean(comercialInput && comercialInput.checked);
+
+                    // 1. Registrar en Supabase con consentimiento RGPD y comercial
+                    if (window.REYCOLeads) {
+                        window.REYCOLeads.registrarSolicitud({
+                            referencia: refCode,
+                            servicio: tipoInput.value,
+                            nombre: nombreInput.value.trim(),
+                            telefono: telInput.value.trim(),
+                            ubicacion: ubicacionInput.value.trim(),
+                            detalles: detallesInput.value.trim() || 'Solicito valoración técnica y honorarios',
+                            aceptaComercial: aceptaComercial,
+                            honeypot: honeypotInput ? honeypotInput.value : ''
+                        });
+                    }
+
+                    // 2. Abrir WhatsApp con referencia incluida
                     const textoWhatsApp =
                         `Hola *REYCO Sistemas Eléctricos S.L.*, solicito presupuesto para un *Proyecto Eléctrico / Ingeniería BT*:\n\n` +
+                        `• *Referencia:* ${refCode}\n` +
                         `• *Nombre / Empresa:* ${nombreInput.value.trim()}\n` +
                         `• *Teléfono:* ${telInput.value.trim()}\n` +
                         `• *Tipo de Proyecto:* ${tipoInput.value}\n` +
