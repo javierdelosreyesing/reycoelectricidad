@@ -385,6 +385,12 @@
 
             <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
                 <form id="inmo-form" novalidate class="space-y-6">
+                    <!-- Campo Honeypot invisible anti-spam -->
+                    <div class="hidden" aria-hidden="true">
+                        <label for="inmo-website">No rellenar este campo</label>
+                        <input type="text" id="inmo-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
                             <label for="inmo-agencia" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -434,6 +440,32 @@
                         </label>
                         <textarea id="inmo-detalles" rows="3" placeholder="Ej. Piso de 75 m² en Carabanchel, firma en notaría el jueves, llaves disponibles en nuestra oficina..."
                             class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition"></textarea>
+                    </div>
+
+                    <!-- BLOQUE DE CONSENTIMIENTO LEGAL RGPD / LOPDGDD / LSSI-CE -->
+                    <div class="bg-white border border-slate-200 rounded-sm p-4 space-y-3">
+                        <div>
+                            <label class="flex items-start gap-2.5 text-xs text-slate-700 cursor-pointer">
+                                <input type="checkbox" id="inmo-rgpd" required class="mt-0.5 accent-brand-900 shrink-0">
+                                <span>
+                                    He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener" class="underline font-bold text-brand-900 hover:text-volt-500">Política de Privacidad</a> y autorizo a <strong>REYCO Sistemas Eléctricos S.L.</strong> a incorporar mis datos en su base de datos de clientes para gestionar esta solicitud y presupuestos relacionados. <span class="text-red-600 font-bold">*</span>
+                                </span>
+                            </label>
+                            <p class="error-msg hidden text-xs text-red-600 mt-1 pl-6">Debes aceptar el registro de tus datos para tramitar la solicitud.</p>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-100">
+                            <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+                                <input type="checkbox" id="inmo-comercial" class="mt-0.5 accent-brand-900 shrink-0">
+                                <span>
+                                    Autorizo expresamente a <strong>REYCO Sistemas Eléctricos S.L.</strong> a conservar mis datos en su base de datos con <strong>fines comerciales</strong> para enviarme tarifas profesionales, novedades normativas REBT/CEE y ofertas de servicios técnicos (puedes darte de baja en cualquier momento).
+                                </span>
+                            </label>
+                        </div>
+
+                        <p class="text-[11px] text-slate-500 leading-relaxed pt-1">
+                            <strong>Información básica sobre Protección de Datos:</strong> Responsable: REYCO SISTEMAS ELÉCTRICOS S.L. (C/ Algorta, 21, 28019 Madrid). Finalidad: Gestión de solicitudes técnicas y, si lo autorizas, envío de información comercial propia. Legitimación: Consentimiento del interesado (art. 6.1.a RGPD). Destinatarios: No se ceden datos a terceros salvo obligación legal. Derechos: Acceso, rectificación, supresión y oposición en <a href="mailto:javier.delosreyes.ing@gmail.com" class="underline">javier.delosreyes.ing@gmail.com</a>.
+                        </p>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -563,11 +595,15 @@
 
             <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
                 <p>© <span id="current-year"></span> REYCO SISTEMAS ELÉCTRICOS S.L. Todos los derechos reservados.</p>
-                <p class="font-mono">Certificados CEE desde 50 € · Boletines CIE 200 € · Comunidad de Madrid</p>
+                <div class="flex flex-wrap items-center gap-4 font-mono">
+                    <a href="privacidad.html" class="hover:text-slate-300 underline underline-offset-4 transition">Política de Privacidad y Aviso Legal</a>
+                    <span>· Comunidad de Madrid</span>
+                </div>
             </div>
         </div>
     </footer>
     <script src="search.js" defer></script>
+    <script src="leads.js" defer></script>
 
     <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
     <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
@@ -606,7 +642,8 @@
             const inmoForm = document.getElementById('inmo-form');
 
             function validarCampo(input, condicion) {
-                const msg = input.parentElement.querySelector('.error-msg');
+                const container = input.closest('div');
+                const msg = container ? container.querySelector('.error-msg') : null;
                 if (!condicion) {
                     input.classList.add('border-red-600');
                     if (msg) msg.classList.remove('hidden');
@@ -627,17 +664,40 @@
                     const servicioInput = document.getElementById('inmo-servicio');
                     const ubicacionInput = document.getElementById('inmo-ubicacion');
                     const detallesInput = document.getElementById('inmo-detalles');
+                    const rgpdInput = document.getElementById('inmo-rgpd');
+                    const comercialInput = document.getElementById('inmo-comercial');
+                    const honeypotInput = document.getElementById('inmo-website');
 
                     const telRegex = /^[0-9+\s()-]{9,18}$/;
 
                     const vAgencia = validarCampo(agenciaInput, agenciaInput.value.trim().length >= 2);
                     const vTel = validarCampo(telInput, telRegex.test(telInput.value.trim()));
                     const vUbicacion = validarCampo(ubicacionInput, ubicacionInput.value.trim().length >= 2);
+                    const vRgpd = validarCampo(rgpdInput, rgpdInput && rgpdInput.checked);
 
-                    if (!vAgencia || !vTel || !vUbicacion) return;
+                    if (!vAgencia || !vTel || !vUbicacion || !vRgpd) return;
 
+                    const ref = window.REYCOLeads ? window.REYCOLeads.generarReferencia('INM') : '';
+                    const aceptaComercial = Boolean(comercialInput && comercialInput.checked);
+
+                    // 1. Registrar en Supabase con el estado exacto de consentimiento RGPD y comercial
+                    if (window.REYCOLeads) {
+                        window.REYCOLeads.registrarSolicitud({
+                            referencia: ref,
+                            servicio: servicioInput.value,
+                            nombre: agenciaInput.value.trim(),
+                            telefono: telInput.value.trim(),
+                            ubicacion: ubicacionInput.value.trim(),
+                            detalles: detallesInput.value.trim(),
+                            aceptaComercial: aceptaComercial,
+                            honeypot: honeypotInput ? honeypotInput.value : ''
+                        });
+                    }
+
+                    // 2. Abrir WhatsApp con la referencia generada
                     const textoWhatsApp =
-                        `Hola *REYCO Sistemas Eléctricos S.L.*, solicito un encargo desde el canal profesional:\n\n` +
+                        `Hola *REYCO Sistemas Eléctricos S.L.*, solicito un encargo desde el canal profesional` +
+                        (ref ? ` (Ref: *${ref}*)` : '') + `:\n\n` +
                         `• *Agencia / Contacto:* ${agenciaInput.value.trim()}\n` +
                         `• *Teléfono:* ${telInput.value.trim()}\n` +
                         `• *Servicio:* ${servicioInput.value}\n` +
