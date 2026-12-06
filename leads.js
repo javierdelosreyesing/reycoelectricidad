@@ -1,75 +1,78 @@
-/**
- * REYCO Sistemas Eléctricos S.L. — Conector de Base de Datos (Supabase REST)
- * Archivo: leads.js
- */
 (function () {
     'use strict';
 
+    // 1. CONFIGURACIÓN SUPABASE REYCO (ReycoSistemasElectricos_DATABASE)
     const SUPABASE_URL = 'https://eidetakeshhqfmqreulk.supabase.co';
     const SUPABASE_ANON_KEY = 'sb_publishable_sbidDJOOKgUQ5Qh5F4d2BQ_0nM4oB1R';
+    const SUPABASE_TABLE = 'solicitudes_clientes';
 
-    function generarReferencia(prefijo = 'REY') {
+    // 2. GENERADOR DE REFERENCIA ÚNICA
+    function generarReferencia(prefijo) {
+        const cleanPrefix = (prefijo || 'REY').toUpperCase().replace(/[^A-Z0-9]/g, '');
         const year = new Date().getFullYear();
         const rand = Math.floor(1000 + Math.random() * 9000);
-        return `${prefijo}-${year}-${rand}`;
+        return `${cleanPrefix}-${year}-${rand}`;
     }
 
-    function obtenerPaginaOrigen() {
-        const path = window.location.pathname.split('/').pop() || 'index.html';
-        return path.replace('.html', '');
-    }
-
+    // 3. REGISTRO DE SOLICITUD EN SUPABASE
     async function registrarSolicitud(datos) {
-        if (!SUPABASE_URL.includes('supabase.co') || SUPABASE_ANON_KEY.startsWith('TU_')) {
-            console.warn('[REYCO Leads] Configura SUPABASE_URL y SUPABASE_ANON_KEY en leads.js');
-            return null;
-        }
-
-        // Protección anti-spam (Honeypot)
-        if (datos.honeypot && datos.honeypot.trim() !== '') {
-            return null;
-        }
-
-        const payload = {
-            referencia: datos.referencia || generarReferencia(),
-            pagina_origen: obtenerPaginaOrigen(),
-            servicio: String(datos.servicio || 'Consulta General').slice(0, 150),
-            cliente_nombre: String(datos.nombre || '').trim().slice(0, 150),
-            telefono: String(datos.telefono || '').trim().slice(0, 30),
-            ubicacion: String(datos.ubicacion || 'Madrid').trim().slice(0, 150),
-            detalles: String(datos.detalles || '').trim().slice(0, 2000),
-            rgpd_aceptado: true,
-            acepta_comunicaciones_comerciales: Boolean(datos.aceptaComercial),
-            texto_consentimiento_version: 'v1.0-2026',
-            estado: 'Pendiente'
-        };
-
         try {
-            const response = await fetch(`${SUPABASE_URL}/rest/v1/solicitudes_clientes`, {
+            // Protección anti-spam (Honeypot)
+            if (datos && datos.honeypot && String(datos.honeypot).trim() !== '') {
+                return { ok: false, motivo: 'spam_detectado' };
+            }
+
+            if (!SUPABASE_ANON_KEY || SUPABASE_ANON_KEY.includes('PEGA_AQUI')) {
+                console.warn('[REYCO Leads] Configura SUPABASE_ANON_KEY en leads.js');
+                return { ok: false, motivo: 'sin_configurar' };
+            }
+
+            const payload = {
+                referencia: datos.referencia || generarReferencia('REY'),
+                servicio: datos.servicio || 'Consulta Web',
+                nombre: datos.nombre || 'Sin nombre',
+                telefono: datos.telefono || '',
+                ubicacion: datos.ubicacion || '',
+                detalles: datos.detalles || '',
+                acepta_rgpd: true,
+                acepta_comercial: Boolean(datos.aceptaComercial),
+                origen_pagina: window.location.pathname || '/'
+            };
+
+            const headers = {
+                'Content-Type': 'application/json',
+                'apikey': SUPABASE_ANON_KEY,
+                'Prefer': 'return=minimal'
+            };
+
+            // Solo añadir Authorization Bearer si es la clave JWT clásica (eyJ...)
+            if (SUPABASE_ANON_KEY.startsWith('eyJ')) {
+                headers['Authorization'] = `Bearer ${SUPABASE_ANON_KEY}`;
+            }
+
+            const response = await fetch(`${SUPABASE_URL}/rest/v1/${SUPABASE_TABLE}`, {
                 method: 'POST',
-                keepalive: true,
-                headers: {
-                    'Content-Type': 'application/json',
-                    'apikey': SUPABASE_ANON_KEY,
-                    'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
-                    'Prefer': 'return=minimal'
-                },
-                body: JSON.stringify(payload)
+                headers: headers,
+                body: JSON.stringify(payload),
+                keepalive: true
             });
 
             if (!response.ok) {
-                console.error('[REYCO Leads] Error HTTP Supabase:', response.status);
-                return null;
+                const errText = await response.text();
+                console.error('[REYCO Leads] Error al guardar en Supabase:', response.status, errText);
+                return { ok: false, status: response.status, error: errText };
             }
-            return payload.referencia;
+
+            console.info('[REYCO Leads] Registro guardado correctamente:', payload.referencia);
+            return { ok: true, referencia: payload.referencia };
         } catch (err) {
-            console.error('[REYCO Leads] Error de red:', err);
-            return null;
+            console.error('[REYCO Leads] Error de red al conectar con Supabase:', err);
+            return { ok: false, error: err.message };
         }
     }
 
     window.REYCOLeads = {
-        registrarSolicitud,
-        generarReferencia
+        generarReferencia,
+        registrarSolicitud
     };
 })();
