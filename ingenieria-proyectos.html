@@ -5,21 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyectos Eléctricos de Baja Tensión e Ingeniería en Madrid | REYCO Sistemas Eléctricos S.L.</title>
     <meta name="description" content="Redacción y visado de proyectos eléctricos de Baja Tensión (ITC-BT-04), locales de pública concurrencia, desclasificación de garajes ATEX y dirección de obra en Madrid. Javier de los Reyes Cortés, Ingeniero Técnico Industrial.">
-    <meta name="keywords" content="proyecto electrico Madrid, ingeniero electrico Madrid, licencia apertura local Madrid, desclasificacion garajes ATEX, memoria tecnica diseño REBT, REYCO">
-    <meta name="author" content="REYCO Sistemas Eléctricos S.L.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://reycosistemaselectricos.es/ingenieria-proyectos.html">
 
-    <!-- Tailwind CSS vía CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Proyectos Eléctricos de Baja Tensión e Ingeniería en Madrid | REYCO">
+    <meta property="og:description" content="Proyectos visados REBT, licencias de apertura (ITC-BT-28), desclasificación de garajes ATEX y dirección de obra en Madrid.">
+    <meta property="og:url" content="https://reycosistemaselectricos.es/ingenieria-proyectos.html">
+    <meta property="og:image" content="https://reycosistemaselectricos.es/logo.png">
+
+<!-- CSS Estático Optimizado -->
+    <link rel="stylesheet" href="styles.css">
+
     <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
 
     <script>
         tailwind.config = {
@@ -48,6 +54,10 @@
         }
     </script>
 
+    <style>
+        img { -webkit-user-drag: none; }
+    </style>
+
     <link rel="icon" type="image/png" href="logo.png">
 
     <!-- Datos Estructurados Schema.org -->
@@ -74,70 +84,15 @@
     }
     </script>
 </head>
-<style>
-  body {
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-  }
-  input, textarea, select {
-    -webkit-user-select: text;
-    -moz-user-select: text;
-    -ms-user-select: text;
-    user-select: text;
-  }
-  img {
-    -webkit-user-drag: none;
-    pointer-events: none;
-  }
-</style>
-
-<script>
-(function() {
-  document.addEventListener("contextmenu", function(e) {
-    e.preventDefault();
-  }, false);
-
-  document.addEventListener("keydown", function(e) {
-    const key = e.key.toLowerCase();
-    if (e.key === "F12" || e.keyCode === 123) {
-      e.preventDefault();
-      return false;
-    }
-    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i", "j", "c", "k"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    if (e.metaKey && e.altKey && ["i", "j", "c", "u"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    if ((e.ctrlKey || e.metaKey) && ["u", "s", "p"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-  }, false);
-
-  setInterval(function() {
-    const t0 = performance.now();
-    debugger;
-    const t1 = performance.now();
-    if (t1 - t0 > 100) {
-      document.body.innerHTML = "<div style='display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;background:#0F172A;color:#fff;text-align:center;padding:2rem;'><div><h2 style='font-size:1.5rem;font-weight:bold;'>Acceso restringido</h2><p style='margin-top:0.5rem;color:#94a3b8;'>Cierra las herramientas de inspección y recarga la página.</p></div></div>";
-    }
-  }, 1000);
-})();
-</script>
-<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white">
+<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white pb-16 lg:pb-0">
 
     <!-- Barra Superior Corporativa -->
     <div class="bg-brand-900 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
-            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
-                <span class="font-semibold text-white">
-                    REYCO SISTEMAS ELÉCTRICOS S.L.
-                </span>
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+                <span class="font-semibold text-white">REYCO SISTEMAS ELÉCTRICOS S.L.</span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="text-slate-300">Departamento de Ingeniería · Proyectos Visados REBT · Madrid</span>
             </div>
             <div class="flex items-center gap-5">
                 <a href="tel:+34673653349" class="hover:text-white transition font-mono font-semibold text-white">
@@ -150,13 +105,12 @@
         </div>
     </div>
 
-    <!-- Cabecera / Navbar Unificada REYCO -->
+    <!-- Cabecera / Navbar Unificada -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20 gap-4">
-                <!-- Logo Corporativo REYCO -->
-                <a href="index.html" title="Volver a la página principal de REYCO Sistemas Eléctricos S.L." class="flex items-center gap-3 shrink-0 group">
-                    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-12 h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
+                <a href="index.html" title="REYCO Sistemas Eléctricos S.L. - Inicio" class="flex items-center gap-3 shrink-0 group">
+                    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
                     <div class="border-l border-slate-200 pl-3">
                         <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
                             REYCO
@@ -167,16 +121,13 @@
                     </div>
                 </a>
 
-                <!-- Navegación Desktop -->
-                <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[13px] xl:text-sm font-medium text-slate-600">
+                <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-6 xl:gap-8 text-[13px] xl:text-sm font-medium text-slate-600">
                     <a href="index.html" class="hover:text-brand-900 transition whitespace-nowrap">Inicio</a>
-                    <a href="boletines.html" class="hover:text-brand-900 transition whitespace-nowrap">Boletines CIE</a>
-                    <a href="certificado-energetico.html" class="hover:text-brand-900 transition whitespace-nowrap">Certificados Energéticos</a>
+                    <a href="boletines.html" class="hover:text-brand-900 transition whitespace-nowrap">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
+                    <a href="certificado-energetico.html" class="hover:text-brand-900 transition whitespace-nowrap">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
                     <a href="ingenieria-proyectos.html" class="text-brand-900 font-bold border-b-2 border-volt-500 py-1 whitespace-nowrap">Proyectos e Ingeniería</a>
-                    <a href="#perfil-ingeniero" class="hover:text-brand-900 transition whitespace-nowrap">Dirección Técnica</a>
                 </nav>
 
-                <!-- CTA Desktop -->
                 <div class="hidden sm:flex items-center gap-2.5 shrink-0">
                     <a href="tel:+34673653349" class="inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 xl:px-4 py-2.5 rounded-sm transition whitespace-nowrap">
                         <i class="fa-solid fa-phone text-xs text-volt-500"></i>
@@ -187,8 +138,7 @@
                     </a>
                 </div>
 
-                <!-- Botón Menú Móvil -->
-                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
@@ -199,8 +149,7 @@
             <a href="index.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Inicio · REYCO Sistemas Eléctricos S.L.</a>
             <a href="boletines.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Boletines Eléctricos CIE (200 € + IVA) →</a>
             <a href="certificado-energetico.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-volt-500 hover:bg-slate-50">Certificados Energéticos CEE (Desde 50 €) →</a>
-            <a href="ingenieria-proyectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-bold text-brand-900 bg-slate-50">Proyectos e Ingeniería BT</a>
-            <a href="#perfil-ingeniero" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Dirección Técnica · Javier de los Reyes</a>
+            <a href="ingenieria-proyectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-bold text-brand-900 bg-slate-50">Proyectos Eléctricos e Ingeniería BT</a>
             <div class="pt-3 grid grid-cols-2 gap-2">
                 <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center gap-1.5 border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm whitespace-nowrap">
                     <i class="fa-solid fa-phone text-xs text-volt-500"></i>
@@ -213,11 +162,22 @@
         </div>
     </header>
 
-    <!-- HERO SECTION CORPORATIVO -->
+    <!-- Subnavegación rápida interna -->
+    <div class="bg-[#F8FAFC] border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-5 overflow-x-auto text-xs font-mono text-slate-600 whitespace-nowrap">
+            <span class="font-bold text-brand-900">En esta página:</span>
+            <a href="#normativa-itc" class="hover:text-volt-500 transition">Normativa ITC-BT-04 y Plazos</a>
+            <a href="#proyectos-realizados" class="hover:text-volt-500 transition font-bold text-volt-500">Porfolio Proyectos Realizados</a>
+            <a href="#perfil-ingeniero" class="hover:text-volt-500 transition">Dirección Técnica (Javier de los Reyes)</a>
+            <a href="#contacto-ingenieria" class="hover:text-volt-500 transition">Solicitar Presupuesto</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
     <section class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
-                
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
                 <!-- Columna Izquierda -->
                 <div class="lg:col-span-7 space-y-6">
                     <div class="inline-flex items-center gap-2.5 text-xs font-mono uppercase tracking-widest text-volt-500 font-bold">
@@ -243,7 +203,6 @@
                         </a>
                     </div>
 
-                    <!-- Tres Pilares Técnicos -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 mt-4 border-t border-slate-200">
                         <div>
                             <span class="font-mono text-xs font-bold text-volt-500 block mb-1">01 / PROYECTO Y VISADO</span>
@@ -428,7 +387,7 @@
             </div>
 
             <div class="space-y-8">
-                <!-- Proyecto 1: Local de Pública Concurrencia -->
+                <!-- Proyecto 1 -->
                 <div class="bg-[#F8FAFC] rounded-sm border border-slate-300 shadow-sm overflow-hidden grid lg:grid-cols-12">
                     <div class="lg:col-span-5 bg-brand-900 flex items-center justify-center p-6 border-b lg:border-b-0 lg:border-r border-slate-300">
                         <img src="Portfolio_JAVIER_DE_LOS_REYES_CORTES/foto-publica-concurrencia.png" alt="Proyecto eléctrico local pública concurrencia Madrid" class="w-full max-h-72 object-contain rounded-sm">
@@ -456,7 +415,7 @@
                     </div>
                 </div>
 
-                <!-- Proyecto 2: Desclasificación de Garajes ATEX -->
+                <!-- Proyecto 2 -->
                 <div class="bg-[#F8FAFC] rounded-sm border border-slate-300 shadow-sm overflow-hidden grid lg:grid-cols-12">
                     <div class="lg:col-span-5 bg-brand-900 flex items-center justify-center p-6 border-b lg:border-b-0 lg:border-l border-slate-300 lg:order-2">
                         <img src="Portfolio_JAVIER_DE_LOS_REYES_CORTES/foto-garajes.png" alt="Certificado desclasificación garaje ATEX Madrid" class="w-full max-h-72 object-contain rounded-sm">
@@ -484,7 +443,7 @@
                     </div>
                 </div>
 
-                <!-- Proyecto 3: Certificación y Auditoría Energética -->
+                <!-- Proyecto 3 -->
                 <div class="bg-[#F8FAFC] rounded-sm border border-slate-300 shadow-sm overflow-hidden grid lg:grid-cols-12">
                     <div class="lg:col-span-5 bg-brand-900 flex items-center justify-center p-6 border-b lg:border-b-0 lg:border-r border-slate-300">
                         <img src="Portfolio_JAVIER_DE_LOS_REYES_CORTES/foto-eficiencia.png" alt="Auditoría y Certificación Energética Madrid" class="w-full max-h-72 object-contain rounded-sm">
@@ -524,31 +483,23 @@
                     <div class="lg:col-span-9">
                         <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-500">Dirección Técnica y Firma de Proyectos</span>
                         <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-900 mt-1">Javier de los Reyes Cortés</h2>
-                        <p class="text-slate-700 text-sm font-semibold mt-1">Graduado en Ingeniería Eléctrica por la Universidad Carlos III de Madrid (UC3M)</p>
-                        <p class="text-slate-600 text-sm leading-relaxed mt-4">
-                            Ingeniero eléctrico especializado en instalaciones de baja tensión, sistemas de protección, control y automatización de redes de transporte y distribución eléctrica (experiencia en Redeia, Siemens Rail Automation y proyectos de edificación e infraestructura en Madrid). Combina el rigor de la ingeniería de alta y baja tensión con la experiencia práctica en ejecución de obra junto al equipo instalador autorizado de <strong>REYCO Sistemas Eléctricos S.L.</strong>
+                        <p class="text-slate-700 text-sm font-semibold mt-1">Graduado en Ingeniería Electrónica Industrial y Automática · Especialista en Instalaciones Eléctricas BT</p>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mt-4">
+                            Al frente del departamento de ingeniería de <strong>REYCO Sistemas Eléctricos S.L.</strong>, redacto, calculo y dirijo proyectos de instalaciones eléctricas de baja tensión, licencias de apertura, desclasificación de garajes y certificación energética en toda la Comunidad de Madrid. La unión entre ingeniería colegiada y nuestro equipo instalador autorizado (activo desde 2006) garantiza que cada proyecto se ejecute sin desviaciones técnicas y supere a la primera las inspecciones EICI/OCA.
                         </p>
-
-                        <!-- Competencias técnicas -->
-                        <div class="mt-6 flex flex-wrap gap-2">
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">AutoCAD</span>
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">CYPE REBT</span>
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">Revit BIM</span>
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">DIALux Evo</span>
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">PVSyst</span>
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">CE3X</span>
-                            <span class="bg-[#F8FAFC] border border-slate-300 text-brand-900 text-xs font-mono font-semibold px-3 py-1 rounded-sm">PSS/E &amp; PSIM</span>
-                        </div>
-
-                        <div class="mt-7 flex flex-wrap gap-3.5">
-                            <a href="Portfolio_JAVIER_DE_LOS_REYES_CORTES/CV Javier de los Reyes.pdf" download class="inline-flex items-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-semibold text-sm px-5 py-3 rounded-sm transition">
-                                <i class="fa-solid fa-file-arrow-down text-volt-400"></i>
-                                <span>Descargar Currículum (PDF)</span>
-                            </a>
-                            <a href="https://www.linkedin.com/in/javier-de-los-reyes-cort%C3%A9s-2565b3210" target="_blank" rel="nofollow noopener" class="inline-flex items-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-semibold text-sm px-5 py-3 rounded-sm transition">
-                                <span>Perfil Profesional LinkedIn</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-volt-500"></i>
-                            </a>
+                        <div class="grid sm:grid-cols-3 gap-4 mt-6 pt-6 border-t border-slate-200 text-xs">
+                            <div class="bg-[#F8FAFC] p-3.5 rounded-sm border border-slate-200">
+                                <span class="font-mono font-bold text-brand-900 block">Software Técnico</span>
+                                <span class="text-slate-600 mt-0.5 block">AutoCAD, CYPELEC REBT, DIALux evo, CE3X</span>
+                            </div>
+                            <div class="bg-[#F8FAFC] p-3.5 rounded-sm border border-slate-200">
+                                <span class="font-mono font-bold text-brand-900 block">Habilitación</span>
+                                <span class="text-slate-600 mt-0.5 block">Firma y Visado Oficial · Dirección de Obra</span>
+                            </div>
+                            <div class="bg-[#F8FAFC] p-3.5 rounded-sm border border-slate-200">
+                                <span class="font-mono font-bold text-brand-900 block">Área de Actuación</span>
+                                <span class="text-slate-600 mt-0.5 block">Madrid Capital y Comunidad de Madrid</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -556,35 +507,36 @@
         </div>
     </section>
 
-    <!-- FORMULARIO DE CONSULTA TÉCNICA DIRECTA -->
+    <!-- SECCIÓN: FORMULARIO DE PRESUPUESTO TÉCNICO -->
     <section id="contacto-ingenieria" class="py-16 sm:py-24 bg-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10">
-                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Presupuesto sin compromiso · Departamento de Ingeniería</span>
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Contacto Directo · Ingeniería REYCO</span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-1 tracking-tight">
-                    Consulta tu Proyecto Eléctrico con REYCO
+                    Solicita Presupuesto para tu Proyecto Eléctrico
                 </h2>
                 <p class="text-slate-600 mt-2 text-base leading-relaxed">
-                    Indícanos la actividad o metros cuadrados del local, nave o garaje y te enviaremos presupuesto cerrado de proyecto, dirección facultativa de obra e instalación.
+                    Indícanos el tipo de local, potencia estimada o trámite necesario y te responderemos directamente con honorarios cerrados y plazo de entrega.
                 </p>
             </div>
 
             <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
-                <form id="ingenieriaForm" novalidate class="space-y-6">
+                <form id="ingenieria-form" novalidate class="space-y-6">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
-                            <label for="nombre" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                            <label for="ing-nombre" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
                                 Nombre / Empresa <span class="text-red-600">*</span>
                             </label>
-                            <input type="text" id="nombre" required placeholder="Ej. Carlos / Local Hostelería"
+                            <input type="text" id="ing-nombre" required placeholder="Ej. Laura Pérez / Estudio Arquitectura"
                                 class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
                             <p class="error-msg hidden text-xs text-red-600 mt-1">Introduce tu nombre o empresa.</p>
                         </div>
+
                         <div>
-                            <label for="telefono" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                            <label for="ing-telefono" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
                                 Teléfono de Contacto <span class="text-red-600">*</span>
                             </label>
-                            <input type="tel" id="telefono" required placeholder="Ej. 600 123 456"
+                            <input type="tel" id="ing-telefono" required placeholder="Ej. 600 123 456"
                                 class="w-full font-mono bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
                             <p class="error-msg hidden text-xs text-red-600 mt-1">Introduce un teléfono válido.</p>
                         </div>
@@ -592,40 +544,44 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
-                            <label for="tipo" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
-                                Tipo de Actuación <span class="text-red-600">*</span>
+                            <label for="ing-tipo" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                                Tipo de Proyecto / Actuación <span class="text-red-600">*</span>
                             </label>
-                            <select id="tipo" class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
-                                <option value="Proyecto Local Pública Concurrencia">Proyecto Local Pública Concurrencia (Bar, Clínica, Comercio)</option>
-                                <option value="Desclasificación Garaje ATEX">Desclasificación de Garaje (ATEX)</option>
-                                <option value="Proyecto Nave / Industria (> 20 kW)">Proyecto Nave Industrial / Taller (&gt; 20 kW)</option>
-                                <option value="Proyecto + Ejecución Obra Llave en Mano">Llave en mano: Proyecto + Instalación Eléctrica</option>
+                            <select id="ing-tipo" class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
+                                <option value="Proyecto Local Pública Concurrencia (ITC-BT-28)">Proyecto Local Pública Concurrencia (ITC-BT-28)</option>
+                                <option value="Desclasificación de Garaje ATEX (ITC-BT-29)">Desclasificación de Garaje ATEX (ITC-BT-29)</option>
+                                <option value="Proyecto Nave Industrial / Taller (> 20 kW)">Proyecto Nave Industrial / Taller (&gt; 20 kW)</option>
+                                <option value="Infraestructura Recarga Vehículo Eléctrico (ITC-BT-52)">Infraestructura Recarga Vehículo Eléctrico (ITC-BT-52)</option>
+                                <option value="Instalación Solar Fotovoltaica (> 10 kW)">Instalación Solar Fotovoltaica (&gt; 10 kW)</option>
+                                <option value="Memoria Técnica de Diseño (MTD) + Boletín CIE">Memoria Técnica de Diseño (MTD) + Boletín CIE</option>
                             </select>
                         </div>
+
                         <div>
-                            <label for="zona" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
-                                Ubicación en Madrid <span class="text-red-600">*</span>
+                            <label for="ing-ubicacion" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                                Municipio / Distrito (Madrid) <span class="text-red-600">*</span>
                             </label>
-                            <input type="text" id="zona" required placeholder="Ej. Carabanchel, Vallecas, Getafe..."
+                            <input type="text" id="ing-ubicacion" required placeholder="Ej. Madrid Centro, Salamanca, Getafe..."
                                 class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
-                            <p class="error-msg hidden text-xs text-red-600 mt-1">Indica el municipio o distrito.</p>
+                            <p class="error-msg hidden text-xs text-red-600 mt-1">Indica la ubicación del proyecto.</p>
                         </div>
                     </div>
 
                     <div>
-                        <label for="detalles" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
-                            Detalles (Superficie m², potencia estimada, plazo)
+                        <label for="ing-detalles" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                            Superficie, potencia estimada y detalles de la actividad
                         </label>
-                        <textarea id="detalles" rows="3" placeholder="Cuéntanos brevemente qué necesitas legalizar o reformar..."
+                        <textarea id="ing-detalles" rows="3" placeholder="Ej. Local de hostelería de 130 m² en Madrid, potencia prevista 25 kW, necesitamos proyecto visado y legalización..."
                             class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition"></textarea>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                         <button type="submit" class="w-full bg-[#16A34A] hover:bg-[#15803D] text-white font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5 shadow-sm">
                             <i class="fa-brands fa-whatsapp text-xl"></i>
-                            <span>Enviar Consulta por WhatsApp</span>
+                            <span>Solicitar Presupuesto por WhatsApp</span>
                         </button>
                         <a href="tel:+34673653349" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-mono font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-phone text-sm text-volt-400"></i>
                             <span>Llamar: 673 653 349</span>
                         </a>
                     </div>
@@ -639,15 +595,13 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
                 <div>
-                    <div class="flex items-center gap-3 text-white mb-4">
-                        <div class="w-8 h-8 rounded-sm bg-white text-brand-900 font-mono font-bold text-sm flex items-center justify-center">
-                            R/C
-                        </div>
+                    <a href="index.html" class="inline-flex items-center gap-3 text-white mb-4 group">
+                        <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-10 h-10 rounded-full object-cover bg-white p-0.5 border border-slate-700 shrink-0">
                         <div>
-                            <span class="text-lg font-extrabold tracking-tight block leading-none">REYCO</span>
-                            <span class="text-[10px] text-slate-400 uppercase tracking-widest">Sistemas Eléctricos S.L.</span>
+                            <span class="text-lg font-extrabold tracking-tight block leading-none group-hover:text-slate-200 transition">REYCO</span>
+                            <span class="text-[10px] text-slate-400 uppercase tracking-widest block mt-0.5">Sistemas Eléctricos S.L.</span>
                         </div>
-                    </div>
+                    </a>
                     <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
                         Empresa de Ingeniería Eléctrica e Instaladora Autorizada en Baja Tensión con <strong class="text-white">más de 20 años de experiencia (desde 2006)</strong> en la Comunidad de Madrid. Dirección técnica: <a href="#perfil-ingeniero" class="text-white underline underline-offset-4 hover:text-slate-200">Javier de los Reyes Cortés</a>.
                     </p>
@@ -677,6 +631,7 @@
                             </a>
                         </li>
                         <li>C/ Algorta, 21 · 28019 Madrid</li>
+                        <li>Lunes a Viernes · 08:30 – 20:00 h</li>
                     </ul>
                 </div>
             </div>
@@ -688,29 +643,41 @@
         </div>
     </footer>
 
+    <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
+    <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
+        <a href="tel:+34673653349" class="flex items-center justify-center gap-2 bg-brand-900 text-white font-mono font-bold text-xs py-3 rounded-sm">
+            <i class="fa-solid fa-phone text-volt-400"></i>
+            <span>Llamar 673 653 349</span>
+        </a>
+        <a href="#contacto-ingenieria" class="flex items-center justify-center gap-2 bg-[#16A34A] text-white font-bold text-xs py-3 rounded-sm">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>Consultar Proyecto</span>
+        </a>
+    </div>
+
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const yearEl = document.getElementById('current-year');
             if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-            // Menú móvil
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
             if (mobileMenuBtn && mobileMenu) {
                 mobileMenuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
                 });
                 mobileNavLinks.forEach(link => {
                     link.addEventListener('click', () => {
                         mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
                     });
                 });
             }
 
-            // Validación y envío por WhatsApp
-            const ingForm = document.getElementById('ingenieriaForm');
+            const ingForm = document.getElementById('ingenieria-form');
 
             function validarCampo(input, condicion) {
                 const msg = input.parentElement.querySelector('.error-msg');
@@ -729,27 +696,27 @@
                 ingForm.addEventListener('submit', (e) => {
                     e.preventDefault();
 
-                    const nombreInput = document.getElementById('nombre');
-                    const telInput = document.getElementById('telefono');
-                    const tipoInput = document.getElementById('tipo');
-                    const zonaInput = document.getElementById('zona');
-                    const detallesInput = document.getElementById('detalles');
+                    const nombreInput = document.getElementById('ing-nombre');
+                    const telInput = document.getElementById('ing-telefono');
+                    const tipoInput = document.getElementById('ing-tipo');
+                    const ubicacionInput = document.getElementById('ing-ubicacion');
+                    const detallesInput = document.getElementById('ing-detalles');
 
                     const telRegex = /^[0-9+\s()-]{9,18}$/;
 
                     const vNombre = validarCampo(nombreInput, nombreInput.value.trim().length >= 2);
                     const vTel = validarCampo(telInput, telRegex.test(telInput.value.trim()));
-                    const vZona = validarCampo(zonaInput, zonaInput.value.trim().length >= 2);
+                    const vUbicacion = validarCampo(ubicacionInput, ubicacionInput.value.trim().length >= 2);
 
-                    if (!vNombre || !vTel || !vZona) return;
+                    if (!vNombre || !vTel || !vUbicacion) return;
 
                     const textoWhatsApp =
-                        `Hola *REYCO Sistemas Eléctricos S.L.*, solicito presupuesto de Ingeniería:\n\n` +
+                        `Hola *REYCO Sistemas Eléctricos S.L.*, solicito presupuesto para un *Proyecto Eléctrico / Ingeniería BT*:\n\n` +
                         `• *Nombre / Empresa:* ${nombreInput.value.trim()}\n` +
                         `• *Teléfono:* ${telInput.value.trim()}\n` +
-                        `• *Actuación:* ${tipoInput.value}\n` +
-                        `• *Ubicación:* ${zonaInput.value.trim()}\n` +
-                        `• *Detalles:* ${detallesInput.value.trim() || 'Solicito información y presupuesto'}`;
+                        `• *Tipo de Proyecto:* ${tipoInput.value}\n` +
+                        `• *Ubicación:* ${ubicacionInput.value.trim()}\n` +
+                        `• *Detalles:* ${detallesInput.value.trim() || 'Solicito valoración técnica y honorarios'}`;
 
                     const whatsappUrl = `https://wa.me/34673653349?text=${encodeURIComponent(textoWhatsApp)}`;
                     window.open(whatsappUrl, '_blank', 'noopener');
