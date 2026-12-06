@@ -3,18 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Certificado de Eficiencia Energética Madrid (50 €) | REYCO</title>
-<meta name="description" content="Certificado energético en Madrid desde 50 € + IVA. Visita técnica, cálculo CE3X y registro oficial en la Comunidad de Madrid en 24-48h. Llama al 673 653 349.">
-    <!-- Tailwind CSS vía CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
+    <title>Certificado de Eficiencia Energética Madrid (Desde 50 € + IVA) | REYCO</title>
+    <meta name="description" content="Certificado de eficiencia energética CEE en Madrid desde 50 € + IVA. Visita técnica presencial, cálculo oficial CE3X y registro en la Comunidad de Madrid en 24-48h. Tel: 673 653 349.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://reycosistemaselectricos.es/certificado-energetico.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Certificado Energético CEE en Madrid desde 50 € + IVA | REYCO">
+    <meta property="og:description" content="Visita técnica, cálculo CE3X y registro telemático en la Comunidad de Madrid en 24-48h para compraventa, alquiler o subvenciones.">
+    <meta property="og:url" content="https://reycosistemaselectricos.es/certificado-energetico.html">
+    <meta property="og:image" content="https://reycosistemaselectricos.es/logo.png">
+
+
+<!-- CSS Estático Optimizado -->
+    <link rel="stylesheet" href="styles.css">
+
     <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+
 
     <script>
         tailwind.config = {
@@ -42,84 +55,50 @@
             }
         }
     </script>
-	<link rel="icon" type="image/png" href="logo.png">
+
+    <style>
+        img { -webkit-user-drag: none; }
+    </style>
+
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Datos Estructurados Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Certificado de Eficiencia Energética (CEE) en Madrid",
+      "provider": {
+        "@type": "Electrician",
+        "name": "REYCO Sistemas Eléctricos S.L.",
+        "telephone": "+34673653349",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle de Algorta, 21",
+          "addressLocality": "Madrid",
+          "postalCode": "28019",
+          "addressCountry": "ES"
+        }
+      },
+      "areaServed": "Comunidad de Madrid",
+      "offers": {
+        "@type": "Offer",
+        "price": "50.00",
+        "priceCurrency": "EUR",
+        "description": "Certificado energético CEE desde 50 € + IVA con visita técnica, cálculo CE3X y registro en la Comunidad de Madrid."
+      }
+    }
+    </script>
 </head>
-<style>
-  /* Evita seleccionar texto y arrastrar imágenes */
-  body {
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-  }
-  input, textarea, select {
-    -webkit-user-select: text;
-    -moz-user-select: text;
-    -ms-user-select: text;
-    user-select: text;
-  }
-  img {
-    -webkit-user-drag: none;
-    pointer-events: none;
-  }
-</style>
-
-<script>
-(function() {
-  // 1. Bloquear clic derecho
-  document.addEventListener("contextmenu", function(e) {
-    e.preventDefault();
-  }, false);
-
-  // 2. Bloquear todos los atajos de teclado (Windows / Linux / Mac)
-  document.addEventListener("keydown", function(e) {
-    const key = e.key.toLowerCase();
-    // F12
-    if (e.key === "F12" || e.keyCode === 123) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + Shift + I / J / C / K (DevTools)
-    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i", "j", "c", "k"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + Option + I / J / C / U (Safari / Chrome Mac)
-    if (e.metaKey && e.altKey && ["i", "j", "c", "u"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + U (Ver código fuente), S (Guardar), P (Imprimir)
-    if ((e.ctrlKey || e.metaKey) && ["u", "s", "p"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-  }, false);
-
-  // 3. Trampa anti-DevTools si las abren desde el menú del navegador
-  setInterval(function() {
-    const t0 = performance.now();
-    debugger;
-    const t1 = performance.now();
-    if (t1 - t0 > 100) {
-      document.body.innerHTML = "<div style='display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;background:#0F172A;color:#fff;text-align:center;padding:2rem;'><div><h2 style='font-size:1.5rem;font-weight:bold;'>Acceso restringido</h2><p style='margin-top:0.5rem;color:#94a3b8;'>Cierra las herramientas de inspección y recarga la página.</p></div></div>";
-    }
-  }, 1000);
-})();
-</script>
-<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white">
+<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white pb-16 lg:pb-0">
 
     <!-- Barra Superior Corporativa -->
     <div class="bg-brand-900 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
-            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
-                <span class="font-semibold text-white">
-                    REYCO SISTEMAS ELÉCTRICOS S.L.
-                </span>
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+                <span class="font-semibold text-white">REYCO SISTEMAS ELÉCTRICOS S.L.</span>
                 <span class="hidden md:inline text-slate-600">|</span>
-                <span class="text-slate-300">
-                    Certificados de Eficiencia Energética (RD 390/2021): <strong class="text-white font-mono">Desde 50 €</strong> · Comunidad de Madrid
-                </span>
+                <span class="text-slate-300">Certificados Energéticos (RD 390/2021): <strong class="text-white font-mono">Desde 50 € + IVA</strong> · Comunidad de Madrid</span>
             </div>
             <div class="flex items-center gap-5">
                 <a href="tel:+34673653349" class="hover:text-white transition font-mono font-semibold text-white">
@@ -132,45 +111,41 @@
         </div>
     </div>
 
-    <!-- Cabecera / Navbar -->
+    <!-- Cabecera / Navbar Unificada -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo Corporativo REYCO Sistemas Eléctricos S.L. -->
-<a href="index.html" title="Volver a la página principal de REYCO Sistemas Eléctricos S.L." class="flex items-center gap-3 shrink-0 group">
-    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-12 h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
-    <div class="border-l border-slate-200 pl-3">
-        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
-            REYCO
-        </span>
-        <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block whitespace-nowrap">
-            Sistemas Eléctricos S.L.
-        </span>
-    </div>
-</a>
+            <div class="flex justify-between items-center h-20 gap-4">
+                <a href="index.html" title="REYCO Sistemas Eléctricos S.L. - Inicio" class="flex items-center gap-3 shrink-0 group">
+                    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
+                    <div class="border-l border-slate-200 pl-3">
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
+                            REYCO
+                        </span>
+                        <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block whitespace-nowrap">
+                            Sistemas Eléctricos S.L.
+                        </span>
+                    </div>
+                </a>
 
-
-                <!-- Navegación Desktop -->
-                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
-                    <a href="#tarifas-cee" class="hover:text-brand-900 transition">Tarifas (Desde 50 €)</a>
-                    <a href="#ejemplos-pdf" class="hover:text-brand-900 transition">Ejemplos PDF Finalizados</a>
-                    <a href="#normativa-cee" class="hover:text-brand-900 transition">Normativa RD 390/2021</a>
-                    <a href="#procedimiento" class="hover:text-brand-900 transition">Proceso y Registro</a>
+                <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-6 xl:gap-8 text-[13px] xl:text-sm font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-brand-900 transition whitespace-nowrap">Inicio</a>
+                    <a href="boletines.html" class="hover:text-brand-900 transition whitespace-nowrap">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
+                    <a href="certificado-energetico.html" class="text-brand-900 font-bold border-b-2 border-volt-500 py-1 whitespace-nowrap">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
+                    <a href="ingenieria-proyectos.html" class="hover:text-brand-900 transition whitespace-nowrap">Proyectos e Ingeniería</a>
                 </nav>
 
-                <!-- CTA Desktop -->
-                <div class="hidden sm:flex items-center gap-3">
-                    <a href="tel:+34673653349" class="inline-flex items-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-sm px-4 py-2.5 rounded-sm transition">
+                <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+                    <a href="tel:+34673653349" class="inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 xl:px-4 py-2.5 rounded-sm transition whitespace-nowrap">
+                        <i class="fa-solid fa-phone text-xs text-volt-500"></i>
                         <span>673 653 349</span>
                     </a>
-                    <a href="#solicitar-cee" class="inline-flex items-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-sm px-5 py-2.5 rounded-sm transition">
+                    <a href="#solicitar-cee" class="inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-xs xl:text-sm px-4 xl:px-5 py-2.5 rounded-sm transition whitespace-nowrap">
                         <i class="fa-brands fa-whatsapp text-base"></i>
                         <span>Solicitar Cita</span>
                     </a>
                 </div>
 
-                <!-- Botón Menú Móvil -->
-                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition">
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
@@ -178,15 +153,16 @@
 
         <!-- Menú Móvil Desplegable -->
         <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 shadow-lg">
-            <a href="#tarifas-cee" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-volt-500 hover:bg-slate-50">Tarifas Certificación Energética (Desde 50 €)</a>
-            <a href="#ejemplos-pdf" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Ejemplos Finalizados en PDF</a>
-            <a href="#normativa-cee" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Normativa y Obligatoriedad (RD 390/2021)</a>
-            <a href="#procedimiento" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Metodología y Registro CAM</a>
+            <a href="index.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Inicio · REYCO Sistemas Eléctricos S.L.</a>
+            <a href="boletines.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Boletines Eléctricos CIE (200 € + IVA) →</a>
+            <a href="certificado-energetico.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-bold text-brand-900 bg-slate-50">Certificados Energéticos CEE (Desde 50 €)</a>
+            <a href="ingenieria-proyectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Proyectos Eléctricos e Ingeniería BT →</a>
             <div class="pt-3 grid grid-cols-2 gap-2">
-                <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm">
-                    673 653 349
+                <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center gap-1.5 border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm whitespace-nowrap">
+                    <i class="fa-solid fa-phone text-xs text-volt-500"></i>
+                    <span>673 653 349</span>
                 </a>
-                <a href="#solicitar-cee" class="mobile-nav-link flex items-center justify-center gap-1.5 bg-[#16A34A] text-white font-semibold py-3 rounded-sm text-sm">
+                <a href="#solicitar-cee" class="mobile-nav-link flex items-center justify-center gap-1.5 bg-[#16A34A] text-white font-semibold py-3 rounded-sm text-sm whitespace-nowrap">
                     <i class="fa-brands fa-whatsapp"></i>
                     <span>Pedir Cita</span>
                 </a>
@@ -194,11 +170,23 @@
         </div>
     </header>
 
-    <!-- HERO SECTION EDITORIAL -->
+    <!-- Subnavegación rápida interna -->
+    <div class="bg-[#F8FAFC] border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-5 overflow-x-auto text-xs font-mono text-slate-600 whitespace-nowrap">
+            <span class="font-bold text-brand-900">En esta página:</span>
+            <a href="#tarifas-cee" class="hover:text-volt-500 transition">Tarifas (Desde 50 €)</a>
+            <a href="#ejemplos-pdf" class="hover:text-volt-500 transition font-bold text-volt-500">Ejemplos PDF Finalizados</a>
+            <a href="#normativa-cee" class="hover:text-volt-500 transition">Normativa RD 390/2021</a>
+            <a href="#procedimiento" class="hover:text-volt-500 transition">Proceso y Registro</a>
+            <a href="#solicitar-cee" class="hover:text-volt-500 transition">Solicitar Cita</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
     <section class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
-                
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
                 <!-- Columna Izquierda -->
                 <div class="lg:col-span-7 space-y-6">
                     <div class="inline-flex items-center gap-2.5 text-xs font-mono uppercase tracking-widest text-volt-500 font-bold">
@@ -224,7 +212,6 @@
                         </a>
                     </div>
 
-                    <!-- Tres Pilares Técnicos -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 mt-4 border-t border-slate-200">
                         <div>
                             <span class="font-mono text-xs font-bold text-volt-500 block mb-1">01 / TARIFA TRANSPARENTE</span>
@@ -272,7 +259,7 @@
                             </div>
                         </div>
 
-                        <!-- Representación Técnica de Escala Energética -->
+                        <!-- Escala Energética -->
                         <div class="mb-6 bg-white p-4 border border-slate-200 rounded-sm">
                             <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-2.5">
                                 Calificación Consumo Energía Primaria y Emisiones CO₂
@@ -320,7 +307,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN: TARIFAS ORIENTATIVAS SEGÚN TIPOLOGÍA DE INMUEBLE -->
+    <!-- SECCIÓN: TARIFAS ORIENTATIVAS -->
     <section id="tarifas-cee" class="py-14 bg-[#F8FAFC] border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-10">
@@ -388,33 +375,26 @@
         </div>
     </section>
 
-    <!-- SECCIÓN: CASOS REALES Y EJEMPLOS FINALIZADOS EN PDF -->
+    <!-- SECCIÓN: EJEMPLOS FINALIZADOS EN PDF -->
     <section id="ejemplos-pdf" class="py-16 sm:py-24 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-                <div class="max-w-3xl">
-                    <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Muestra Documental Real</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-2 tracking-tight">
-                        Ejemplos de Certificados Energéticos Finalizados (PDF)
-                    </h2>
-                    <p class="text-slate-600 mt-3 text-base leading-relaxed">
-                        Consulta tres expedientes reales finalizados y firmados por nuestro Ingeniero Técnico Industrial (<strong>Javier de los Reyes Cortés</strong>). Puedes abrir cada documento PDF directamente o visualizarlo en pantalla.
-                    </p>
-                </div>
-
+            <div class="max-w-3xl mb-12">
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Muestra Documental Real</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-2 tracking-tight">
+                    Ejemplos de Certificados Energéticos Finalizados (PDF)
+                </h2>
+                <p class="text-slate-600 mt-3 text-base leading-relaxed">
+                    Consulta tres expedientes reales finalizados y firmados por nuestro Ingeniero Técnico Industrial (<strong>Javier de los Reyes Cortés</strong>). Puedes abrir cada documento PDF directamente o visualizarlo en pantalla.
+                </p>
             </div>
 
-            <!-- Rejilla de 3 Ejemplos Finalizados en PDF -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                
-                <!-- Ejemplo PDF 1: C/ Consueta 58 Bloque 128 -->
+                <!-- Ejemplo PDF 1 -->
                 <div class="bg-[#F8FAFC] rounded-sm border border-slate-300 p-6 sm:p-7 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-4">
                             <span class="font-mono text-xs font-bold text-slate-500 uppercase">Expediente CEE-01</span>
-                            <span class="font-mono text-xs font-bold bg-[#F7941D] text-white px-2.5 py-0.5 rounded-sm">
-                                Calificación: E
-                            </span>
+                            <span class="font-mono text-xs font-bold bg-[#F7941D] text-white px-2.5 py-0.5 rounded-sm">Calificación: E</span>
                         </div>
 
                         <div class="flex items-start gap-3.5 mb-4">
@@ -460,14 +440,12 @@
                     </div>
                 </div>
 
-                <!-- Ejemplo PDF 2: Calle Dora nº 1 1-Derecha (Madrid) -->
+                <!-- Ejemplo PDF 2 -->
                 <div class="bg-[#F8FAFC] rounded-sm border border-slate-300 p-6 sm:p-7 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-4">
                             <span class="font-mono text-xs font-bold text-slate-500 uppercase">Expediente CEE-02</span>
-                            <span class="font-mono text-xs font-bold bg-[#ED1C24] text-white px-2.5 py-0.5 rounded-sm">
-                                Calificación: G / E
-                            </span>
+                            <span class="font-mono text-xs font-bold bg-[#ED1C24] text-white px-2.5 py-0.5 rounded-sm">Calificación: G / E</span>
                         </div>
 
                         <div class="flex items-start gap-3.5 mb-4">
@@ -513,14 +491,12 @@
                     </div>
                 </div>
 
-                <!-- Ejemplo PDF 3: Adosado Calle Buen Pastor 49 -->
+                <!-- Ejemplo PDF 3 -->
                 <div class="bg-[#F8FAFC] rounded-sm border border-slate-300 p-6 sm:p-7 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-4">
                             <span class="font-mono text-xs font-bold text-slate-500 uppercase">Expediente CEE-03</span>
-                            <span class="font-mono text-xs font-bold bg-[#F7941D] text-white px-2.5 py-0.5 rounded-sm">
-                                Calificación: E
-                            </span>
+                            <span class="font-mono text-xs font-bold bg-[#F7941D] text-white px-2.5 py-0.5 rounded-sm">Calificación: E</span>
                         </div>
 
                         <div class="flex items-start gap-3.5 mb-4">
@@ -565,12 +541,11 @@
                         </button>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- SECCIÓN: NORMATIVA RD 390/2021 Y CUÁNDO ES OBLIGATORIO -->
+    <!-- SECCIÓN: NORMATIVA RD 390/2021 -->
     <section id="normativa-cee" class="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-14">
@@ -619,7 +594,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN: METODOLOGÍA DE TRABAJO EN 4 PASOS -->
+    <!-- SECCIÓN: METODOLOGÍA -->
     <section id="procedimiento" class="py-16 sm:py-24 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-12">
@@ -665,7 +640,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN: FORMULARIO DE SOLICITUD DIRECTA POR WHATSAPP (100% ESTÁTICO PARA GITHUB PAGES) -->
+    <!-- FORMULARIO DE SOLICITUD DIRECTA POR WHATSAPP -->
     <section id="solicitar-cee" class="py-16 sm:py-24 bg-[#F8FAFC]">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10">
@@ -680,7 +655,6 @@
 
             <div class="bg-white rounded-sm p-6 sm:p-10 border border-slate-300">
                 <form id="cee-form" novalidate class="space-y-6">
-                    <!-- Fila 1: Nombre y Teléfono -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
                             <label for="cee-nombre" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -701,7 +675,6 @@
                         </div>
                     </div>
 
-                    <!-- Fila 2: Tipo de Inmueble, Finalidad y Superficie -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
                         <div>
                             <label for="cee-tipo" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -736,7 +709,6 @@
                         </div>
                     </div>
 
-                    <!-- Fila 3: Dirección / Municipio y Referencia Catastral -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
                             <label for="cee-direccion" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -756,7 +728,6 @@
                         </div>
                     </div>
 
-                    <!-- Observaciones -->
                     <div>
                         <label for="cee-observaciones" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
                             Observaciones o disponibilidad horaria (opcional)
@@ -790,8 +761,8 @@
                 </button>
             </div>
 
-            <div class="flex-1 min-h-[380px] sm:min-h-[480px] bg-slate-100 border border-slate-300 rounded-sm overflow-hidden relative">
-                <iframe id="pdf-modal-iframe" src="" title="Vista previa Certificado Energético PDF" class="w-full h-full min-h-[380px] sm:min-h-[480px]"></iframe>
+            <div class="flex-1 min-h-[340px] sm:min-h-[480px] bg-slate-100 border border-slate-300 rounded-sm overflow-hidden relative">
+                <iframe id="pdf-modal-iframe" src="" title="Vista previa Certificado Energético PDF" class="w-full h-full min-h-[340px] sm:min-h-[480px]"></iframe>
             </div>
 
             <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
@@ -803,7 +774,7 @@
         </div>
     </div>
 
-    <!-- MODAL DE CONFIRMACIÓN Y ENLACE DIRECTO WHATSAPP -->
+    <!-- MODAL DE CONFIRMACIÓN WHATSAPP -->
     <div id="cee-confirmation-modal" class="fixed inset-0 z-50 hidden bg-brand-950/75 backdrop-blur-sm flex items-center justify-center p-4">
         <div class="bg-white rounded-sm max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-300">
             <div>
@@ -847,32 +818,30 @@
         </div>
     </div>
 
-    <!-- FOOTER CORPORATIVO -->
+    <!-- FOOTER CORPORATIVO UNIFICADO -->
     <footer class="bg-brand-950 text-slate-400 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
                 <div>
-                    <div class="flex items-center gap-3 text-white mb-4">
-                        <div class="w-8 h-8 rounded-sm bg-white text-brand-900 font-mono font-bold text-sm flex items-center justify-center">
-                            R/C
-                        </div>
+                    <a href="index.html" class="inline-flex items-center gap-3 text-white mb-4 group">
+                        <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-10 h-10 rounded-full object-cover bg-white p-0.5 border border-slate-700 shrink-0">
                         <div>
-                            <span class="text-lg font-extrabold tracking-tight block leading-none">REYCO</span>
-                            <span class="text-[10px] text-slate-400 uppercase tracking-widest">Sistemas Eléctricos S.L.</span>
+                            <span class="text-lg font-extrabold tracking-tight block leading-none group-hover:text-slate-200 transition">REYCO</span>
+                            <span class="text-[10px] text-slate-400 uppercase tracking-widest block mt-0.5">Sistemas Eléctricos S.L.</span>
                         </div>
-                    </div>
+                    </a>
                     <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Área de Ingeniería Eléctrica y Certificación en Madrid (desde 2006). Certificados de Eficiencia Energética (CEE) <strong class="text-white font-mono">desde 50 €</strong> con visita técnica y registro oficial en la Comunidad de Madrid.
+                        Área de Ingeniería Eléctrica y Certificación en Madrid (desde 2006). Certificados de Eficiencia Energética (CEE) <strong class="text-white font-mono">desde 50 € + IVA</strong> con visita técnica y registro oficial en la Comunidad de Madrid.
                     </p>
                 </div>
 
                 <div>
-                    <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Secciones</h4>
+                    <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Páginas y Servicios</h4>
                     <ul class="text-xs sm:text-sm text-slate-400 space-y-2">
-                        <li><a href="#tarifas-cee" class="hover:text-white transition">Tarifas Certificación (Desde 50 €)</a></li>
-                        <li><a href="#ejemplos-pdf" class="hover:text-white transition">Ejemplos Finalizados en PDF</a></li>
-                        <li><a href="#normativa-cee" class="hover:text-white transition">Normativa RD 390/2021</a></li>
-                        <li><a href="#solicitar-cee" class="hover:text-white transition">Solicitar Cita por WhatsApp</a></li>
+                        <li><a href="index.html" class="hover:text-white transition">Inicio · Ingeniería Eléctrica</a></li>
+                        <li><a href="boletines.html" class="hover:text-white transition">Boletines Eléctricos CIE (200 € + IVA)</a></li>
+                        <li><a href="certificado-energetico.html" class="text-white hover:underline transition">Certificados Energéticos CEE (Desde 50 €)</a></li>
+                        <li><a href="ingenieria-proyectos.html" class="hover:text-white transition">Proyectos Eléctricos e Ingeniería BT</a></li>
                     </ul>
                 </div>
 
@@ -884,8 +853,13 @@
                                 WhatsApp / Tel: 673 653 349
                             </a>
                         </li>
+                        <li>
+                            <a href="mailto:javier.delosreyes.ing@gmail.com" class="hover:text-white transition">
+                                javier.delosreyes.ing@gmail.com
+                            </a>
+                        </li>
                         <li>C/ Algorta, 21 · 28019 Madrid</li>
-                        <li>Comunidad de Madrid</li>
+                        <li>Lunes a Viernes · 08:30 – 20:00 h</li>
                     </ul>
                 </div>
             </div>
@@ -896,6 +870,18 @@
             </div>
         </div>
     </footer>
+
+    <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
+    <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
+        <a href="tel:+34673653349" class="flex items-center justify-center gap-2 bg-brand-900 text-white font-mono font-bold text-xs py-3 rounded-sm">
+            <i class="fa-solid fa-phone text-volt-400"></i>
+            <span>Llamar 673 653 349</span>
+        </a>
+        <a href="#solicitar-cee" class="flex items-center justify-center gap-2 bg-[#16A34A] text-white font-bold text-xs py-3 rounded-sm">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>Pedir Cita (50 €)</span>
+        </a>
+    </div>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -908,11 +894,13 @@
 
             if (mobileMenuBtn && mobileMenu) {
                 mobileMenuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
                 });
                 mobileNavLinks.forEach(link => {
                     link.addEventListener('click', () => {
                         mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
                     });
                 });
             }
@@ -946,7 +934,7 @@
                 });
             }
 
-            // Validación y apertura directa de WhatsApp (100% compatible con GitHub Pages)
+            // Validación y apertura directa de WhatsApp
             const ceeForm = document.getElementById('cee-form');
             const ceeModal = document.getElementById('cee-confirmation-modal');
             const ceeCloseModal = document.getElementById('cee-btn-close-modal');
