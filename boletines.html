@@ -1,16 +1,30 @@
-<!-- ... existing code ... -->
-   <title>Boletín Eléctrico y Certificado de Luz Madrid (200 €) | REYCO</title>
-<meta name="description" content="Boletín eléctrico, certificado eléctrico o boletín de la luz en Madrid por 200 € + IVA. Tasas OCA/CAM incluidas, 1ª visita gratis e inspección cubierta.">
-    <!-- Tailwind CSS vía CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletín Eléctrico CIE y Subida de Potencia Madrid (200 € + IVA) | REYCO</title>
+    <meta name="description" content="Boletín eléctrico CIE y certificado de luz en Madrid por 200 € + IVA todo incluido. Tasas OCA/EICI y Comunidad de Madrid incluidas, 1ª visita gratis e inspección cubierta sin sobrecoste.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://reycosistemaselectricos.es/boletines.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Boletín Eléctrico CIE en Madrid por 200 € + IVA Todo Incluido | REYCO">
+    <meta property="og:description" content="Tasas OCA/CAM incluidas, 1ª visita gratuita e inspección EICI cubierta sin sobrecoste. Tramitación en 48h en toda la Comunidad de Madrid.">
+    <meta property="og:url" content="https://reycosistemaselectricos.es/boletines.html">
+    <meta property="og:image" content="https://reycosistemaselectricos.es/logo.png">
+
+<!-- CSS Estático Optimizado -->
+    <link rel="stylesheet" href="styles.css">
+
     <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome para iconografía técnica -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Font Awesome -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
 
     <script>
         tailwind.config = {
@@ -38,84 +52,75 @@
             }
         }
     </script>
-	<link rel="icon" type="image/png" href="logo.png">
+
+    <style>
+        img { -webkit-user-drag: none; }
+    </style>
+
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Datos Estructurados Schema.org Service + FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "name": "Boletín Eléctrico (CIE) y Subida de Potencia en Madrid",
+          "provider": {
+            "@type": "Electrician",
+            "name": "REYCO Sistemas Eléctricos S.L.",
+            "telephone": "+34673653349",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Calle de Algorta, 21",
+              "addressLocality": "Madrid",
+              "postalCode": "28019",
+              "addressCountry": "ES"
+            }
+          },
+          "areaServed": "Comunidad de Madrid",
+          "offers": {
+            "@type": "Offer",
+            "price": "200.00",
+            "priceCurrency": "EUR",
+            "description": "Precio cerrado 200 € + IVA con tasas OCA/EICI, tasas Comunidad de Madrid, primera visita e inspección incluidas."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué incluye el precio de 200 € + IVA del Boletín Eléctrico CIE en Madrid?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Incluye la emisión y firma del Certificado de Instalación Eléctrica, las tasas de la Entidad de Inspección (EICI/OCA), las tasas telemáticas de la Comunidad de Madrid, la primera visita técnica gratuita al confirmar el boletín y la asistencia completa ante inspección oficial si el expediente resulta seleccionado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué ocurre si mi boletín eléctrico sale seleccionado para inspección OCA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "REYCO Sistemas Eléctricos S.L. gestiona la cita con la EICI/OCA, acude presencialmente a la instalación con técnico autorizado y supera la inspección sin ningún coste adicional para el cliente."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<style>
-  /* Evita seleccionar texto y arrastrar imágenes */
-  body {
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-  }
-  input, textarea, select {
-    -webkit-user-select: text;
-    -moz-user-select: text;
-    -ms-user-select: text;
-    user-select: text;
-  }
-  img {
-    -webkit-user-drag: none;
-    pointer-events: none;
-  }
-</style>
-
-<script>
-(function() {
-  // 1. Bloquear clic derecho
-  document.addEventListener("contextmenu", function(e) {
-    e.preventDefault();
-  }, false);
-
-  // 2. Bloquear todos los atajos de teclado (Windows / Linux / Mac)
-  document.addEventListener("keydown", function(e) {
-    const key = e.key.toLowerCase();
-    // F12
-    if (e.key === "F12" || e.keyCode === 123) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + Shift + I / J / C / K (DevTools)
-    if ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i", "j", "c", "k"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + Option + I / J / C / U (Safari / Chrome Mac)
-    if (e.metaKey && e.altKey && ["i", "j", "c", "u"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-    // Ctrl/Cmd + U (Ver código fuente), S (Guardar), P (Imprimir)
-    if ((e.ctrlKey || e.metaKey) && ["u", "s", "p"].includes(key)) {
-      e.preventDefault();
-      return false;
-    }
-  }, false);
-
-  // 3. Trampa anti-DevTools si las abren desde el menú del navegador
-  setInterval(function() {
-    const t0 = performance.now();
-    debugger;
-    const t1 = performance.now();
-    if (t1 - t0 > 100) {
-      document.body.innerHTML = "<div style='display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;background:#0F172A;color:#fff;text-align:center;padding:2rem;'><div><h2 style='font-size:1.5rem;font-weight:bold;'>Acceso restringido</h2><p style='margin-top:0.5rem;color:#94a3b8;'>Cierra las herramientas de inspección y recarga la página.</p></div></div>";
-    }
-  }, 1000);
-})();
-</script>
-<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white">
+<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white pb-16 lg:pb-0">
 
     <!-- Barra Superior Corporativa -->
     <div class="bg-brand-900 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
-            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
-                <span class="font-medium text-slate-200">
-                    Empresa Instaladora Autorizada en Baja Tensión · Comunidad de Madrid
-                </span>
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+                <span class="font-semibold text-white">REYCO SISTEMAS ELÉCTRICOS S.L.</span>
                 <span class="hidden md:inline text-slate-600">|</span>
-                <span class="text-slate-300">
-                    Boletín CIE: <strong class="text-white font-mono">200 € + IVA</strong> (Tasas OCA y CAM incluidas)
-                </span>
+                <span class="text-slate-300">Boletín CIE: <strong class="text-white font-mono">200 € + IVA</strong> (Tasas OCA y CAM incluidas)</span>
             </div>
             <div class="flex items-center gap-5">
                 <a href="tel:+34673653349" class="hover:text-white transition font-mono font-semibold text-white">
@@ -128,44 +133,40 @@
         </div>
     </div>
 
-    <!-- Cabecera / Navbar -->
+    <!-- Cabecera / Navbar Unificada -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo Corporativo REYCO Sistemas Eléctricos S.L. -->
-<a href="index.html" title="Volver a la página principal de REYCO Sistemas Eléctricos S.L." class="flex items-center gap-3 shrink-0 group">
-    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-12 h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
-    <div class="border-l border-slate-200 pl-3">
-        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
-            REYCO
-        </span>
-        <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block whitespace-nowrap">
-            Sistemas Eléctricos S.L.
-        </span>
-    </div>
-</a>
+            <div class="flex justify-between items-center h-20 gap-4">
+                <a href="index.html" title="REYCO Sistemas Eléctricos S.L. - Inicio" class="flex items-center gap-3 shrink-0 group">
+                    <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
+                    <div class="border-l border-slate-200 pl-3">
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-900 block leading-none group-hover:text-volt-500 transition">
+                            REYCO
+                        </span>
+                        <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block whitespace-nowrap">
+                            Sistemas Eléctricos S.L.
+                        </span>
+                    </div>
+                </a>
 
-                <!-- Navegación Desktop -->
-                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
-                    <a href="#precio-boletin" class="hover:text-brand-900 transition">Tarifa CIE</a>
-                    <a href="#servicios" class="hover:text-brand-900 transition">Servicios</a>
-                    <a href="#normativa-rebt" class="hover:text-brand-900 transition">Normativa REBT</a>
-                    <a href="#costes-companias" class="hover:text-brand-900 transition">Costes Distribuidora</a>
-                    <a href="#calculadora" class="hover:text-brand-900 transition">Calculadora</a>
+                <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-6 xl:gap-8 text-[13px] xl:text-sm font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-brand-900 transition whitespace-nowrap">Inicio</a>
+                    <a href="boletines.html" class="text-brand-900 font-bold border-b-2 border-volt-500 py-1 whitespace-nowrap">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
+                    <a href="certificado-energetico.html" class="hover:text-brand-900 transition whitespace-nowrap">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
+                    <a href="ingenieria-proyectos.html" class="hover:text-brand-900 transition whitespace-nowrap">Proyectos e Ingeniería</a>
                 </nav>
 
-                <!-- CTA Desktop -->
-                <div class="hidden sm:flex items-center gap-3">
-                    <a href="tel:+34673653349" class="inline-flex items-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-sm px-4 py-2.5 rounded-sm transition">
+                <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+                    <a href="tel:+34673653349" class="inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 xl:px-4 py-2.5 rounded-sm transition whitespace-nowrap">
+                        <i class="fa-solid fa-phone text-xs text-volt-500"></i>
                         <span>673 653 349</span>
                     </a>
-                    <a href="#formulario-cita" class="inline-flex items-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-semibold text-sm px-5 py-2.5 rounded-sm transition">
+                    <a href="#formulario-cita" class="inline-flex items-center justify-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-semibold text-xs xl:text-sm px-4 xl:px-5 py-2.5 rounded-sm transition whitespace-nowrap">
                         <span>Pre-chequeo Cuadro</span>
                     </a>
                 </div>
 
-                <!-- Botón Menú Móvil -->
-                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition">
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
@@ -173,32 +174,45 @@
 
         <!-- Menú Móvil Desplegable -->
         <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 shadow-lg">
-            <a href="#precio-boletin" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Tarifa Boletín 200 € + IVA</a>
-            <a href="#servicios" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Servicios</a>
-            <a href="#normativa-rebt" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Normativa REBT y Requisitos</a>
-            <a href="#costes-companias" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Costes de Compañías y Tasas</a>
-            <a href="#calculadora" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Calculadora de Coste Total</a>
+            <a href="index.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-medium text-slate-700 hover:bg-slate-50">Inicio · REYCO Sistemas Eléctricos S.L.</a>
+            <a href="boletines.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-bold text-brand-900 bg-slate-50">Boletines Eléctricos CIE (200 € + IVA)</a>
+            <a href="certificado-energetico.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-volt-500 hover:bg-slate-50">Certificados Energéticos CEE (Desde 50 €) →</a>
+            <a href="ingenieria-proyectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Proyectos Eléctricos e Ingeniería BT →</a>
             <div class="pt-3 grid grid-cols-2 gap-2">
-                <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm">
-                    673 653 349
+                <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center gap-1.5 border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm whitespace-nowrap">
+                    <i class="fa-solid fa-phone text-xs text-volt-500"></i>
+                    <span>673 653 349</span>
                 </a>
-                <a href="#formulario-cita" class="mobile-nav-link flex items-center justify-center bg-brand-900 text-white font-semibold py-3 rounded-sm text-sm">
+                <a href="#formulario-cita" class="mobile-nav-link flex items-center justify-center bg-brand-900 text-white font-semibold py-3 rounded-sm text-sm whitespace-nowrap">
                     Pedir Cita
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- HERO SECTION EDITORIAL Y CORPORATIVO -->
+    <!-- Subnavegación rápida interna -->
+    <div class="bg-[#F8FAFC] border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-5 overflow-x-auto text-xs font-mono text-slate-600 whitespace-nowrap">
+            <span class="font-bold text-brand-900">En esta página:</span>
+            <a href="#precio-boletin" class="hover:text-volt-500 transition">Tarifa 200 € + IVA</a>
+            <a href="#servicios" class="hover:text-volt-500 transition">Servicios</a>
+            <a href="#normativa-rebt" class="hover:text-volt-500 transition">Normativa REBT</a>
+            <a href="#costes-companias" class="hover:text-volt-500 transition">Costes Distribuidora</a>
+            <a href="#calculadora" class="hover:text-volt-500 transition font-bold text-volt-500">Calculadora Potencia</a>
+            <a href="#formulario-cita" class="hover:text-volt-500 transition">Cita WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
     <section class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
-                
-                <!-- Columna Izquierda: Propuesta de Valor -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+                <!-- Columna Izquierda -->
                 <div class="lg:col-span-7 space-y-6">
                     <div class="inline-flex items-center gap-2.5 text-xs font-mono uppercase tracking-widest text-volt-500 font-bold">
                         <span class="w-2 h-2 bg-volt-500 inline-block"></span>
-                        Instalador Autorizado · Comunidad de Madrid
+                        Instalador Autorizado · Comunidad de Madrid · Entrega en 48h
                     </div>
 
                     <h1 class="text-3xl sm:text-5xl font-extrabold text-brand-900 tracking-tight leading-[1.12]">
@@ -209,18 +223,16 @@
                         Legalizamos y certificamos instalaciones eléctricas en viviendas, locales comerciales y oficinas conforme al Reglamento Electrotécnico para Baja Tensión (REBT). Tramitación integral ante Industria y cualquier distribuidora.
                     </p>
 
-                    <!-- Botones CTA Sobrios -->
                     <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
                         <a href="#formulario-cita" class="inline-flex items-center justify-center gap-2.5 bg-brand-900 hover:bg-brand-800 text-white font-semibold px-7 py-4 rounded-sm text-sm sm:text-base transition">
                             <span>Enviar Foto del Cuadro y Pedir Cita</span>
                             <span class="text-slate-400">→</span>
                         </a>
-                        <a href="tel:+34673653349" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-brand-900 border border-slate-300 font-mono font-bold px-6 py-4 rounded-sm text-sm sm:text-base transition">
-                            <span>673 653 349</span>
+                        <a href="#calculadora" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-brand-900 border border-slate-300 font-semibold px-6 py-4 rounded-sm text-sm sm:text-base transition">
+                            <span>Calcular Coste Total</span>
                         </a>
                     </div>
 
-                    <!-- Tres Pilares de Servicio en Rejilla Limpia -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 mt-4 border-t border-slate-200">
                         <div>
                             <span class="font-mono text-xs font-bold text-volt-500 block mb-1">01 / DESPLAZAMIENTO</span>
@@ -321,18 +333,10 @@
                             Sin suplementos por desplazamiento ni tasas administrativas cobradas aparte. Nuestro importe cerrado de <strong>200 € + IVA (242 € IVA incluido)</strong> cubre la emisión, visado/registro oficial y la gestión completa del expediente.
                         </p>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2 text-xs font-semibold text-brand-900">
-                            <div class="bg-slate-50 border border-slate-200 p-3 rounded-sm">
-                                ✓ Tasas OCA / EICI incluidas
-                            </div>
-                            <div class="bg-slate-50 border border-slate-200 p-3 rounded-sm">
-                                ✓ Tasas C. de Madrid incluidas
-                            </div>
-                            <div class="bg-slate-50 border border-slate-200 p-3 rounded-sm">
-                                ✓ 1ª Visita técnica gratuita
-                            </div>
-                            <div class="bg-slate-50 border border-slate-300 p-3 rounded-sm text-brand-900">
-                                ✓ Inspección incluida sin coste extra
-                            </div>
+                            <div class="bg-slate-50 border border-slate-200 p-3 rounded-sm">✓ Tasas OCA / EICI incluidas</div>
+                            <div class="bg-slate-50 border border-slate-200 p-3 rounded-sm">✓ Tasas C. de Madrid incluidas</div>
+                            <div class="bg-slate-50 border border-slate-200 p-3 rounded-sm">✓ 1ª Visita técnica gratuita</div>
+                            <div class="bg-slate-50 border border-slate-300 p-3 rounded-sm text-brand-900">✓ Inspección incluida sin coste extra</div>
                         </div>
                     </div>
                     <div class="lg:col-span-4 bg-brand-900 text-white p-6 sm:p-7 rounded-sm text-center">
@@ -362,7 +366,6 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Servicio 1 -->
                 <div class="bg-[#F8FAFC] hover:bg-white rounded-sm p-6 border border-slate-200 hover:border-brand-900 transition flex flex-col justify-between">
                     <div>
                         <span class="font-mono text-xs font-bold text-slate-400 block mb-3">01</span>
@@ -376,7 +379,6 @@
                     </span>
                 </div>
 
-                <!-- Servicio 2 -->
                 <div class="bg-[#F8FAFC] hover:bg-white rounded-sm p-6 border border-slate-200 hover:border-brand-900 transition flex flex-col justify-between">
                     <div>
                         <span class="font-mono text-xs font-bold text-slate-400 block mb-3">02</span>
@@ -390,7 +392,6 @@
                     </span>
                 </div>
 
-                <!-- Servicio 3 -->
                 <div class="bg-[#F8FAFC] hover:bg-white rounded-sm p-6 border border-slate-200 hover:border-brand-900 transition flex flex-col justify-between">
                     <div>
                         <span class="font-mono text-xs font-bold text-volt-500 block mb-3">03</span>
@@ -404,7 +405,6 @@
                     </span>
                 </div>
 
-                <!-- Servicio 4 -->
                 <div class="bg-[#F8FAFC] hover:bg-white rounded-sm p-6 border border-slate-200 hover:border-brand-900 transition flex flex-col justify-between">
                     <div>
                         <span class="font-mono text-xs font-bold text-slate-400 block mb-3">04</span>
@@ -421,7 +421,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN 3: NORMATIVA REBT Y REQUISITOS DE LAS COMPAÑÍAS -->
+    <!-- SECCIÓN 3: NORMATIVA REBT Y REQUISITOS -->
     <section id="normativa-rebt" class="py-16 sm:py-24 bg-[#F8FAFC] border-y border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-12">
@@ -435,7 +435,6 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- Bloque A: Qué exige el REBT -->
                 <div class="bg-white rounded-sm p-7 sm:p-9 border border-slate-200">
                     <div class="border-b border-slate-200 pb-4 mb-6">
                         <span class="font-mono text-xs font-bold text-slate-400 uppercase tracking-wider">RD 842/2002</span>
@@ -444,27 +443,21 @@
 
                     <div class="space-y-4 text-sm text-slate-700">
                         <div class="p-4 rounded-sm bg-[#F8FAFC] border border-slate-200">
-                            <h4 class="font-bold text-brand-900">
-                                1. Protección contra Sobretensiones (ITC-BT-23)
-                            </h4>
+                            <h4 class="font-bold text-brand-900">1. Protección contra Sobretensiones (ITC-BT-23)</h4>
                             <p class="mt-1.5 text-slate-600 leading-relaxed">
                                 Obligatorio en la Comunidad de Madrid para nuevos boletines y ampliaciones: el cuadro debe incorporar protector contra sobretensiones <strong>transitorias y permanentes</strong> asociado al Interruptor General Automático (IGA).
                             </p>
                         </div>
 
                         <div class="p-4 rounded-sm bg-[#F8FAFC] border border-slate-200">
-                            <h4 class="font-bold text-brand-900">
-                                2. Sección de la Derivación Individual
-                            </h4>
+                            <h4 class="font-bold text-brand-900">2. Sección de la Derivación Individual</h4>
                             <p class="mt-1.5 text-slate-600 leading-relaxed">
                                 La línea que enlaza la centralización de contadores con la vivienda o local debe contar con la sección reglamentaria (mínimo 6 mm² o 10 mm² según potencia y longitud, libre de halógenos) para soportar la intensidad prevista.
                             </p>
                         </div>
 
                         <div class="p-4 rounded-sm bg-[#F8FAFC] border border-slate-200">
-                            <h4 class="font-bold text-brand-900">
-                                3. IGA, Diferenciales y Puesta a Tierra
-                            </h4>
+                            <h4 class="font-bold text-brand-900">3. IGA, Diferenciales y Puesta a Tierra</h4>
                             <p class="mt-1.5 text-slate-600 leading-relaxed">
                                 Interruptor diferencial de alta sensibilidad (30 mA), magnetotérmicos independientes por circuito interior y resistencia de puesta a tierra verificada dentro de los límites reglamentarios.
                             </p>
@@ -472,7 +465,6 @@
                     </div>
                 </div>
 
-                <!-- Bloque B: Qué piden las compañías -->
                 <div class="bg-white rounded-sm p-7 sm:p-9 border border-slate-200 flex flex-col justify-between">
                     <div>
                         <div class="border-b border-slate-200 pb-4 mb-6">
@@ -518,7 +510,7 @@
                 </div>
             </div>
 
-            <!-- Bloque C: Protocolo y Garantía ante Inspección EICI / OCA / Industria -->
+            <!-- Bloque C: Protocolo y Garantía ante Inspección EICI / OCA -->
             <div class="mt-8 bg-white rounded-sm p-7 sm:p-9 border border-slate-300">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-8 space-y-3">
@@ -564,7 +556,6 @@
                 </p>
             </div>
 
-            <!-- Tabla de Derechos Regulados -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
                 <div class="rounded-sm border border-slate-200 p-6 bg-[#F8FAFC]">
                     <span class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500 block mb-2">Por cada kW</span>
@@ -600,7 +591,7 @@
                 </div>
             </div>
 
-            <!-- CALCULADORA INTERACTIVA DE COSTE TOTAL (BOLETÍN 200 €+IVA + COMPAÑÍA) -->
+            <!-- CALCULADORA INTERACTIVA -->
             <div id="calculadora" class="bg-brand-900 text-white rounded-sm p-6 sm:p-10 border border-slate-800">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                     <div class="lg:col-span-7 space-y-5">
@@ -614,7 +605,6 @@
                             Selecciona el tipo de gestión e indica los kilovatios (kW) para conocer el importe cerrado del Boletín CIE (<strong class="font-mono text-white">200 € + IVA</strong> con tasas e inspección incluidas) y los derechos regulados de la distribuidora.
                         </p>
 
-                        <!-- Selector Tipo de Operación -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                             <button type="button" id="btn-calc-subida" class="calc-type-btn active bg-white text-brand-900 font-bold py-3 px-4 rounded-sm text-sm flex items-center justify-center gap-2 transition">
                                 Subida de Potencia
@@ -624,7 +614,6 @@
                             </button>
                         </div>
 
-                        <!-- Inputs de Potencia -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                             <div id="grupo-potencia-actual">
                                 <label for="potencia-actual" class="block font-mono text-xs font-semibold text-slate-300 mb-1.5 uppercase tracking-wide">
@@ -643,22 +632,19 @@
                             </div>
                         </div>
 
-                        <!-- Checkbox Derechos de Extensión en Subida -->
                         <div id="grupo-extension-check" class="flex items-start gap-2.5 pt-1">
                             <input type="checkbox" id="incluir-extension" class="mt-1 w-4 h-4 rounded-sm accent-volt-500">
                             <label for="incluir-extension" class="text-xs text-slate-300 cursor-pointer leading-relaxed">
-                                Marcar si la nueva potencia supera la Potencia Máxima Admisible anterior o el suministro estuvo de baja > 3 años (aplica derechos de extensión: 17,37 €/kW).
+                                Marcar si la nueva potencia supera la Potencia Máxima Admisible anterior o el suministro estuvo de baja &gt; 3 años (aplica derechos de extensión: 17,37 €/kW).
                             </label>
                         </div>
                     </div>
 
-                    <!-- Resultado Simulación -->
                     <div class="lg:col-span-5 bg-white text-slate-800 rounded-sm p-6">
                         <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-slate-500 border-b border-slate-200 pb-3">
                             Desglose Estimado de Costes
                         </h4>
 
-                        <!-- Bloque 1: Nuestro Boletín -->
                         <div class="py-3.5 border-b border-slate-200 space-y-1.5 text-sm">
                             <div class="flex justify-between items-center">
                                 <span class="font-bold text-brand-900">1. Boletín Eléctrico CIE (REYCO):</span>
@@ -674,7 +660,6 @@
                             </div>
                         </div>
 
-                        <!-- Bloque 2: Derechos Distribuidora -->
                         <div class="space-y-2 py-3.5 text-sm">
                             <div class="font-bold text-brand-900 text-xs uppercase tracking-wider">
                                 2. Derechos Distribuidora (<span id="res-kw" class="font-mono">2,30 kW</span>):
@@ -705,7 +690,6 @@
                             </div>
                         </div>
 
-                        <!-- Total Global Combinado -->
                         <div class="bg-[#F8FAFC] border border-slate-300 text-brand-900 rounded-sm p-4 flex items-center justify-between mt-2">
                             <div>
                                 <span class="text-xs font-extrabold uppercase tracking-wider block">Inversión Total Estimada</span>
@@ -719,7 +703,7 @@
         </div>
     </section>
 
-    <!-- SECCIÓN 5: GARANTÍA DE VISITA GRATUITA Y TASAS INCLUIDAS -->
+    <!-- SECCIÓN 5: PROCEDIMIENTO DE TRABAJO -->
     <section id="garantia-visita" class="py-16 bg-[#F8FAFC] border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white rounded-sm p-8 sm:p-12 border border-slate-300">
@@ -764,7 +748,7 @@
         </div>
     </section>
 
-<!-- SECCIÓN 6: FORMULARIO DE PRE-CHEQUEO Y CITA DIRECTA POR WHATSAPP -->
+    <!-- SECCIÓN 6: FORMULARIO DE PRE-CHEQUEO Y CITA DIRECTA POR WHATSAPP -->
     <section id="formulario-cita" class="py-16 sm:py-24 bg-white border-t border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10">
@@ -779,7 +763,6 @@
 
             <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
                 <form id="prechequeo-form" novalidate class="space-y-6">
-                    <!-- Fila 1: Nombre y Ambos Apellidos -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
                         <div>
                             <label for="nombre" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -809,7 +792,6 @@
                         </div>
                     </div>
 
-                    <!-- Fila 2: DNI, Correo Electrónico y Teléfono -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
                         <div>
                             <label for="dni" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -839,7 +821,6 @@
                         </div>
                     </div>
 
-                    <!-- Fila 3: Tipo de Trámite, Potencia Solicitada y Municipio / Zona -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
                         <div>
                             <label for="tramite" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
@@ -849,7 +830,7 @@
                                 <option value="Subida de potencia en vivienda (Boletín CIE 200 €+IVA)">Subida de potencia en vivienda (200 €+IVA)</option>
                                 <option value="Alta de luz por primera vez en vivienda (Boletín CIE 200 €+IVA)">Alta de luz por primera vez (200 €+IVA)</option>
                                 <option value="Subida de potencia o alta en local / oficina">Subida de potencia o alta en local / oficina</option>
-                                <option value="Renovación de Boletín CIE (> 20 años)">Renovación de Boletín CIE (> 20 años)</option>
+                                <option value="Renovación de Boletín CIE (> 20 años)">Renovación de Boletín CIE (&gt; 20 años)</option>
                             </select>
                         </div>
 
@@ -870,7 +851,6 @@
                         </div>
                     </div>
 
-                    <!-- Aviso Fotografía del Cuadro Eléctrico en WhatsApp -->
                     <div class="bg-white border border-slate-300 rounded-sm p-4 flex items-start gap-3.5">
                         <div class="w-9 h-9 rounded-sm bg-[#16A34A]/10 text-[#16A34A] flex items-center justify-center shrink-0 mt-0.5">
                             <i class="fa-solid fa-camera text-base"></i>
@@ -881,7 +861,6 @@
                         </div>
                     </div>
 
-                    <!-- Observaciones opcionales -->
                     <div>
                         <label for="observaciones" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
                             Observaciones o disponibilidad horaria (opcional)
@@ -890,7 +869,6 @@
                             class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition"></textarea>
                     </div>
 
-                    <!-- RGPD -->
                     <div class="flex items-start gap-3">
                         <input type="checkbox" id="rgpd" required class="mt-1 w-4 h-4 rounded-sm accent-brand-900">
                         <label for="rgpd" class="text-xs text-slate-600 leading-relaxed cursor-pointer">
@@ -899,7 +877,6 @@
                     </div>
                     <p id="rgpd-error" class="hidden text-xs text-red-600 -mt-4">Debes aceptar la política de privacidad para enviar la solicitud.</p>
 
-                    <!-- Resumen de Condiciones antes de enviar -->
                     <div class="bg-white border border-slate-300 rounded-sm p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-700">
                         <span>
                             <strong class="text-brand-900">Boletín CIE: 200 € + IVA</strong> · Tasas OCA/CAM incluidas, 1ª visita gratuita e <strong>inspección incluida sin coste adicional</strong> si resulta seleccionado.
@@ -909,7 +886,6 @@
                         </a>
                     </div>
 
-                    <!-- Botón Enviar por WhatsApp -->
                     <button type="submit" id="btn-submit" class="w-full bg-[#16A34A] hover:bg-[#15803D] text-white font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5 shadow-sm">
                         <i class="fa-brands fa-whatsapp text-xl"></i>
                         <span id="btn-submit-text">Solicitar Cita por WhatsApp (673 653 349)</span>
@@ -932,7 +908,6 @@
                 </p>
             </div>
 
-            <!-- Resumen de datos -->
             <div class="mt-5 bg-[#F8FAFC] rounded-sm p-4 border border-slate-200 text-xs sm:text-sm space-y-2">
                 <div class="flex justify-between gap-2">
                     <span class="text-slate-500">Solicitante:</span>
@@ -960,7 +935,6 @@
                 </div>
             </div>
 
-            <!-- Botón Principal WhatsApp -->
             <div class="mt-5 space-y-2.5">
                 <a id="modal-whatsapp-link" href="https://wa.me/34673653349" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-bold py-3.5 px-4 rounded-sm text-sm transition">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -978,30 +952,30 @@
         </div>
     </div>
 
-    <!-- FOOTER CORPORATIVO -->
+    <!-- FOOTER CORPORATIVO UNIFICADO -->
     <footer class="bg-brand-950 text-slate-400 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
                 <div>
                     <a href="index.html" class="inline-flex items-center gap-3 text-white mb-4 group">
-                        <img src="logo.jpeg" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-10 h-10 rounded-full object-cover bg-white p-0.5 border border-slate-700 shrink-0">
+                        <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-10 h-10 rounded-full object-cover bg-white p-0.5 border border-slate-700 shrink-0">
                         <div>
                             <span class="text-lg font-extrabold tracking-tight block leading-none group-hover:text-slate-200 transition">REYCO</span>
                             <span class="text-[10px] text-slate-400 uppercase tracking-widest block mt-0.5">Sistemas Eléctricos S.L.</span>
                         </div>
                     </a>
                     <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Empresa Instaladora Eléctrica Autorizada en Baja Tensión. Boletines Eléctricos (CIE) por <strong class="text-white font-mono">200 € + IVA</strong> con tasas de OCA/EICI y Comunidad de Madrid incluidas, primera visita gratuita e <strong class="text-white">inspección incluida sin coste adicional</strong> en caso de ser seleccionado.
+                        Empresa Instaladora Eléctrica Autorizada en Baja Tensión desde 2006. Boletines Eléctricos (CIE) por <strong class="text-white font-mono">200 € + IVA</strong> con tasas de OCA/EICI y Comunidad de Madrid incluidas, 1ª visita gratuita e <strong class="text-white">inspección incluida sin coste adicional</strong>.
                     </p>
                 </div>
 
                 <div>
-                    <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Ámbito Geográfico</h4>
+                    <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Páginas y Servicios</h4>
                     <ul class="text-xs sm:text-sm text-slate-400 space-y-2">
-                        <li>Madrid Capital (todos los distritos)</li>
-                        <li>Zona Norte: Alcobendas, San Sebastián de los Reyes, Tres Cantos</li>
-                        <li>Zona Sur y Oeste: Móstoles, Alcorcón, Leganés, Getafe, Pozuelo, Majadahonda</li>
-                        <li>Corredor del Henares: Alcalá de Henares, Torrejón de Ardoz, Coslada</li>
+                        <li><a href="index.html" class="hover:text-white transition">Inicio · Ingeniería Eléctrica</a></li>
+                        <li><a href="boletines.html" class="text-white hover:underline transition">Boletines Eléctricos CIE (200 € + IVA)</a></li>
+                        <li><a href="certificado-energetico.html" class="hover:text-white transition">Certificados Energéticos CEE (Desde 50 €)</a></li>
+                        <li><a href="ingenieria-proyectos.html" class="hover:text-white transition">Proyectos Eléctricos e Ingeniería BT</a></li>
                     </ul>
                 </div>
 
@@ -1018,47 +992,55 @@
                                 javier.delosreyes.ing@gmail.com
                             </a>
                         </li>
-                        <li>
-                            Horario de atención: Lunes a Viernes, 08:30 – 20:00 h
-                        </li>
+                        <li>C/ Algorta, 21 · 28019 Madrid</li>
+                        <li>Lunes a Viernes · 08:30 – 20:00 h</li>
                     </ul>
                 </div>
             </div>
 
             <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
-                <p>© <span id="current-year"></span> REYCO Sistemas Eléctricos S.L. Todos los derechos reservados.</p>
+                <p>© <span id="current-year"></span> REYCO SISTEMAS ELÉCTRICOS S.L. Todos los derechos reservados.</p>
                 <p class="font-mono">Boletín CIE: 200 € + IVA (242 € IVA incl.) · Tasas OCA/CAM e inspección incluidas.</p>
             </div>
         </div>
     </footer>
 
-    <!-- JAVASCRIPT VANILLA (INTERACTIVIDAD, CALCULADORA Y WHATSAPP) -->
+    <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
+    <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
+        <a href="tel:+34673653349" class="flex items-center justify-center gap-2 bg-brand-900 text-white font-mono font-bold text-xs py-3 rounded-sm">
+            <i class="fa-solid fa-phone text-volt-400"></i>
+            <span>Llamar 673 653 349</span>
+        </a>
+        <a href="#formulario-cita" class="flex items-center justify-center gap-2 bg-[#16A34A] text-white font-bold text-xs py-3 rounded-sm">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>Enviar Foto Cuadro</span>
+        </a>
+    </div>
+
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // 1. Año dinámico en el pie de página
             const yearEl = document.getElementById('current-year');
-            if (yearEl) {
-                yearEl.textContent = new Date().getFullYear();
-            }
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-            // 2. Navegación móvil
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
             if (mobileMenuBtn && mobileMenu) {
                 mobileMenuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
                 });
 
                 mobileNavLinks.forEach(link => {
                     link.addEventListener('click', () => {
                         mobileMenu.classList.add('hidden');
+                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
                     });
                 });
             }
 
-            // 3. Calculadora de Costes Regulados + Boletín CIE (200 € + IVA)
+            // Calculadora de Costes Regulados + Boletín CIE (200 € + IVA)
             const btnSubida = document.getElementById('btn-calc-subida');
             const btnAlta = document.getElementById('btn-calc-alta');
             const inputPotActual = document.getElementById('potencia-actual');
@@ -1149,7 +1131,7 @@
             if (checkExtension) checkExtension.addEventListener('change', actualizarCalculadora);
             actualizarCalculadora();
 
-            // 4. Validación y Envío Directo a WhatsApp (673 653 349)
+            // Validación y Envío Directo a WhatsApp
             const form = document.getElementById('prechequeo-form');
             const modal = document.getElementById('confirmation-modal');
             const btnCloseModal = document.getElementById('btn-close-modal');
@@ -1228,7 +1210,6 @@
 
                     const whatsappUrl = `https://wa.me/34673653349?text=${encodeURIComponent(textoWhatsApp)}`;
 
-                    // Rellenar modal de confirmación
                     document.getElementById('modal-ref').textContent = `REF: ${refCode}`;
                     document.getElementById('modal-nombre').textContent = nombreCompleto;
                     document.getElementById('modal-dni').textContent = dniVal;
@@ -1259,12 +1240,16 @@
                         `Tarifa REYCO: 200 € + IVA (Tasas OCA/CAM, 1ª visita e inspección incluidas)\n` +
                         `Contacto REYCO: 673 653 349`;
 
-                    const tempTextarea = document.createElement('textarea');
-                    tempTextarea.value = resumen;
-                    document.body.appendChild(tempTextarea);
-                    tempTextarea.select();
-                    document.execCommand('copy');
-                    document.body.removeChild(tempTextarea);
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(resumen);
+                    } else {
+                        const tempTextarea = document.createElement('textarea');
+                        tempTextarea.value = resumen;
+                        document.body.appendChild(tempTextarea);
+                        tempTextarea.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempTextarea);
+                    }
 
                     copyBtnText.textContent = '✓ Resumen Copiado';
                     setTimeout(() => {
