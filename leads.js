@@ -5,8 +5,8 @@
 (function () {
     'use strict';
 
-    const SUPABASE_URL = 'https://TU_PROYECTO_ID.supabase.co';
-    const SUPABASE_ANON_KEY = 'TU_SUPABASE_ANON_PUBLIC_KEY';
+    const SUPABASE_URL = 'https://eidetakeshhqfmqreulk.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_sbidDJOOKgUQ5Qh5F4d2BQ_0nM4oB1R';
 
     function generarReferencia(prefijo = 'REY') {
         const year = new Date().getFullYear();
