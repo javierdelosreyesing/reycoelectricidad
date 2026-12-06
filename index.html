@@ -16,7 +16,7 @@
     <meta property="og:url" content="https://reycosistemaselectricos.es/">
     <meta property="og:image" content="https://reycosistemaselectricos.es/logo.png">
 
-<!-- CSS Estático Optimizado -->
+    <!-- CSS Estático Optimizado -->
     <link rel="stylesheet" href="styles.css">
 
     <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
@@ -25,34 +25,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        mono: ['"JetBrains Mono"', 'monospace'],
-                    },
-                    colors: {
-                        brand: {
-                            950: '#090D16',
-                            900: '#0F172A',
-                            800: '#1E293B',
-                            700: '#334155',
-                            600: '#475569',
-                        },
-                        volt: {
-                            400: '#EA580C',
-                            500: '#C2410C',
-                            600: '#9A3412',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
 
     <style>
         img { -webkit-user-drag: none; }
@@ -127,7 +100,7 @@
     <!-- Cabecera / Navbar Unificada -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20 gap-4">
+            <div class="flex justify-between items-center h-20 gap-3">
                 <a href="index.html" title="REYCO Sistemas Eléctricos S.L. - Inicio" class="flex items-center gap-3 shrink-0 group">
                     <img src="logo.png" alt="Logo REYCO Sistemas Eléctricos S.L." class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border border-slate-200 shadow-sm shrink-0">
                     <div class="border-l border-slate-200 pl-3">
@@ -140,36 +113,73 @@
                     </div>
                 </a>
 
-                <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-6 xl:gap-8 text-[13px] xl:text-sm font-medium text-slate-600">
+                <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-5 xl:gap-7 text-[13px] xl:text-sm font-medium text-slate-600">
                     <a href="index.html" class="text-brand-900 font-bold border-b-2 border-volt-500 py-1 whitespace-nowrap">Inicio</a>
                     <a href="boletines.html" class="hover:text-brand-900 transition whitespace-nowrap">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
                     <a href="certificado-energetico.html" class="hover:text-brand-900 transition whitespace-nowrap">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
                     <a href="ingenieria-proyectos.html" class="hover:text-brand-900 transition whitespace-nowrap">Proyectos e Ingeniería</a>
+                    <div class="relative group">
+                        <button type="button" class="hover:text-brand-900 transition whitespace-nowrap inline-flex items-center gap-1">
+                            <span>Profesionales</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] opacity-70"></i>
+                        </button>
+                        <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-72 z-50">
+                            <div class="bg-white border border-slate-200 rounded-sm shadow-xl p-2 space-y-1">
+                                <a href="certificado-energetico-inmobiliarias.html" class="block px-3 py-2.5 rounded-sm hover:bg-[#F8FAFC] transition">
+                                    <span class="font-mono text-[10px] font-bold text-volt-500 uppercase block">Canal B2B · 24-48h</span>
+                                    <span class="font-bold text-brand-900 text-xs block">Inmobiliarias y Gestorías</span>
+                                    <span class="text-[11px] text-slate-500 block">CEE + CIE urgente para notaría y alquiler</span>
+                                </a>
+                                <a href="legalizacion-reformistas-arquitectos.html" class="block px-3 py-2.5 rounded-sm hover:bg-[#F8FAFC] transition border-t border-slate-100">
+                                    <span class="font-mono text-[10px] font-bold text-volt-500 uppercase block">Asistente REBT · Obras</span>
+                                    <span class="font-bold text-brand-900 text-xs block">Reformistas, Arquitectos y Proyectistas</span>
+                                    <span class="text-[11px] text-slate-500 block">Diagnóstico de legalización y firma oficial</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </nav>
 
-                <div class="hidden sm:flex items-center gap-2.5 shrink-0">
-                    <a href="tel:+34673653349" class="inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 xl:px-4 py-2.5 rounded-sm transition whitespace-nowrap">
+                <div class="flex items-center gap-2 shrink-0">
+                    <!-- Botón Buscador Instantáneo -->
+                    <button type="button" data-open-search aria-label="Buscar servicios o trámites" class="inline-flex items-center gap-2 bg-[#F8FAFC] hover:bg-slate-100 border border-slate-300 text-slate-600 hover:text-brand-900 px-3 py-2.5 rounded-sm text-xs transition">
+                        <i class="fa-solid fa-magnifying-glass text-volt-500"></i>
+                        <span class="hidden xl:inline font-medium">Buscar...</span>
+                        <kbd class="hidden xl:inline font-mono text-[10px] bg-white border border-slate-200 px-1.5 py-0.5 rounded-sm text-slate-400">Ctrl K</kbd>
+                    </button>
+
+                    <a href="tel:+34673653349" class="hidden sm:inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 py-2.5 rounded-sm transition whitespace-nowrap">
                         <i class="fa-solid fa-phone text-xs text-volt-500"></i>
                         <span>673 653 349</span>
                     </a>
-                    <a href="#contacto-ingenieria" class="inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-xs xl:text-sm px-4 xl:px-5 py-2.5 rounded-sm transition whitespace-nowrap">
+
+                    <a href="#contacto-ingenieria" class="hidden md:inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-xs xl:text-sm px-4 py-2.5 rounded-sm transition whitespace-nowrap">
                         <i class="fa-brands fa-whatsapp text-base"></i>
                         <span>Presupuesto</span>
                     </a>
-                </div>
 
-                <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
-                    <i class="fa-solid fa-bars text-lg"></i>
-                </button>
+                    <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- Menú Móvil Desplegable -->
+        <!-- Menú Móvil Desplegable Unificado (6 páginas + Buscador) -->
         <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 shadow-lg">
+            <button type="button" data-open-search class="w-full flex items-center justify-between px-3 py-2.5 mb-2 bg-[#F8FAFC] border border-slate-300 rounded-sm text-xs font-semibold text-slate-600">
+                <span><i class="fa-solid fa-magnifying-glass text-volt-500 mr-2"></i>Buscar boletín, CEE, ATEX, reformas...</span>
+                <span class="font-mono text-[10px] text-slate-400">Buscar</span>
+            </button>
             <a href="index.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-bold text-brand-900 bg-slate-50">Inicio · REYCO Sistemas Eléctricos S.L.</a>
             <a href="boletines.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Boletines Eléctricos CIE (200 € + IVA) →</a>
-            <a href="certificado-energetico.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-volt-500 hover:bg-slate-50">Certificados Energéticos CEE (Desde 50 €) →</a>
+            <a href="certificado-energetico.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Certificados Energéticos CEE (Desde 50 €) →</a>
             <a href="ingenieria-proyectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Proyectos Eléctricos e Ingeniería BT →</a>
+            <div class="pt-2 mt-2 border-t border-slate-100">
+                <span class="px-3 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 block mb-1">Canales Profesionales</span>
+                <a href="certificado-energetico-inmobiliarias.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Inmobiliarias y Gestorías (24-48h) →</a>
+                <a href="legalizacion-reformistas-arquitectos.html" class="mobile-nav-link block px-3 py-2.5 rounded-sm font-semibold text-slate-700 hover:bg-slate-50">Reformistas, Arquitectos y Proyectistas →</a>
+            </div>
             <div class="pt-3 grid grid-cols-2 gap-2">
                 <a href="tel:+34673653349" class="mobile-nav-link flex items-center justify-center gap-1.5 border border-slate-300 text-brand-900 font-mono font-bold py-3 rounded-sm text-sm whitespace-nowrap">
                     <i class="fa-solid fa-phone text-xs text-volt-500"></i>
@@ -326,7 +336,7 @@
                         <a href="certificado-energetico.html" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
                             Certificado CEE (Desde 50 €) →
                         </a>
-						<a href="certificado-energetico-inmobiliarias.html" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
+                        <a href="certificado-energetico-inmobiliarias.html" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
                             Canal Inmobiliarias →
                         </a>
                     </div>
@@ -334,18 +344,18 @@
 
                 <div class="bg-brand-800/80 border border-slate-700 rounded-sm p-6 sm:p-7 flex flex-col justify-between">
                     <div>
-                        <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-400">Empresas, Administradores de Fincas y Arquitectos</span>
+                        <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-400">Empresas, Reformistas, Arquitectos y Fincas</span>
                         <h2 class="text-xl sm:text-2xl font-extrabold mt-1.5">Ingeniería Visada y Ejecución Llave en Mano</h2>
                         <p class="text-sm text-slate-300 mt-2 leading-relaxed">
-                            Redacción de proyectos eléctricos para licencias de apertura (ITC-BT-28), desclasificación de garajes ATEX en comunidades de propietarios, naves industriales (&gt; 20 kW) y recarga de vehículo eléctrico con dirección facultativa propia.
+                            Redacción de proyectos eléctricos para licencias de apertura (ITC-BT-28), legalización de reformas y obra nueva, desclasificación de garajes ATEX en comunidades y naves industriales (&gt; 20 kW) con dirección facultativa propia.
                         </p>
                     </div>
                     <div class="mt-5 flex flex-wrap gap-3">
                         <a href="ingenieria-proyectos.html" class="bg-volt-500 hover:bg-volt-400 text-white font-bold text-xs px-4 py-2.5 rounded-sm transition">
                             Ver Ingeniería y Proyectos →
                         </a>
-                        <a href="ingenieria-proyectos.html#proyectos-realizados" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
-                            Casos Reales Visados →
+                        <a href="legalizacion-reformistas-arquitectos.html" class="border border-slate-500 hover:border-white text-white font-semibold text-xs px-4 py-2.5 rounded-sm transition">
+                            Asistente Reformistas y Arquitectos →
                         </a>
                     </div>
                 </div>
@@ -699,7 +709,8 @@
             </div>
         </div>
     </section>
-<!-- SECCIÓN SEO LOCAL: ZONAS DE ACTUACIÓN EN MADRID -->
+
+    <!-- SECCIÓN SEO LOCAL: ZONAS DE ACTUACIÓN EN MADRID -->
     <section class="py-12 bg-[#F8FAFC] border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="border-b border-slate-200 pb-4 mb-5">
@@ -731,6 +742,69 @@
             </div>
         </div>
     </section>
+
+    <!-- SECCIÓN DE INTERLAZADO ESTRATÉGICO ENTRE ÁREAS REYCO -->
+    <section class="py-14 bg-[#F8FAFC] border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Ecosistema Técnico REYCO</span>
+                    <h2 class="text-2xl font-extrabold text-brand-900 mt-1 tracking-tight">Acceso Directo a Especialidades y Canales B2B</h2>
+                </div>
+                <button type="button" data-open-search class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 border border-slate-300 text-brand-900 font-mono text-xs font-bold px-4 py-2.5 rounded-sm transition self-start sm:self-auto">
+                    <i class="fa-solid fa-magnifying-glass text-volt-500"></i>
+                    <span>Buscar trámite o normativa</span>
+                </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <a href="boletines.html" class="bg-white hover:border-brand-900 border border-slate-300 rounded-sm p-5 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-volt-500">REYCO Madrid</span>
+                            <span class="font-mono text-[11px] font-bold bg-slate-100 text-brand-900 px-2 py-0.5 rounded-sm">200 € + IVA</span>
+                        </div>
+                        <h3 class="font-extrabold text-brand-900 text-base group-hover:text-volt-500 transition">Boletines Eléctricos (CIE)</h3>
+                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Subidas de potencia, altas nuevas y adecuación de cuadros. Tasas OCA/CAM e inspección incluidas.</p>
+                    </div>
+                    <span class="font-mono text-xs font-bold text-brand-900 mt-4 inline-block group-hover:translate-x-0.5 transition">Ver servicio →</span>
+                </a>
+                <a href="certificado-energetico.html" class="bg-white hover:border-brand-900 border border-slate-300 rounded-sm p-5 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-volt-500">REYCO Madrid</span>
+                            <span class="font-mono text-[11px] font-bold bg-slate-100 text-brand-900 px-2 py-0.5 rounded-sm">Desde 50 € + IVA</span>
+                        </div>
+                        <h3 class="font-extrabold text-brand-900 text-base group-hover:text-volt-500 transition">Certificados Energéticos (CEE)</h3>
+                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Visita técnica presencial, cálculo CE3X y registro telemático en la Comunidad de Madrid en 24-48h.</p>
+                    </div>
+                    <span class="font-mono text-xs font-bold text-brand-900 mt-4 inline-block group-hover:translate-x-0.5 transition">Ver servicio →</span>
+                </a>
+                <a href="certificado-energetico-inmobiliarias.html" class="bg-white hover:border-brand-900 border border-slate-300 rounded-sm p-5 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-volt-500">REYCO Madrid</span>
+                            <span class="font-mono text-[11px] font-bold bg-slate-100 text-brand-900 px-2 py-0.5 rounded-sm">Urgente 24-48h</span>
+                        </div>
+                        <h3 class="font-extrabold text-brand-900 text-base group-hover:text-volt-500 transition">Canal Inmobiliarias y Gestorías</h3>
+                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Recogida de llaves en oficina, facturación flexible y pack conjunto CEE + CIE para notaría.</p>
+                    </div>
+                    <span class="font-mono text-xs font-bold text-brand-900 mt-4 inline-block group-hover:translate-x-0.5 transition">Ver servicio →</span>
+                </a>
+                <a href="legalizacion-reformistas-arquitectos.html" class="bg-white hover:border-brand-900 border border-slate-300 rounded-sm p-5 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-volt-500">REYCO Madrid</span>
+                            <span class="font-mono text-[11px] font-bold bg-slate-100 text-brand-900 px-2 py-0.5 rounded-sm">Asistente REBT</span>
+                        </div>
+                        <h3 class="font-extrabold text-brand-900 text-base group-hover:text-volt-500 transition">Reformistas y Arquitectos</h3>
+                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Diagnóstico en 30 segundos para saber si tu obra requiere MTD + CIE o Proyecto Visado.</p>
+                    </div>
+                    <span class="font-mono text-xs font-bold text-brand-900 mt-4 inline-block group-hover:translate-x-0.5 transition">Ver servicio →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- FOOTER CORPORATIVO UNIFICADO -->
     <footer class="bg-brand-950 text-slate-400 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -749,13 +823,14 @@
                 </div>
 
                 <div>
-                    <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Páginas y Servicios</h4>
+                    <h4 class="font-mono text-white font-bold text-xs uppercase tracking-widest mb-4">Todas las Áreas y Canales</h4>
                     <ul class="text-xs sm:text-sm text-slate-400 space-y-2">
-                        <li><a href="index.html" class="text-white hover:underline transition">Inicio · Ingeniería Eléctrica</a></li>
+                        <li><a href="index.html" class="text-white font-semibold hover:underline transition">Inicio · Ingeniería Eléctrica</a></li>
                         <li><a href="boletines.html" class="hover:text-white transition">Boletines Eléctricos CIE (200 € + IVA)</a></li>
                         <li><a href="certificado-energetico.html" class="hover:text-white transition">Certificados Energéticos CEE (Desde 50 €)</a></li>
                         <li><a href="ingenieria-proyectos.html" class="hover:text-white transition">Proyectos Eléctricos e Ingeniería BT</a></li>
-						<li><a href="certificado-energetico-inmobiliarias.html" class="hover:text-white transition">Servicio para Inmobiliarias y Gestorías</a></li>
+                        <li><a href="certificado-energetico-inmobiliarias.html" class="hover:text-white transition">Canal Inmobiliarias y Gestorías</a></li>
+                        <li><a href="legalizacion-reformistas-arquitectos.html" class="hover:text-white transition">Asistente Reformistas y Arquitectos</a></li>
                     </ul>
                 </div>
 
@@ -784,6 +859,7 @@
             </div>
         </div>
     </footer>
+    <script src="search.js" defer></script>
 
     <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
     <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
