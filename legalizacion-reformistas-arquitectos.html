@@ -158,7 +158,7 @@
                         <span>673 653 349</span>
                     </a>
 
-                    <a href="#diagnostico-interactivo" class="hidden md:inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-xs xl:text-sm px-4 py-2.5 rounded-sm transition whitespace-nowrap">
+                    <a href="#contacto-profesional" class="hidden md:inline-flex items-center justify-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white font-semibold text-xs xl:text-sm px-4 py-2.5 rounded-sm transition whitespace-nowrap">
                         <i class="fa-brands fa-whatsapp text-base"></i>
                         <span>Consultar Obra</span>
                     </a>
@@ -190,7 +190,7 @@
                     <i class="fa-solid fa-phone text-xs text-volt-500"></i>
                     <span>673 653 349</span>
                 </a>
-                <a href="#diagnostico-interactivo" class="mobile-nav-link flex items-center justify-center gap-1.5 bg-[#16A34A] text-white font-semibold py-3 rounded-sm text-sm whitespace-nowrap">
+                <a href="#contacto-profesional" class="mobile-nav-link flex items-center justify-center gap-1.5 bg-[#16A34A] text-white font-semibold py-3 rounded-sm text-sm whitespace-nowrap">
                     <i class="fa-brands fa-whatsapp"></i>
                     <span>WhatsApp</span>
                 </a>
@@ -485,6 +485,115 @@
         </div>
     </section>
 
+    <!-- SECCIÓN: FORMULARIO DE ALTA Y PRESUPUESTO PARA PROFESIONALES DE OBRA -->
+    <section id="contacto-profesional" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">Canal Directo · Reformistas, Arquitectos y Proyectistas</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-900 mt-1 tracking-tight">
+                    Solicita Presupuesto o Colaboración Técnica para tu Obra
+                </h2>
+                <p class="text-slate-600 mt-2 text-base leading-relaxed">
+                    Envíanos los datos de tu estudio, constructora o empresa de reformas junto con el tipo de obra a legalizar en Madrid. Registraremos tu expediente y te responderemos por WhatsApp o teléfono.
+                </p>
+            </div>
+
+            <div class="bg-[#F8FAFC] rounded-sm p-6 sm:p-10 border border-slate-300">
+                <form id="prof-contact-form" novalidate class="space-y-6">
+                    <!-- Campo Honeypot invisible anti-spam -->
+                    <div class="hidden" aria-hidden="true">
+                        <label for="prof-website">No rellenar este campo</label>
+                        <input type="text" id="prof-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="prof-empresa" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                                Empresa / Estudio / Nombre <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="prof-empresa" required placeholder="Ej. Reformas Madrid S.L. / Estudio Arquitectura"
+                                class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
+                            <p class="error-msg hidden text-xs text-red-600 mt-1">Introduce tu empresa, estudio o nombre.</p>
+                        </div>
+
+                        <div>
+                            <label for="prof-telefono" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                                Teléfono Directo <span class="text-red-600">*</span>
+                            </label>
+                            <input type="tel" id="prof-telefono" required placeholder="Ej. 600 123 456"
+                                class="w-full font-mono bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
+                            <p class="error-msg hidden text-xs text-red-600 mt-1">Introduce un teléfono válido.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="prof-ubicacion" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                                Municipio / Distrito de la Obra <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="prof-ubicacion" required placeholder="Ej. Salamanca, Chamberí, Pozuelo, Getafe..."
+                                class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
+                            <p class="error-msg hidden text-xs text-red-600 mt-1">Indica la ubicación de la obra.</p>
+                        </div>
+
+                        <div>
+                            <label for="prof-email" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                                Correo Electrónico (opcional)
+                            </label>
+                            <input type="email" id="prof-email" placeholder="tecnico@tuestudio.es"
+                                class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="prof-detalles" class="block text-xs font-bold uppercase tracking-wide text-brand-900 mb-1.5">
+                            Detalles de la obra, potencia o documentación necesaria
+                        </label>
+                        <textarea id="prof-detalles" rows="3" placeholder="Ej. Reforma integral de piso de 110 m² con aerotermia en Madrid, necesitamos Boletín CIE y Certificado Energético CEE..."
+                            class="w-full bg-white border border-slate-300 focus:border-brand-900 focus:ring-1 focus:ring-brand-900 focus:outline-none rounded-sm px-3.5 py-3 text-sm transition"></textarea>
+                    </div>
+
+                    <!-- BLOQUE DE CONSENTIMIENTO LEGAL RGPD / LOPDGDD / LSSI-CE -->
+                    <div class="bg-white border border-slate-200 rounded-sm p-4 space-y-3">
+                        <div>
+                            <label for="prof-rgpd" class="flex items-start gap-2.5 text-xs text-slate-700 cursor-pointer">
+                                <input type="checkbox" id="prof-rgpd" required class="mt-0.5 accent-brand-900 shrink-0">
+                                <span>
+                                    He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener" class="underline font-bold text-brand-900 hover:text-volt-500">Política de Privacidad</a> y autorizo a <strong>REYCO Sistemas Eléctricos S.L.</strong> a incorporar mis datos en su base de datos de colaboradores y clientes para gestionar esta solicitud técnica y elaborar presupuesto. <span class="text-red-600 font-bold">*</span>
+                                </span>
+                            </label>
+                            <p id="prof-rgpd-error" class="hidden text-xs text-red-600 mt-1 pl-6">Debes aceptar el registro de tus datos para enviar la solicitud.</p>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-100">
+                            <label for="prof-comercial" class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+                                <input type="checkbox" id="prof-comercial" class="mt-0.5 accent-brand-900 shrink-0">
+                                <span>
+                                    Autorizo expresamente a <strong>REYCO Sistemas Eléctricos S.L.</strong> a conservar mis datos en su base de datos con <strong>fines comerciales</strong> para enviarme tarifas B2B, novedades normativas REBT/CTE y acuerdos de colaboración para estudios y empresas de reformas (puedes darte de baja en cualquier momento).
+                                </span>
+                            </label>
+                        </div>
+
+                        <p class="text-[11px] text-slate-500 leading-relaxed pt-1">
+                            <strong>Información básica sobre Protección de Datos:</strong> Responsable: REYCO SISTEMAS ELÉCTRICOS S.L. (C/ Algorta, 21, 28019 Madrid). Finalidad: Gestión de legalizaciones eléctricas y colaboración profesional y, si lo autorizas, envío de información comercial propia. Legitimación: Consentimiento del interesado (art. 6.1.a RGPD). Destinatarios: No se ceden datos a terceros salvo obligación legal. Derechos: Acceso, rectificación, supresión y oposición en <a href="mailto:javier.delosreyes.ing@gmail.com" class="underline">javier.delosreyes.ing@gmail.com</a>.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <button type="submit" class="w-full bg-[#16A34A] hover:bg-[#15803D] text-white font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5 shadow-sm">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Enviar Caso por WhatsApp</span>
+                        </button>
+                        <a href="tel:+34673653349" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-mono font-bold text-sm sm:text-base py-4 px-6 rounded-sm transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-phone text-sm text-volt-400"></i>
+                            <span>Llamar: 673 653 349</span>
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
     <!-- SECCIÓN DE INTERLAZADO ESTRATÉGICO ENTRE ÁREAS REYCO -->
     <section class="py-14 bg-[#F8FAFC] border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -597,11 +706,15 @@
 
             <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
                 <p>© <span id="current-year"></span> REYCO SISTEMAS ELÉCTRICOS S.L. Todos los derechos reservados.</p>
-                <p class="font-mono">Instalador Autorizado BT · Ingeniero Colegiado Nº 27.041 · Madrid</p>
+                <div class="flex flex-wrap items-center gap-4 font-mono">
+                    <a href="privacidad.html" class="hover:text-slate-300 underline underline-offset-4 transition">Política de Privacidad y Aviso Legal</a>
+                    <span>· Instalador Autorizado BT · Colegiado Nº 27.041</span>
+                </div>
             </div>
         </div>
     </footer>
     <script src="search.js" defer></script>
+    <script src="leads.js" defer></script>
 
     <!-- BARRA FIJA INFERIOR PARA MÓVIL -->
     <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-300 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-[0_-4px_12px_rgba(15,23,42,0.08)]">
@@ -609,7 +722,7 @@
             <i class="fa-solid fa-phone text-volt-400"></i>
             <span>Llamar 673 653 349</span>
         </a>
-        <a href="https://wa.me/34673653349?text=Hola%20REYCO,%20soy%20profesional%20de%20reformas/arquitectura%20y%20necesito%20legalizar%20una%20obra%20en%20Madrid." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 bg-[#16A34A] text-white font-bold text-xs py-3 rounded-sm">
+        <a href="#contacto-profesional" class="flex items-center justify-center gap-2 bg-[#16A34A] text-white font-bold text-xs py-3 rounded-sm">
             <i class="fa-brands fa-whatsapp text-base"></i>
             <span>Consultar Obra</span>
         </a>
@@ -710,7 +823,7 @@
                 }
             };
 
-            function actualizarDiagnostico() {
+            function obtenerResumenDiagnostico() {
                 const clave = calcObra.value;
                 const data = casosREBT[clave];
                 let tituloFinal = data.titulo;
@@ -723,25 +836,39 @@
                     }
                 }
 
-                resTitulo.textContent = tituloFinal;
-                resDescripcion.textContent = data.descripcion;
-                resPrecio.textContent = precioFinal;
-                resFirma.textContent = data.firma;
-                resPlazo.textContent = data.plazo;
-                btnVerServicio.href = data.url;
-
-                const perfilTexto = calcPerfil.value;
-                const obraTexto = calcObra.options[calcObra.selectedIndex].text;
                 const extras = [];
                 if (chkCee.checked) extras.push('Incluye Certificado Energético CEE');
                 if (chkRevision.checked) extras.push('Instalación ya cableada (requiere revisión + firma)');
 
+                return {
+                    perfil: calcPerfil.value,
+                    obraTexto: calcObra.options[calcObra.selectedIndex].text,
+                    tituloFinal,
+                    descripcion: data.descripcion,
+                    precioFinal,
+                    firma: data.firma,
+                    plazo: data.plazo,
+                    url: data.url,
+                    extras
+                };
+            }
+
+            function actualizarDiagnostico() {
+                const d = obtenerResumenDiagnostico();
+
+                resTitulo.textContent = d.tituloFinal;
+                resDescripcion.textContent = d.descripcion;
+                resPrecio.textContent = d.precioFinal;
+                resFirma.textContent = d.firma;
+                resPlazo.textContent = d.plazo;
+                btnVerServicio.href = d.url;
+
                 const mensajeWA =
                     `Hola *REYCO Sistemas Eléctricos S.L.*, vengo del Asistente para Profesionales:\n\n` +
-                    `• *Perfil:* ${perfilTexto}\n` +
-                    `• *Tipo de obra:* ${obraTexto}\n` +
-                    `• *Servicio recomendado:* ${tituloFinal}\n` +
-                    (extras.length ? `• *Observaciones:* ${extras.join(' | ')}\n` : '') +
+                    `• *Perfil:* ${d.perfil}\n` +
+                    `• *Tipo de obra:* ${d.obraTexto}\n` +
+                    `• *Servicio recomendado:* ${d.tituloFinal}\n` +
+                    (d.extras.length ? `• *Observaciones:* ${d.extras.join(' | ')}\n` : '') +
                     `\nNecesito confirmar disponibilidad y presupuesto para legalizar en Madrid.`;
 
                 btnWhatsapp.href = `https://wa.me/34673653349?text=${encodeURIComponent(mensajeWA)}`;
@@ -752,6 +879,98 @@
             });
 
             actualizarDiagnostico();
+
+            // Formulario Profesional con Registro en Supabase + RGPD
+            const profForm = document.getElementById('prof-contact-form');
+
+            function validarCampo(input, condicion) {
+                const msg = input.parentElement.querySelector('.error-msg');
+                if (!condicion) {
+                    input.classList.add('border-red-600');
+                    if (msg) msg.classList.remove('hidden');
+                    return false;
+                } else {
+                    input.classList.remove('border-red-600');
+                    if (msg) msg.classList.add('hidden');
+                    return true;
+                }
+            }
+
+            if (profForm) {
+                profForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    const empresaInput = document.getElementById('prof-empresa');
+                    const telInput = document.getElementById('prof-telefono');
+                    const ubicacionInput = document.getElementById('prof-ubicacion');
+                    const emailInput = document.getElementById('prof-email');
+                    const detallesInput = document.getElementById('prof-detalles');
+                    const rgpdInput = document.getElementById('prof-rgpd');
+                    const rgpdError = document.getElementById('prof-rgpd-error');
+                    const comercialInput = document.getElementById('prof-comercial');
+                    const honeypotInput = document.getElementById('prof-website');
+
+                    const telRegex = /^[0-9+\s()-]{9,18}$/;
+
+                    const vEmpresa = validarCampo(empresaInput, empresaInput.value.trim().length >= 2);
+                    const vTel = validarCampo(telInput, telRegex.test(telInput.value.trim()));
+                    const vUbicacion = validarCampo(ubicacionInput, ubicacionInput.value.trim().length >= 2);
+
+                    let vRgpd = true;
+                    if (!rgpdInput.checked) {
+                        rgpdError.classList.remove('hidden');
+                        vRgpd = false;
+                    } else {
+                        rgpdError.classList.add('hidden');
+                    }
+
+                    if (!vEmpresa || !vTel || !vUbicacion || !vRgpd) return;
+
+                    const d = obtenerResumenDiagnostico();
+                    const refCode = window.REYCOLeads
+                        ? window.REYCOLeads.generarReferencia('OBRA')
+                        : 'OBRA-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+
+                    const aceptaComercial = Boolean(comercialInput && comercialInput.checked);
+
+                    // 1. Registrar en Supabase con diagnóstico REBT + consentimientos RGPD/Comercial
+                    if (window.REYCOLeads) {
+                        const detallesCombinados = [
+                            `Perfil: ${d.perfil}`,
+                            `Actuación: ${d.obraTexto}`,
+                            emailInput.value.trim() ? `Email: ${emailInput.value.trim()}` : '',
+                            d.extras.length ? d.extras.join(' | ') : '',
+                            detallesInput.value.trim() ? `Notas: ${detallesInput.value.trim()}` : ''
+                        ].filter(Boolean).join(' | ');
+
+                        window.REYCOLeads.registrarSolicitud({
+                            referencia: refCode,
+                            servicio: `Profesionales Obra · ${d.tituloFinal}`,
+                            nombre: empresaInput.value.trim(),
+                            telefono: telInput.value.trim(),
+                            ubicacion: ubicacionInput.value.trim(),
+                            detalles: detallesCombinados,
+                            aceptaComercial: aceptaComercial,
+                            honeypot: honeypotInput ? honeypotInput.value : ''
+                        });
+                    }
+
+                    // 2. Abrir WhatsApp con referencia y diagnóstico completo
+                    const textoWhatsApp =
+                        `Hola *REYCO Sistemas Eléctricos S.L.*, soy profesional de obra y solicito presupuesto de legalización:\n\n` +
+                        `• *Referencia:* ${refCode}\n` +
+                        `• *Empresa / Estudio:* ${empresaInput.value.trim()}\n` +
+                        `• *Teléfono:* ${telInput.value.trim()}\n` +
+                        (emailInput.value.trim() ? `• *Correo:* ${emailInput.value.trim()}\n` : '') +
+                        `• *Ubicación de la obra:* ${ubicacionInput.value.trim()}\n` +
+                        `• *Perfil:* ${d.perfil}\n` +
+                        `• *Diagnóstico REBT:* ${d.tituloFinal}\n` +
+                        `• *Detalles:* ${detallesInput.value.trim() || 'Solicito valoración y plazo'}`;
+
+                    const whatsappUrl = `https://wa.me/34673653349?text=${encodeURIComponent(textoWhatsApp)}`;
+                    window.open(whatsappUrl, '_blank', 'noopener');
+                });
+            }
         });
     </script>
 </body>
