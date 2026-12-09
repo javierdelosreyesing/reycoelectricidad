@@ -30,7 +30,7 @@
 
     // Configuración contextual del botón CTA de cabecera y barra móvil según página
     const isCeePage = isActive(["certificado-energetico.html", "certificado-energetico-inmobiliarias.html"]);
-    const isBlogPage = isActive(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html"]);
+    const isBlogPage = isActive(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html","proyecto-electrico-baja-tension-requisitos.html"]);
 
     const headerCtaHref = isActive(["boletines.html"])
         ? "#formulario-cita"
@@ -90,7 +90,7 @@
                     <a href="boletines.html" class="${navClass(["boletines.html"])}">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
                     <a href="certificado-energetico.html" class="${navClass(["certificado-energetico.html"])}">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
                     <a href="ingenieria-proyectos.html" class="${navClass(["ingenieria-proyectos.html"])}">Proyectos e Ingeniería</a>
-                    <a href="blog-tramites-electricos.html" class="${navClass(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html"])}">Guías y Trámites</a>
+                    <a href="blog-tramites-electricos.html" class="${navClass(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html","proyecto-electrico-baja-tension-requisitos.html"])}">Guías y Trámites</a>
                     <div class="relative group">
                         <button type="button" class="${isActive(["certificado-energetico-inmobiliarias.html", "legalizacion-reformistas-arquitectos.html"]) ? "text-brand-900 font-bold border-b-2 border-volt-500 py-1" : "hover:text-brand-900 transition"} whitespace-nowrap inline-flex items-center gap-1">
                             <span>Profesionales</span>
@@ -146,7 +146,7 @@
             <a href="boletines.html" class="${mobileNavClass(["boletines.html"])}">Boletines Eléctricos CIE (200 € + IVA)</a>
             <a href="certificado-energetico.html" class="${mobileNavClass(["certificado-energetico.html"])}">Certificados Energéticos CEE (Desde 50 €)</a>
             <a href="ingenieria-proyectos.html" class="${mobileNavClass(["ingenieria-proyectos.html"])}">Proyectos Eléctricos e Ingeniería BT</a>
-            <a href="blog-tramites-electricos.html" class="${mobileNavClass(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html"])}">Blog: Guías y Trámites Eléctricos</a>
+            <a href="blog-tramites-electricos.html" class="${mobileNavClass(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html","proyecto-electrico-baja-tension-requisitos.html"])}">Blog: Guías y Trámites Eléctricos</a>
             <div class="pt-2 mt-2 border-t border-slate-100">
                 <span class="px-3 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 block mb-1">Canales Profesionales</span>
                 <a href="certificado-energetico-inmobiliarias.html" class="${mobileNavClass(["certificado-energetico-inmobiliarias.html"])}">Inmobiliarias y Gestorías (24-48h)</a>
@@ -192,6 +192,7 @@
                         <li><a href="ingenieria-proyectos.html" class="${footerLinkClass(["ingenieria-proyectos.html"])}">Proyectos Eléctricos e Ingeniería BT</a></li>
                         <li><a href="blog-tramites-electricos.html" class="${footerLinkClass(["blog-tramites-electricos.html"])}">Blog: Guías y Trámites Eléctricos</a></li>
                         <li><a href="precio-boletin-electrico-madrid.html" class="${footerLinkClass(["precio-boletin-electrico-madrid.html"])}">Guía: Precio Boletín Eléctrico Madrid 2026</a></li>
+						<li><a href="proyecto-electrico-baja-tension-requisitos.html" class="${footerLinkClass(["proyecto-electrico-baja-tension-requisitos.html"])}">Guía: Proyecto Eléctrico BT y Dirección de Obra</a></li>
                         <li><a href="certificado-energetico-inmobiliarias.html" class="${footerLinkClass(["certificado-energetico-inmobiliarias.html"])}">Canal Inmobiliarias y Gestorías</a></li>
                         <li><a href="legalizacion-reformistas-arquitectos.html" class="${footerLinkClass(["legalizacion-reformistas-arquitectos.html"])}">Asistente Reformistas y Arquitectos</a></li>
                     </ul>
