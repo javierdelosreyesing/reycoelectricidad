@@ -66,38 +66,8 @@
 </head>
 <body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white pb-16 lg:pb-0">
 
-    <!-- Barra Superior -->
-    <div class="bg-brand-900 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-            <span class="font-semibold text-white">REYCO SISTEMAS ELÉCTRICOS S.L. · Guía Técnica REBT Madrid</span>
-            <div class="flex items-center gap-5">
-                <a href="tel:+34673653349" class="font-mono font-semibold text-white hover:underline">Tel. 673 653 349</a>
-                <a href="boletines.html" class="text-volt-400 font-bold hover:underline">Contratar Boletín CIE (200 €) →</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Cabecera Simplificada -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-3">
-                <img src="logo.png" alt="Logo REYCO" class="w-11 h-11 rounded-full object-cover border border-slate-200">
-                <div class="border-l border-slate-200 pl-3">
-                    <span class="text-lg font-extrabold text-brand-900 block leading-none">REYCO</span>
-                    <span class="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mt-1 block">Sistemas Eléctricos S.L.</span>
-                </div>
-            </a>
-            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-                <a href="index.html" class="hover:text-brand-900">Inicio</a>
-                <a href="boletines.html" class="text-brand-900 font-bold">Boletines CIE (200 €)</a>
-                <a href="certificado-energetico.html" class="hover:text-brand-900">Certificados CEE (50 €)</a>
-                <a href="ingenieria-proyectos.html" class="hover:text-brand-900">Proyectos BT</a>
-            </nav>
-            <a href="boletines.html#formulario-cita" class="bg-brand-900 hover:bg-brand-800 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-sm transition">
-                Solicitar Boletín →
-            </a>
-        </div>
-    </header>
+  <!-- CABECERA UNIFICADA INYECTADA POR layout.js -->
+<div id="reyco-header"></div>
 
     <!-- Artículo SEO -->
     <main class="py-12 sm:py-16">
@@ -245,10 +215,13 @@
         </article>
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-brand-950 text-slate-400 border-t border-slate-800 py-8 text-center text-xs">
-        <p>© <span id="current-year"></span> REYCO SISTEMAS ELÉCTRICOS S.L. · C/ Algorta, 21, 28019 Madrid · <a href="privacidad.html" class="underline hover:text-white">Política de Privacidad</a></p>
-    </footer>
+    <!-- FOOTER Y BARRA MÓVIL INYECTADOS POR layout.js -->
+<div id="reyco-footer"></div>
+
+<script src="layout.js"></script>
+<script src="search.js" defer></script>
+<script src="leads.js" defer></script>
+
     <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
