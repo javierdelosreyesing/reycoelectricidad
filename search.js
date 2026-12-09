@@ -12,6 +12,14 @@
             keywords: "boletin electrico cie certificado instalacion electricidad luz subida potencia alta nueva iberdrola endesa naturgy ufd i-de e-distribucion oca eici cam 200 euros cuadro electrico iga sobretensiones rebt"
         },
         {
+            title: "Guía: Precio del Boletín Eléctrico (CIE) en Madrid en 2026",
+            url: "precio-boletin-electrico-madrid.html",
+            category: "Guía Técnica / Precios",
+            price: "200 € + IVA",
+            desc: "Desglose real de costes del boletín eléctrico en Madrid: honorarios, tasas OCA/EICI, derechos regulados de la distribuidora (BOE) y plazos de emisión.",
+            keywords: "precio boletin electrico madrid 2026 cuanto cuesta tasas oca eici derechos extension acceso enganche boe factura luz presupuesto cie"
+        },
+        {
             title: "Calculadora de Costes: Boletín CIE + Derechos de Distribuidora",
             url: "boletines.html#calculadora",
             category: "Herramienta / Calculadora",
