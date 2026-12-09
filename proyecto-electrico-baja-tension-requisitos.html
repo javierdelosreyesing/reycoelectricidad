@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Eléctrico de Baja Tensión y Dirección de Obra (ITC-BT-04 y CTE) | REYCO Madrid</title>
+    <meta name="description" content="Guía técnica sobre cuándo es obligatorio un Proyecto Eléctrico de Baja Tensión según el REBT (ITC-BT-04) y el CTE (DB-SI y DB-SUA), umbrales de potencia, visado colegial, Dirección de Obra (CDO) e inspección OCA.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://reycosistemaselectricos.es/proyecto-electrico-baja-tension-requisitos.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Proyecto Eléctrico de Baja Tensión y Dirección de Obra: Requisitos REBT y CTE">
+    <meta property="og:description" content="Umbrales del REBT (ITC-BT-04), exigencias del CTE (DB-SI / DB-SUA), visado colegial, Certificado de Dirección de Obra e inspección OCA en Madrid.">
+    <meta property="og:url" content="https://reycosistemaselectricos.es/proyecto-electrico-baja-tension-requisitos.html">
+    <meta property="og:image" content="https://reycosistemaselectricos.es/logo.png">
+
+    <!-- CSS Estático Optimizado -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+
+    <style>
+        img { -webkit-user-drag: none; }
+    </style>
+
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Datos Estructurados Schema.org Article + FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "headline": "Proyecto Eléctrico de Baja Tensión y Dirección de Obra (CDO): Requisitos según REBT y CTE",
+          "description": "Análisis técnico de los casos en los que el Reglamento Electrotécnico para Baja Tensión (ITC-BT-04) y el Código Técnico de la Edificación (DB-SI y DB-SUA) exigen Proyecto Visado por Ingeniero Colegiado, Dirección de Obra e Inspección Inicial OCA.",
+          "author": {
+            "@type": "Person",
+            "name": "Javier de los Reyes Cortés",
+            "jobTitle": "Ingeniero Técnico Industrial · Colegiado Nº 27.041"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "REYCO Sistemas Eléctricos S.L.",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://reycosistemaselectricos.es/logo.png"
+            }
+          },
+          "mainEntityOfPage": "https://reycosistemaselectricos.es/proyecto-electrico-baja-tension-requisitos.html"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cuándo exige el REBT un Proyecto Eléctrico en lugar de una Memoria Técnica de Diseño (MTD)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Según la ITC-BT-04 del REBT, es obligatorio presentar Proyecto Técnico firmado por técnico titulado competente en locales de pública concurrencia (independientemente de su potencia), industrias con potencia prevista superior a 20 kW, garajes con ventilación forzada o más de 5 plazas con ventilación natural, locales húmedos/mojados de más de 10 kW, instalaciones temporales de obras de más de 50 kW e infraestructuras de recarga de vehículo eléctrico exteriores de más de 10 kW o cualquier modo superior a 50 kW."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué exige el Código Técnico de la Edificación (CTE) en un proyecto eléctrico?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El CTE DB-SI (Seguridad en caso de Incendio) exige cables con reacción al fuego mínima Cca-s1b,d1,a1 en locales de pública concurrencia y vías de evacuación, mantenimiento de suministro en servicios de seguridad (extracción de humos, grupos de presión contra incendios) y sellado cortafuegos en pasos de sector. El CTE DB-SUA 4 regula los niveles mínimos de iluminación normal y de emergencia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué diferencia hay entre el Certificado de Dirección de Obra (CDO) y el Boletín (CIE)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El Certificado de Dirección y Terminación de Obra (CDO) lo firma el Ingeniero proyectista acreditando que la ejecución cumple el proyecto visado y el REBT/CTE. El Certificado de Instalación Eléctrica (CIE o Boletín) lo firma la Empresa Instaladora Autorizada tras realizar las pruebas reglamentarias. Ambos documentos, junto con el acta favorable de inspección OCA, son imprescindibles para registrar la instalación en Industria."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 font-sans antialiased selection:bg-brand-900 selection:text-white pb-16 lg:pb-0">
+
+    <!-- CABECERA UNIFICADA INYECTADA POR layout.js -->
+    <div id="reyco-header"></div>
+
+    <!-- BREADCRUMB Y SUBNAVEGACIÓN RÁPIDA -->
+    <div class="bg-[#F8FAFC] border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <nav aria-label="Ruta de navegación" class="flex flex-wrap items-center gap-2 text-slate-500 font-mono">
+                <a href="index.html" class="hover:text-brand-900">Inicio</a>
+                <span>/</span>
+                <a href="blog-tramites-electricos.html" class="hover:text-brand-900">Guías y Trámites</a>
+                <span>/</span>
+                <span class="text-brand-900 font-bold">Proyecto Eléctrico BT y Dirección de Obra</span>
+            </nav>
+            <div class="flex flex-wrap items-center gap-4 font-mono text-[11px]">
+                <a href="#umbrales-rebt" class="text-slate-600 hover:text-brand-900">01. Umbrales REBT</a>
+                <a href="#exigencias-cte" class="text-slate-600 hover:text-brand-900">02. Exigencias CTE</a>
+                <a href="#documentacion-oca" class="text-slate-600 hover:text-brand-900">03. Visado, CDO y OCA</a>
+                <a href="legalizacion-reformistas-arquitectos.html" class="text-volt-500 font-bold hover:underline">Asistente Obra →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO DE LA GUÍA TÉCNICA -->
+    <section class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <div class="lg:col-span-8 space-y-5">
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-500">ITC-BT-04 · VISADO COLEGIAL</span>
+                        <span class="font-mono text-[11px] font-bold bg-brand-900 text-white px-2.5 py-0.5 rounded-sm">Solo Ingeniero Competente</span>
+                        <span class="font-mono text-[11px] font-bold bg-slate-100 border border-slate-300 text-slate-700 px-2.5 py-0.5 rounded-sm">REBT RD 842/2002 + CTE</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl font-extrabold text-brand-900 tracking-tight leading-[1.12]">
+                        Proyecto Eléctrico de Baja Tensión y Dirección de Obra (CDO): Requisitos según REBT y CTE
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                        Cuando una instalación eléctrica supera los límites reglamentarios de potencia o se ubica en locales de riesgo o pública concurrencia, la ley prohíbe tramitarla mediante una simple Memoria Técnica de Diseño (MTD). Es obligatorio redactar un <strong>Proyecto Técnico firmado y visado por Ingeniero Competente</strong>, ejecutar la <strong>Dirección de Obra (CDO)</strong> y superar una <strong>Inspección Inicial por Organismo de Control (OCA / EICI)</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2 text-xs text-slate-500 border-t border-slate-200">
+                        <span><strong>Autoría técnica:</strong> <a href="ingenieria-proyectos.html#perfil-ingeniero" class="text-brand-900 font-bold underline underline-offset-4 hover:text-volt-500">Javier de los Reyes Cortés</a> (Ingeniero Técnico Industrial · Col. 27.041)</span>
+                        <span>·</span>
+                        <span><strong>Ámbito:</strong> Comunidad de Madrid y España</span>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Resumen Lateral -->
+                <div class="lg:col-span-4 bg-[#F8FAFC] border border-slate-300 rounded-sm p-6 space-y-4">
+                    <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-volt-500 block">¿Tienes dudas con tu local u obra?</span>
+                    <h2 class="text-lg font-extrabold text-brand-900">Diagnostica tu instalación en 30 segundos</h2>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Comprueba al instante si tu reforma, apertura comercial, garaje o nave requiere <strong>MTD + CIE</strong> o <strong>Proyecto Visado + Dirección de Obra + OCA</strong>.
+                    </p>
+                    <div class="space-y-2.5 pt-1">
+                        <a href="legalizacion-reformistas-arquitectos.html" class="w-full inline-flex items-center justify-center gap-2 bg-brand-900 hover:bg-brand-800 text-white font-bold text-xs py-3.5 px-4 rounded-sm transition">
+                            <span>Abrir Asistente de Obra REBT</span>
+                            <span>→</span>
+                        </a>
+                        <a href="ingenieria-proyectos.html#contacto-ingenieria" class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 border border-slate-300 text-brand-900 font-bold text-xs py-3 px-4 rounded-sm transition">
+                            <span>Solicitar Presupuesto de Proyecto</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 01: UMBRALES DEL REBT (ITC-BT-04) -->
+    <section id="umbrales-rebt" class="py-16 bg-[#F8FAFC] border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-10">
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">01 / Reglamento Electrotécnico para Baja Tensión (RD 842/2002)</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-900 mt-1 tracking-tight">
+                    ¿Cuándo exige el REBT Proyecto Técnico en lugar de MTD? (ITC-BT-04)
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                    El apartado 3 de la <strong>ITC-BT-04</strong> establece la tabla cerrada de instalaciones que requieren obligatoriamente <strong>Proyecto Técnico elaborado y firmado por técnico titulado competente</strong> (Ingeniero Técnico Industrial o Ingeniero Industrial). Si la instalación está en esta lista, ninguna distribuidora ni Consejería de Industria aceptará una Memoria Técnica de Diseño (MTD) de instalador:
+                </p>
+            </div>
+
+            <!-- Tabla Oficial ITC-BT-04 -->
+            <div class="bg-white border border-slate-300 rounded-sm overflow-hidden shadow-sm">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-brand-900 text-white font-mono text-xs uppercase tracking-wider">
+                                <th class="py-3.5 px-4 border-b border-slate-700">Grupo ITC-BT-04</th>
+                                <th class="py-3.5 px-4 border-b border-slate-700">Tipo de Instalación o Actividad</th>
+                                <th class="py-3.5 px-4 border-b border-slate-700">Umbral Obligatorio de Proyecto</th>
+                                <th class="py-3.5 px-4 border-b border-slate-700">Inspección OCA (ITC-BT-05)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-xs sm:text-sm text-slate-700">
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo i · ITC-BT-28</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Locales de Pública Concurrencia</td>
+                                <td class="py-3.5 px-4"><strong>Siempre (sin límite mínimo de potencia).</strong> Incluye bares, restaurantes, cafeterías, clínicas, centros médicos, gimnasios, academias, salas de reuniones y comercios con ocupación &gt; 50 personas.</td>
+                                <td class="py-3.5 px-4 font-mono text-xs font-bold text-brand-900">Sí (Inicial + cada 5 años)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo a · Industria</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Industrias, Talleres y Almacenes</td>
+                                <td class="py-3.5 px-4">Potencia prevista <strong>P &gt; 20 kW</strong> (naves industriales, talleres mecánicos, obradores, imprentas, centros logísticos).</td>
+                                <td class="py-3.5 px-4 font-mono text-xs font-bold text-brand-900">Sí si P &gt; 100 kW</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo d · ITC-BT-29</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Garajes y Locales con Riesgo de Incendio o Explosión (ATEX)</td>
+                                <td class="py-3.5 px-4">Garajes con <strong>ventilación forzada (cualquier nº de plazas)</strong> o con <strong>ventilación natural de más de 5 plazas</strong>. Talleres con disolventes/pinturas, salas de baterías o calderas de gas &gt; 70 kW.</td>
+                                <td class="py-3.5 px-4 font-mono text-xs font-bold text-brand-900">Sí si &gt; 25 plazas o ATEX</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo b · ITC-BT-30</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Locales Húmedos, Mojados o Polvorientos</td>
+                                <td class="py-3.5 px-4">Potencia prevista <strong>P &gt; 10 kW</strong> (lavaderos de vehículos, cámaras frigoríficas industriales, lavanderías industriales, piscinas cubiertas).</td>
+                                <td class="py-3.5 px-4 font-mono text-xs font-bold text-brand-900">Sí si locales mojados &gt; 25 kW</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo e · ITC-BT-31</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Piscinas y Fuentes Ornamentales</td>
+                                <td class="py-3.5 px-4">Piscinas con potencia instalada <strong>P &gt; 10 kW</strong> y fuentes públicas/ornamentales con <strong>P &gt; 5 kW</strong>.</td>
+                                <td class="py-3.5 px-4 font-mono text-xs font-bold text-brand-900">Sí (Piscinas &gt; 10 kW)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo f · ITC-BT-38</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Quirófanos y Salas de Intervención</td>
+                                <td class="py-3.5 px-4"><strong>Siempre (sin límite mínimo).</strong> Requiere transformador de aislamiento, monitor de aislamiento y suelo equipotencial.</td>
+                                <td class="py-3.5 px-4 font-mono text-xs font-bold text-brand-900">Sí (Inicial + cada 5 años)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo z · ITC-BT-52</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Recarga de Vehículo Eléctrico (SAVE)</td>
+                                <td class="py-3.5 px-4">Instalaciones de recarga con potencia <strong>P &gt; 50 kW</strong>, o instalaciones en el <strong>exterior con P &gt; 10 kW</strong>, o todas las ejecutadas en Modo 4 (carga rápida CC).</td>
+                                <td class="py-3.5 px-4 font-mono text-xs text-slate-600">Según potencia / emplazamiento</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="py-3.5 px-4 font-mono font-bold text-volt-500 whitespace-nowrap">Grupo g / h / m / n</td>
+                                <td class="py-3.5 px-4 font-bold text-brand-900">Viviendas, Edificios, Obras y Generación</td>
+                                <td class="py-3.5 px-4">Viviendas unifamiliares <strong>P &gt; 50 kW</strong>; edificios de viviendas <strong>P &gt; 100 kW</strong> por caja general de protección; alumbrado exterior <strong>P &gt; 5 kW</strong>; instalaciones de obra <strong>P &gt; 50 kW</strong>; generación/fotovoltaica <strong>P &gt; 10 kW</strong>.</td>
+                                <td class="py-3.5 px-4 font-mono text-xs text-slate-600">Edificios &gt; 100 kW (cada 10 años)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Nota sobre modificaciones y ampliaciones -->
+            <div class="mt-6 bg-white border-l-4 border-volt-500 p-5 rounded-sm border border-slate-200 text-xs sm:text-sm text-slate-700">
+                <strong class="text-brand-900 block mb-1">¿Y si se trata de una reforma o ampliación de un local existente? (ITC-BT-04 Aptdo. 3.2)</strong>
+                También requieren Proyecto Técnico las <strong>ampliaciones de instalaciones</strong> cuando la suma de la potencia existente más la ampliada supere los umbrales anteriores, así como las <strong>modificaciones de importancia</strong> (aquellas que afecten a más del 50 % de la potencia instalada o alteren las condiciones de seguridad de un local de pública concurrencia o garaje).
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 02: EXIGENCIAS DEL CÓDIGO TÉCNICO DE LA EDIFICACIÓN (CTE) -->
+    <section id="exigencias-cte" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">02 / Coordinación Normativa · RD 314/2006 (CTE)</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-900 mt-1 tracking-tight">
+                    ¿Qué exige el Código Técnico de la Edificación (CTE) en el Proyecto Eléctrico?
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                    Un error frecuente en reformas y licencias de apertura es calcular la instalación mirando únicamente el REBT. El <strong>Código Técnico de la Edificación (CTE)</strong> impone prescripciones eléctricas estrictas en tres Documentos Básicos que el Ingeniero debe justificar en memoria y planos:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- CTE DB-SI -->
+                <div class="bg-[#F8FAFC] border border-slate-300 rounded-sm p-6 space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <span class="font-mono text-xs font-bold text-volt-500">CTE DB-SI</span>
+                        <span class="font-mono text-[11px] font-bold bg-brand-900 text-white px-2 py-0.5 rounded-sm">Seguridad Incendios</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-900">Propagación, Cables y Servicios de Seguridad</h3>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        <li>• <strong>Reacción al fuego de cables (CPR):</strong> Exigencia de cables libres de halógenos de alta seguridad (mínimo <strong>Cca-s1b,d1,a1</strong>, tipo RZ1-K AS) en locales de pública concurrencia, recorridos de evacuación y patinillos.</li>
+                        <li>• <strong>Resistencia al fuego (AS+):</strong> Cables resistentes al fuego (mínimo 90 minutos) para alimentación de sistemas de extracción de humos, grupos de presión contra incendios y ascensores de emergencia.</li>
+                        <li>• <strong>Sectorización (DB-SI 1):</strong> Sellado intumescente homologado (EI-60 / EI-120) en todos los pasos de bandejas y tubos eléctricos entre sectores de incendio.</li>
+                        <li>• <strong>Locales de Riesgo Especial (DB-SI 1 Tabla 2.1):</strong> Cuartos de contadores, salas de calderas y cuartos de basuras requieren puertas EI2 y canalizaciones estancas.</li>
+                    </ul>
+                </div>
+
+                <!-- CTE DB-SUA 4 -->
+                <div class="bg-[#F8FAFC] border border-slate-300 rounded-sm p-6 space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <span class="font-mono text-xs font-bold text-volt-500">CTE DB-SUA 4</span>
+                        <span class="font-mono text-[11px] font-bold bg-brand-900 text-white px-2 py-0.5 rounded-sm">Seguridad de Utilización</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-900">Alumbrado Normal y de Emergencia</h3>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        <li>• <strong>Dotación obligatoria (SUA 4.2):</strong> Vías de evacuación, aseos accesibles, locales de pública concurrencia, aparcamientos cerrados &gt; 100 m², cuadros eléctricos y equipos de protección contra incendios.</li>
+                        <li>• <strong>Niveles fotométricos mínimos:</strong> Al menos <strong>1 lux</strong> a nivel de suelo en el eje de las vías de evacuación y <strong>5 lux</strong> en los puntos donde estén situados los equipos de alarma, pulsadores, extintores y cuadros de distribución.</li>
+                        <li>• <strong>Autonomía y encendido:</strong> Autonomía mínima de <strong>1 hora</strong> con flujo luminoso nominal, entrando en funcionamiento automático en menos de 0,5 segundos ante fallo de red o caída de tensión por debajo del 70 %.</li>
+                        <li>• <strong>Señalización luminiscente:</strong> Coordinación con rótulos de salida y recorridos de evacuación (UNE 23034).</li>
+                    </ul>
+                </div>
+
+                <!-- CTE DB-HE / DB-SUA 8 -->
+                <div class="bg-[#F8FAFC] border border-slate-300 rounded-sm p-6 space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <span class="font-mono text-xs font-bold text-volt-500">CTE DB-HE 3 / SUA 8</span>
+                        <span class="font-mono text-[11px] font-bold bg-brand-900 text-white px-2 py-0.5 rounded-sm">Eficiencia y Rayo</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-900">Eficiencia en Iluminación y Pararrayos</h3>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        <li>• <strong>Eficiencia energética de iluminación (DB-HE 3):</strong> Limitación del Valor de Eficiencia Energética de la Instalación (<strong>VEEI</strong>) según zona y actividad, más obligación de sistemas de control/regulación por aprovechamiento de luz natural o detección de presencia.</li>
+                        <li>• <strong>Infraestructura Recarga VE (DB-HE 6):</strong> Dotación mínima de canalizaciones y plazas preinstaladas o con estación de recarga en edificios residenciales y terciarios de nueva construcción o reforma importante.</li>
+                        <li>• <strong>Protección frente al rayo (DB-SUA 8):</strong> Cálculo del índice de riesgo para determinar la necesidad de pararrayos y coordinación con la protección contra sobretensiones (ITC-BT-23).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 03: FLUJO DE LEGALIZACIÓN (PROYECTO VISADO + CDO + OCA + CIE) -->
+    <section id="documentacion-oca" class="py-16 bg-[#F8FAFC] border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span class="font-mono text-volt-500 font-bold text-xs uppercase tracking-widest">03 / Tramitación Oficial en Industria y EICI / OCA</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-900 mt-1 tracking-tight">
+                    Fases y Documentos Obligatorios para Legalizar la Instalación
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                    En la Comunidad de Madrid, la puesta en servicio de una instalación con proyecto requiere encadenar cuatro hitos técnicos y documentales sin errores para obtener el <strong>Certificado de Instalación Eléctrica diligenciado</strong> y dar de alta el suministro:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white border border-slate-300 rounded-sm p-6">
+                    <span class="font-mono text-xs font-bold text-volt-500 block mb-2">FASE 01 · INGENIERO</span>
+                    <h3 class="text-lg font-extrabold text-brand-900 mb-2">Proyecto Técnico Visado</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Memoria descriptiva, cálculos de secciones, caídas de tensión y cortocircuito, justificación REBT/CTE, pliego de condiciones, presupuesto y planos (emplazamiento, distribución, alumbrado y esquemas unifilares) visados por el Colegio Oficial.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-slate-300 rounded-sm p-6">
+                    <span class="font-mono text-xs font-bold text-volt-500 block mb-2">FASE 02 · INSTALADOR</span>
+                    <h3 class="text-lg font-extrabold text-brand-900 mb-2">Ejecución y Pruebas REBT</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Ejecución por Empresa Instaladora Autorizada en Baja Tensión siguiendo los planos del proyecto. Medición de resistencia de puesta a tierra, impedancia de bucle, aislamiento de conductores y tiempos de disparo de diferenciales.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-slate-300 rounded-sm p-6">
+                    <span class="font-mono text-xs font-bold text-volt-500 block mb-2">FASE 03 · INGENIERO</span>
+                    <h3 class="text-lg font-extrabold text-brand-900 mb-2">Certificado Dirección de Obra (CDO)</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Tras comprobar en obra que la instalación ejecutada se ajusta al proyecto visado y cumple el REBT y el CTE, el Ingeniero emite y visa el <strong>Certificado de Dirección y Terminación de Obra (CDO)</strong>.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-slate-300 rounded-sm p-6">
+                    <span class="font-mono text-xs font-bold text-volt-500 block mb-2">FASE 04 · OCA / EICI</span>
+                    <h3 class="text-lg font-extrabold text-brand-900 mb-2">Inspección Inicial OCA y CIE</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        En instalaciones sujetas a ITC-BT-05 (pública concurrencia, garajes &gt; 25 plazas, industrias &gt; 100 kW), un Organismo de Control realiza la inspección inicial con acta favorable antes del registro telemático del <strong>CIE</strong> en Industria.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bloque de ventaja REYCO -->
+            <div class="mt-10 bg-brand-900 text-white rounded-sm p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-volt-400">Ingeniería + Empresa Instaladora en una sola firma</span>
+                    <h3 class="text-xl sm:text-2xl font-extrabold">Evita bloqueos entre el proyectista, el electricista y la OCA</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        En <strong>REYCO Sistemas Eléctricos S.L.</strong> redactamos el Proyecto Visado, emitimos el Certificado de Dirección de Obra (CDO) y, si lo necesitas, ejecutamos o adecuamos la instalación y firmamos el Boletín CIE bajo una única dirección técnica en Madrid.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-3 shrink-0">
+                    <a href="ingenieria-proyectos.html" class="bg-volt-500 hover:bg-volt-400 text-white font-bold text-xs sm:text-sm px-5 py-3.5 rounded-sm transition">
+                        Ver Proyectos Realizados →
+                    </a>
+                    <a href="legalizacion-reformistas-arquitectos.html" class="bg-white text-brand-900 hover:bg-slate-100 font-bold text-xs sm:text-sm px-5 py-3.5 rounded-sm transition">
+                        Asistente de Obra
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER Y BARRA MÓVIL INYECTADOS POR layout.js -->
+    <div id="reyco-footer"></div>
+
+    <script src="layout.js"></script>
+    <script src="search.js" defer></script>
+</body>
+</html>
