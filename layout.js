@@ -1,10 +1,16 @@
 /**
- * Layout Unificado (Cabecera, Menú Móvil, Footer y Barra Inferior)
+ * Layout Unificado (Cabecera, Menú Móvil, Buscador y Footer)
  * REYCO Sistemas Eléctricos S.L.
  */
 (function () {
     const rawPage = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
     const currentPage = rawPage === "" ? "index.html" : (rawPage.endsWith(".html") ? rawPage : rawPage + ".html");
+
+    const BLOG_PAGES = [
+        "blog-tramites-electricos.html",
+        "precio-boletin-electrico-madrid.html",
+        "proyecto-electrico-baja-tension-requisitos.html"
+    ];
 
     function isActive(pages) {
         return pages.includes(currentPage);
@@ -30,7 +36,7 @@
 
     // Configuración contextual del botón CTA de cabecera y barra móvil según página
     const isCeePage = isActive(["certificado-energetico.html", "certificado-energetico-inmobiliarias.html"]);
-    const isBlogPage = isActive(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html","proyecto-electrico-baja-tension-requisitos.html"]);
+    const isBlogPage = isActive(BLOG_PAGES);
 
     const headerCtaHref = isActive(["boletines.html"])
         ? "#formulario-cita"
@@ -90,13 +96,13 @@
                     <a href="boletines.html" class="${navClass(["boletines.html"])}">Boletines CIE <span class="font-mono text-xs text-volt-500 font-bold">(200 €)</span></a>
                     <a href="certificado-energetico.html" class="${navClass(["certificado-energetico.html"])}">Certificados CEE <span class="font-mono text-xs text-volt-500 font-bold">(50 €)</span></a>
                     <a href="ingenieria-proyectos.html" class="${navClass(["ingenieria-proyectos.html"])}">Proyectos e Ingeniería</a>
-                    <a href="blog-tramites-electricos.html" class="${navClass(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html","proyecto-electrico-baja-tension-requisitos.html"])}">Guías y Trámites</a>
-                    <div class="relative group">
-                        <button type="button" class="${isActive(["certificado-energetico-inmobiliarias.html", "legalizacion-reformistas-arquitectos.html"]) ? "text-brand-900 font-bold border-b-2 border-volt-500 py-1" : "hover:text-brand-900 transition"} whitespace-nowrap inline-flex items-center gap-1">
-                            <span>Profesionales</span>
-                            <i class="fa-solid fa-chevron-down text-[10px] opacity-70"></i>
+                    <a href="blog-tramites-electricos.html" class="${navClass(BLOG_PAGES)}">Guías y Trámites</a>
+                    <div id="pro-dropdown-wrapper" class="relative group">
+                        <button id="pro-dropdown-btn" type="button" aria-expanded="false" class="${isActive(["certificado-energetico-inmobiliarias.html", "legalizacion-reformistas-arquitectos.html"]) ? "text-brand-900 font-bold border-b-2 border-volt-500 py-1" : "hover:text-brand-900 transition"} whitespace-nowrap inline-flex items-center gap-1">
+                            <span class="pointer-events-none">Profesionales</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] opacity-70 pointer-events-none"></i>
                         </button>
-                        <div class="hidden group-hover:block group-focus-within:block absolute right-0 top-full pt-2 w-72 z-50">
+                        <div id="pro-dropdown-menu" class="hidden group-hover:block group-focus-within:block absolute right-0 top-full pt-2 w-72 z-50">
                             <div class="bg-white border border-slate-200 rounded-sm shadow-xl p-2 space-y-1">
                                 <a href="certificado-energetico-inmobiliarias.html" class="block px-3 py-2.5 rounded-sm hover:bg-[#F8FAFC] transition">
                                     <span class="font-mono text-[10px] font-bold text-volt-500 uppercase block">Canal B2B · 24-48h</span>
@@ -115,9 +121,9 @@
 
                 <div class="flex items-center gap-2 shrink-0">
                     <button type="button" data-open-search aria-label="Buscar servicios o trámites" class="inline-flex items-center gap-2 bg-[#F8FAFC] hover:bg-slate-100 border border-slate-300 text-slate-600 hover:text-brand-900 px-3 py-2.5 rounded-sm text-xs transition">
-                        <i class="fa-solid fa-magnifying-glass text-volt-500"></i>
-                        <span class="hidden xl:inline font-medium">Buscar...</span>
-                        <kbd class="hidden xl:inline font-mono text-[10px] bg-white border border-slate-200 px-1.5 py-0.5 rounded-sm text-slate-400">Ctrl K</kbd>
+                        <i class="fa-solid fa-magnifying-glass text-volt-500 pointer-events-none"></i>
+                        <span class="hidden xl:inline font-medium pointer-events-none">Buscar...</span>
+                        <kbd class="hidden xl:inline font-mono text-[10px] bg-white border border-slate-200 px-1.5 py-0.5 rounded-sm text-slate-400 pointer-events-none">Ctrl K</kbd>
                     </button>
 
                     <a href="tel:+34673653349" class="hidden sm:inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-900 text-brand-900 font-mono font-semibold text-xs xl:text-sm px-3.5 py-2.5 rounded-sm transition whitespace-nowrap">
@@ -130,23 +136,23 @@
                     </a>
 
                     <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden p-2.5 rounded-sm border border-slate-200 text-slate-700 hover:bg-slate-100 transition shrink-0">
-                        <i class="fa-solid fa-bars text-lg"></i>
+                        <i class="fa-solid fa-bars text-lg pointer-events-none"></i>
                     </button>
                 </div>
             </div>
         </div>
 
         <!-- Menú Móvil Desplegable Unificado -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 shadow-lg">
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 shadow-lg max-h-[80vh] overflow-y-auto">
             <button type="button" data-open-search class="w-full flex items-center justify-between px-3 py-2.5 mb-2 bg-[#F8FAFC] border border-slate-300 rounded-sm text-xs font-semibold text-slate-600">
-                <span><i class="fa-solid fa-magnifying-glass text-volt-500 mr-2"></i>Buscar boletín, CEE, ATEX, reformas...</span>
-                <span class="font-mono text-[10px] text-slate-400">Buscar</span>
+                <span class="pointer-events-none"><i class="fa-solid fa-magnifying-glass text-volt-500 mr-2"></i>Buscar boletín, CEE, ATEX, reformas...</span>
+                <span class="font-mono text-[10px] text-slate-400 pointer-events-none">Buscar</span>
             </button>
             <a href="index.html" class="${mobileNavClass(["index.html"])}">Inicio · REYCO Sistemas Eléctricos S.L.</a>
             <a href="boletines.html" class="${mobileNavClass(["boletines.html"])}">Boletines Eléctricos CIE (200 € + IVA)</a>
             <a href="certificado-energetico.html" class="${mobileNavClass(["certificado-energetico.html"])}">Certificados Energéticos CEE (Desde 50 €)</a>
             <a href="ingenieria-proyectos.html" class="${mobileNavClass(["ingenieria-proyectos.html"])}">Proyectos Eléctricos e Ingeniería BT</a>
-            <a href="blog-tramites-electricos.html" class="${mobileNavClass(["blog-tramites-electricos.html", "precio-boletin-electrico-madrid.html","proyecto-electrico-baja-tension-requisitos.html"])}">Blog: Guías y Trámites Eléctricos</a>
+            <a href="blog-tramites-electricos.html" class="${mobileNavClass(BLOG_PAGES)}">Blog: Guías y Trámites Eléctricos</a>
             <div class="pt-2 mt-2 border-t border-slate-100">
                 <span class="px-3 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 block mb-1">Canales Profesionales</span>
                 <a href="certificado-energetico-inmobiliarias.html" class="${mobileNavClass(["certificado-energetico-inmobiliarias.html"])}">Inmobiliarias y Gestorías (24-48h)</a>
@@ -192,7 +198,7 @@
                         <li><a href="ingenieria-proyectos.html" class="${footerLinkClass(["ingenieria-proyectos.html"])}">Proyectos Eléctricos e Ingeniería BT</a></li>
                         <li><a href="blog-tramites-electricos.html" class="${footerLinkClass(["blog-tramites-electricos.html"])}">Blog: Guías y Trámites Eléctricos</a></li>
                         <li><a href="precio-boletin-electrico-madrid.html" class="${footerLinkClass(["precio-boletin-electrico-madrid.html"])}">Guía: Precio Boletín Eléctrico Madrid 2026</a></li>
-						<li><a href="proyecto-electrico-baja-tension-requisitos.html" class="${footerLinkClass(["proyecto-electrico-baja-tension-requisitos.html"])}">Guía: Proyecto Eléctrico BT y Dirección de Obra</a></li>
+                        <li><a href="proyecto-electrico-baja-tension-requisitos.html" class="${footerLinkClass(["proyecto-electrico-baja-tension-requisitos.html"])}">Guía: Proyecto Eléctrico BT y Dirección de Obra</a></li>
                         <li><a href="certificado-energetico-inmobiliarias.html" class="${footerLinkClass(["certificado-energetico-inmobiliarias.html"])}">Canal Inmobiliarias y Gestorías</a></li>
                         <li><a href="legalizacion-reformistas-arquitectos.html" class="${footerLinkClass(["legalizacion-reformistas-arquitectos.html"])}">Asistente Reformistas y Arquitectos</a></li>
                     </ul>
@@ -240,6 +246,30 @@
     </div>
     `;
 
+    // Helper para abrir el buscador (compatible con search.js aunque se haya inyectado dinámicamente)
+    function openReycoSearch() {
+        const mobileMenu = document.getElementById("mobile-menu");
+        if (mobileMenu && !mobileMenu.classList.contains("hidden")) {
+            mobileMenu.classList.add("hidden");
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
+        }
+
+        if (typeof window.openSearchModal === "function") {
+            window.openSearchModal();
+            return;
+        }
+
+        const modal = document.getElementById("search-modal") || document.getElementById("reyco-search-modal");
+        if (modal) {
+            modal.classList.remove("hidden");
+            const input = modal.querySelector("input");
+            if (input) {
+                setTimeout(() => input.focus(), 30);
+            }
+        }
+    }
+
     function mountLayout() {
         const headerTarget = document.getElementById("reyco-header");
         const footerTarget = document.getElementById("reyco-footer");
@@ -255,27 +285,63 @@
         if (yearEl) {
             yearEl.textContent = new Date().getFullYear();
         }
-
-        // Control del menú móvil
-        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
-        const mobileMenu = document.getElementById("mobile-menu");
-        const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
-
-        if (mobileMenuBtn && mobileMenu) {
-            mobileMenuBtn.addEventListener("click", () => {
-                const isHidden = mobileMenu.classList.toggle("hidden");
-                mobileMenuBtn.setAttribute("aria-expanded", String(!isHidden));
-            });
-
-            mobileNavLinks.forEach((link) => {
-                link.addEventListener("click", () => {
-                    mobileMenu.classList.add("hidden");
-                    mobileMenuBtn.setAttribute("aria-expanded", "false");
-                });
-            });
-        }
     }
 
+    // Delegación global de eventos (inmune a orden de carga o scripts duplicados en subpáginas)
+    if (!window.__reycoLayoutBound) {
+        window.__reycoLayoutBound = true;
+
+        document.addEventListener("click", function (event) {
+            // 1. Botón de búsqueda (cabecera escritorio y menú móvil)
+            const searchBtn = event.target.closest("[data-open-search]");
+            if (searchBtn) {
+                event.preventDefault();
+                openReycoSearch();
+                return;
+            }
+
+            // 2. Desplegable "Profesionales" en escritorio (soporte clic/táctil además de hover)
+            const proBtn = event.target.closest("#pro-dropdown-btn");
+            const proMenu = document.getElementById("pro-dropdown-menu");
+            if (proBtn && proMenu) {
+                event.preventDefault();
+                const isHidden = proMenu.classList.toggle("hidden");
+                proBtn.setAttribute("aria-expanded", String(!isHidden));
+                return;
+            }
+            if (proMenu && !proMenu.classList.contains("hidden") && !event.target.closest("#pro-dropdown-wrapper")) {
+                proMenu.classList.add("hidden");
+                const btn = document.getElementById("pro-dropdown-btn");
+                if (btn) btn.setAttribute("aria-expanded", "false");
+            }
+
+            // 3. Menú hamburguesa móvil (las 3 rayitas)
+            const mobileBtn = event.target.closest("#mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+
+            if (mobileBtn && mobileMenu) {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                const isHidden = mobileMenu.classList.toggle("hidden");
+                mobileBtn.setAttribute("aria-expanded", String(!isHidden));
+                return;
+            }
+
+            if (mobileMenu && !mobileMenu.classList.contains("hidden")) {
+                const clickedLink = event.target.closest(".mobile-nav-link");
+                const clickedOutside = !event.target.closest("header");
+                if (clickedLink || clickedOutside) {
+                    mobileMenu.classList.add("hidden");
+                    const menuBtn = document.getElementById("mobile-menu-btn");
+                    if (menuBtn) {
+                        menuBtn.setAttribute("aria-expanded", "false");
+                    }
+                }
+            }
+        }, true);
+    }
+
+    // Montaje inmediato si el DOM ya existe o al terminar de parsear
     if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", mountLayout);
     } else {
